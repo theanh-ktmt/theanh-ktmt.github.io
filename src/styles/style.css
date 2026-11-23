@@ -964,11 +964,19 @@ select {
   margin-bottom: 20px;
 }
 .comments details {
-  border: 1px solid var(--line);
-  padding: 18px 20px;
+  border-block: 1px solid var(--line);
+  padding-block: 18px;
 }
 .comments summary {
   font-size: 0.9rem;
+  color: var(--muted);
+}
+.comments summary:hover,
+.comments details[open] > summary {
+  color: var(--text);
+}
+.comments summary::marker {
+  color: var(--accent);
 }
 .giscus-container {
   margin-top: 20px;

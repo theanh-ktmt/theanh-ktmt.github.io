@@ -1,6 +1,12 @@
 ﻿const root = document.documentElement;
 const systemTheme = matchMedia("(prefers-color-scheme: light)");
 const button = document.querySelector("#theme-toggle");
+function discussionTheme(theme) {
+  return new URL(
+    `/giscus/${theme === "light" ? "light" : "dark"}.css?v=1`,
+    location.origin,
+  ).href;
+}
 function updateTheme(theme) {
   root.dataset.theme = theme;
   button?.setAttribute(
@@ -15,7 +21,7 @@ function updateTheme(theme) {
   frame?.contentWindow?.postMessage(
     {
       giscus: {
-        setConfig: { theme: theme === "dark" ? "dark_dimmed" : "light" },
+        setConfig: { theme: discussionTheme(theme) },
       },
     },
     "https://giscus.app",
@@ -119,7 +125,7 @@ disclosure?.addEventListener("toggle", () => {
     "data-reactions-enabled": "1",
     "data-emit-metadata": "0",
     "data-input-position": "top",
-    "data-theme": root.dataset.theme === "dark" ? "dark_dimmed" : "light",
+    "data-theme": discussionTheme(root.dataset.theme),
     "data-lang": "en",
     "data-loading": "lazy",
   };

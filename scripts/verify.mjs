@@ -174,6 +174,11 @@ try {
     await page.locator("script[data-repo]").getAttribute("data-mapping"),
     "pathname",
   );
+  const discussionTheme = await page.locator("html").getAttribute("data-theme");
+  assert.equal(
+    await page.locator("script[data-repo]").getAttribute("data-theme"),
+    `${base}/giscus/${discussionTheme}.css?v=1`,
+  );
   await page.goto(base + "/");
   await page.mouse.move(0, 0);
   const skillsTrack = page.locator(".skills-track");
