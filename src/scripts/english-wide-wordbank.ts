@@ -28,6 +28,9 @@ export function mountWideWordBank(bank: HTMLElement) {
   const more = bank.querySelector<HTMLButtonElement>("[data-more-words]")!;
   const status = bank.querySelector<HTMLElement>("[data-word-status]")!;
   const list = bank.querySelector<HTMLUListElement>(".ef-word-list")!;
+  const sourceList = bank.querySelector<HTMLElement>(
+    "[data-word-context-sources]",
+  )!;
   registerLocalEntries(
     JSON.parse(bank.querySelector("[data-word-initial]")!.textContent!),
   );
@@ -94,9 +97,16 @@ export function mountWideWordBank(bank: HTMLElement) {
     }
     if (sources.size) {
       const attribution = document.createElement("p");
-      attribution.className = "small muted vocabulary-context-sources";
+      attribution.className = "small muted";
+      attribution.dataset.contextFor = word;
+      const term = document.createElement("strong");
+      term.lang = "en";
+      term.textContent = word;
+      attribution.append(term, ": ");
+      let first = true;
       for (const [url, label] of sources) {
-        if (attribution.childNodes.length) attribution.append(" · ");
+        if (!first) attribution.append(" · ");
+        first = false;
         const link = document.createElement("a");
         link.href = url;
         link.target = "_blank";
@@ -104,7 +114,8 @@ export function mountWideWordBank(bank: HTMLElement) {
         link.textContent = label;
         attribution.append(link);
       }
-      li.append(attribution);
+      sourceList.querySelector(`[data-context-for="${word}"]`)?.remove();
+      sourceList.append(attribution);
     }
   }
   onContext((word: string) => {
@@ -211,6 +222,7 @@ export function mountWideWordBank(bank: HTMLElement) {
       }
       const selected = pool.slice(0, 100);
       registerLocalEntries(selected);
+      sourceList.replaceChildren();
       list.replaceChildren(...selected.map(row));
       recent = [...recent, ...selected.map((word) => word.term)].slice(-2000);
       try {

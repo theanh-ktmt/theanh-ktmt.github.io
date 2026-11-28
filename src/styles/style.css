@@ -2300,6 +2300,21 @@ select {
 #dictionary-result .muted {
   color: var(--muted);
 }
+#dictionary-result .dictionary-source {
+  margin: 0.4rem 0 1rem;
+  font-size: 0.7rem;
+  line-height: 1.6;
+}
+#dictionary-result .dictionary-source a {
+  color: var(--muted);
+  text-decoration-color: var(--line);
+  text-underline-offset: 0.2em;
+}
+#dictionary-result .dictionary-source a:hover,
+#dictionary-result .dictionary-source a:focus-visible {
+  color: var(--accent);
+  text-decoration-color: currentColor;
+}
 #dictionary-result .error {
   color: var(--muted);
 }

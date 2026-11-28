@@ -14,6 +14,10 @@ The default mode selects only the 15,724 entries with source examples; the full 
 
 Successful dictionary lookups also publish up to three source-backed examples to the vocabulary list. They retain their own definitions, source/license links and API-provided inflected forms for highlighting. Current rows update immediately; a bounded shared cache reapplies examples when a row is recreated. Empty/error responses do not erase previously loaded context, and no API calls are made automatically for the entire word set.
 
+Example source/provider/license links are grouped by word inside the existing “Nguồn từ vựng” disclosure, rather than repeated beneath the reading examples. The disclosure tracks the current word set and deduplicates repeated lookups.
+
+Reader-dictionary source lines use smaller muted text and combine provider and license links on one line. Repeated citations within English entries are deduplicated.
+
 Free-form reader lookup uses FreeDictionaryAPI.com (Wiktionary, CC BY-SA 4.0) first, with visible source/provider/license links, then the previous dictionaryapi.dev service as a fallback. Responses share one request between English meanings and Vietnamese translations. Vietnamese dictionary translations are preferred over MyMemory machine translation. Network enrichment is optional for random-word English definitions; no paid keys are embedded. Each dictionary provider has a four-second timeout and responses are cached in memory.
 
 Run `node scripts/prepare-wide-vocabulary.mjs` only when regenerating this dataset, then regenerate the collection and build as below.
