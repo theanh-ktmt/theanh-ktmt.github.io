@@ -1,0 +1,17 @@
+{
+  "name": "theanh-learning-api",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-11-28",
+  "workers_dev": true,
+  "vars": {
+    "ALLOWED_ORIGINS": "https://theanh-ktmt.github.io",
+    "LEARNING_MODEL": "gemma-4-26b-a4b-it",
+    "MAX_RPM": "10",
+    "MAX_DAILY": "1000"
+  },
+  "durable_objects": {
+    "bindings": [{ "name": "LEARNING_STORE", "class_name": "LearningStore" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["LearningStore"] }],
+  "ratelimits": [{ "name": "IP_LIMITER", "namespace_id": "1001", "simple": { "limit": 10, "period": 60 } }]
+}

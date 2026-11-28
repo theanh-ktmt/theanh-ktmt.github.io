@@ -10,6 +10,10 @@ import {
 } from "./vocabulary-context.js";
 import { fetchDictionary } from "./reader-dictionary-api.js";
 import { WORD_BATCH_SIZE } from "../data/english-vocabulary-settings.js";
+import {
+  loadLearningNote,
+  noteDictionaryEntries,
+} from "./learning-ai-client.js";
 interface Word {
   term: string;
   senses: { pos: string; definition: string; example?: string }[];
@@ -89,12 +93,21 @@ export function mountWideWordBank(bank: HTMLElement) {
     };
     for (const sense of examples) {
       const example = contextExample(sense.example, word, sense.forms);
+      if (sense.kind === "ai")
+        example.querySelector("figcaption")!.textContent = "AI example";
       example.dataset.contextSource = "remote";
       const definition = document.createElement("p");
       definition.className = "vocabulary-example-sense";
       definition.lang = "en";
       definition.textContent = sense.definition;
       example.append(definition);
+      if (sense.translation) {
+        const translation = document.createElement("p");
+        translation.lang = "vi";
+        translation.className = "vocabulary-example-sense";
+        translation.textContent = sense.translation;
+        example.append(translation);
+      }
       li.append(example);
       addSource("Source", sense.source);
       addSource(sense.provider || "", sense.providerUrl);
@@ -203,11 +216,25 @@ export function mountWideWordBank(bank: HTMLElement) {
         const word = queue[next++];
         const hint = hints.get(word.term)!;
         try {
-          const entries = await fetchDictionary(word.term, signal);
+          let entries = [];
+          try {
+            entries = await fetchDictionary(word.term, signal);
+          } catch {
+            if (signal.aborted) return;
+          }
           if (signal.aborted) return;
           rememberContext(word.term, entries);
-          if (!findContext(word.term) && hint.isConnected)
-            hint.textContent = "Chưa có ví dụ từ nguồn tra cứu.";
+          if (!findContext(word.term)) {
+            hint.textContent = "Đang bổ sung ví dụ…";
+            const note = await loadLearningNote(
+              { text: word.term, definition: word.senses[0].definition },
+              { signal, generate: true },
+            );
+            if (signal.aborted) return;
+            if (note) rememberContext(word.term, noteDictionaryEntries(note));
+            if (!findContext(word.term) && hint.isConnected)
+              hint.textContent = "Chưa có ví dụ từ nguồn tra cứu.";
+          }
         } catch {
           if (signal.aborted) return;
           if (hint.isConnected)

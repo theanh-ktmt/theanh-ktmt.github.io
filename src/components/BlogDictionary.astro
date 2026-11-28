@@ -40,13 +40,45 @@
         <button type="submit">Look up</button>
         <span id="dictionary-mode">EN · VI</span>
       </div>
+      <details class="dictionary-context-editor">
+        <summary>
+          Sentence context{" "}
+          <span id="dictionary-context-badge" hidden>
+            Added
+          </span>
+        </summary>
+        <label for="dictionary-context" class="sr-only">
+          Sentence containing this word
+        </label>
+        <textarea
+          id="dictionary-context"
+          rows="2"
+          maxlength="700"
+          placeholder="Optional: the sentence containing this word…"
+        ></textarea>
+      </details>
     </form>
+    <div
+      class="dictionary-view-switch"
+      role="group"
+      aria-label="Lookup view"
+      data-learning-views
+      hidden
+    >
+      <button type="button" data-learning-view="dictionary" aria-pressed="true">
+        Dictionary
+      </button>
+      <button type="button" data-learning-view="ai" aria-pressed="false">
+        Learn in context <span>AI</span>
+      </button>
+    </div>
     <p class="dictionary-privacy">
-      Lookup services receive only the word or text being looked up.
+      Lookup uses only your query and optional sentence context.
     </p>
     <div id="dictionary-result" aria-live="polite">
       <p>Select text or type above.</p>
     </div>
+    <section id="dictionary-ai" aria-live="polite" hidden></section>
   </div>
 </dialog>
 <script>

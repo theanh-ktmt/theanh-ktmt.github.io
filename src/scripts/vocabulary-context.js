@@ -22,6 +22,8 @@ export function rememberContext(term, entries) {
           license: entry.license,
           provider: entry.provider,
           providerUrl: entry.providerUrl,
+          kind: entry.generated ? "ai" : "dictionary",
+          translation: sense.exampleTranslation,
         });
         if (examples.length === 3) break;
       }

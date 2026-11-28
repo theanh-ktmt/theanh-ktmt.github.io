@@ -8,6 +8,12 @@ node_modules/
 *.log
 .env
 .env.production
+.env.*
+!.env.example
+*.key
+.dev.vars*
+.wrangler/
+.learning-cache/
 .DS_Store
 .audit/
 # Generated audit reports and screenshots remain local.

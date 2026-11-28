@@ -5,6 +5,23 @@ import sitemap from "@astrojs/sitemap";
 import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
 import enrichContent from "./src/utils/rehype-content.mjs";
+const learningApi = process.env.PUBLIC_LEARNING_API_URL;
+if (learningApi) {
+  let valid = false;
+  try {
+    const url = new URL(learningApi);
+    valid =
+      url.protocol === "https:" ||
+      (url.protocol === "http:" &&
+        ["localhost", "127.0.0.1"].includes(url.hostname));
+  } catch {
+    /* Invalid public setting. */
+  }
+  if (!valid)
+    throw new Error(
+      "PUBLIC_LEARNING_API_URL must be a backend URL, never an API key.",
+    );
+}
 
 // https://astro.build/config
 export default defineConfig({

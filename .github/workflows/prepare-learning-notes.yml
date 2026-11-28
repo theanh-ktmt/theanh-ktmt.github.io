@@ -1,0 +1,34 @@
+name: Prepare AI learning notes
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: Maximum new notes (1–100)
+        required: true
+        default: '20'
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Generate missing notes
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NOTE_LIMIT: ${{ inputs.limit }}
+        run: node scripts/prepare-ai-learning.mjs --limit "$NOTE_LIMIT"
+      - name: Validate learning notes
+        run: node scripts/check-learning-ai.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ai-learning-notes
+          path: |
+            public/assets/learning/ai/
+            src/data/learning-ai-manifest.json
+          if-no-files-found: error

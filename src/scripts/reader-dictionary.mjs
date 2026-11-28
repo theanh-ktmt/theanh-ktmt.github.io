@@ -4,6 +4,7 @@ import { findLocalEntry } from "./local-english-dictionary.js";
 import { fetchDictionary, vietnameseSenses } from "./reader-dictionary-api.js";
 import { contextExample } from "./vocabulary-example.js";
 import { rememberContext } from "./vocabulary-context.js";
+import { selectionSentence } from "./lookup-context.js";
 // Reader dictionary template, generated into src/scripts; no API keys or automatic page uploads.
 export function lookupKind(text) {
   const normalized = text
@@ -91,13 +92,25 @@ export function mountDictionary({ vocabulary = [] } = {}) {
   const form = document.querySelector("#dictionary-form");
   const result = document.querySelector("#dictionary-result");
   const hint = document.querySelector("#dictionary-mode");
+  const sentenceInput = document.querySelector("#dictionary-context");
+  const sentenceBadge = document.querySelector("#dictionary-context-badge");
+  let selectedContext = "";
+  let automaticContextFor = "";
+  const setContext = (text) => {
+    sentenceInput.value = text || "";
+    sentenceBadge.hidden = !sentenceInput.value;
+  };
+  sentenceInput.addEventListener("input", () => {
+    automaticContextFor = "";
+    sentenceBadge.hidden = !sentenceInput.value.trim();
+  });
   let activePronunciation;
   let selected = "",
     controller,
     sequence = 0,
     lastFocus = launch,
     timer;
-  function open(value = "") {
+  function open(value = "", context = "") {
     lastFocus = document.activeElement;
     if (!dialog.open) {
       if (matchMedia("(max-width: 700px)").matches) dialog.showModal();
@@ -105,26 +118,35 @@ export function mountDictionary({ vocabulary = [] } = {}) {
     }
     action.hidden = true;
     if (value) {
+      setContext(context);
+      automaticContextFor = context ? value.trim().toLowerCase() : "";
       input.value = value;
       run(value);
     } else {
       input.focus();
     }
   }
-  launch.addEventListener("click", () => open(selected));
+  launch.addEventListener("click", () => open(selected, selectedContext));
   document.addEventListener("click", (event) => {
     const button =
       event.target instanceof Element
         ? event.target.closest("[data-dictionary-word]")
         : null;
     const word = button?.getAttribute("data-dictionary-word");
-    if (word) open(word);
+    if (word) {
+      const example =
+        button
+          .closest("[data-word]")
+          ?.querySelector(".vocabulary-example blockquote")
+          ?.textContent?.trim() || "";
+      open(word, example.slice(0, 700));
+    }
   });
   action.addEventListener("pointerdown", (e) => e.preventDefault());
   launch.addEventListener("pointerdown", (e) => {
     if (selected) e.preventDefault();
   });
-  action.addEventListener("click", () => open(selected));
+  action.addEventListener("click", () => open(selected, selectedContext));
   document
     .querySelector("#dictionary-close")
     .addEventListener("click", () => dialog.close());
@@ -168,6 +190,13 @@ export function mountDictionary({ vocabulary = [] } = {}) {
     }
   });
   input.addEventListener("input", () => {
+    if (
+      automaticContextFor &&
+      input.value.trim().toLowerCase() !== automaticContextFor
+    ) {
+      setContext("");
+      automaticContextFor = "";
+    }
     form.querySelector("[type=submit]").textContent =
       lookupKind(input.value).kind === "word" ? "Look up" : "Translate";
     hint.textContent =
@@ -187,6 +216,7 @@ export function mountDictionary({ vocabulary = [] } = {}) {
         )
           return;
         selected = "";
+        selectedContext = "";
         action.hidden = true;
         launch.textContent = "Look up";
         return;
@@ -204,6 +234,7 @@ export function mountDictionary({ vocabulary = [] } = {}) {
         return;
       }
       const kind = lookupKind(selected).kind;
+      selectedContext = kind === "word" ? selectionSentence(selection) : "";
       launch.textContent =
         kind === "word" ? "Look up" : "Translate";
       action.hidden = false;
@@ -248,6 +279,18 @@ export function mountDictionary({ vocabulary = [] } = {}) {
       );
       return;
     }
+    document.dispatchEvent(
+      new CustomEvent("reader:lookup", {
+        detail: {
+          text: query.text,
+          context:
+            query.kind === "word"
+              ? sentenceInput.value.trim().replace(/\s+/g, " ").slice(0, 700)
+              : "",
+          definition: findLocalEntry(query.text)?.senses?.[0]?.definition || "",
+        },
+      }),
+    );
     controller = new AbortController();
     const signal = controller.signal;
     const timeout = setTimeout(

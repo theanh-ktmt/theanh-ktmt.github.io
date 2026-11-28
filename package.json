@@ -11,6 +11,9 @@
     "audit:mobile": "node scripts/audit.mjs",
     "check:browser": "node scripts/verify.mjs",
     "check:dictionary": "node scripts/check-dictionary.mjs",
+    "check:learning": "node scripts/check-learning-ai.mjs",
+    "ai:prepare": "node scripts/prepare-ai-learning.mjs",
+    "ai:dev": "node scripts/dev-learning-api.mjs",
     "format": "prettier --write src scripts astro.config.mjs package.json .prettierrc.json",
     "format:check": "prettier --check src scripts astro.config.mjs package.json .prettierrc.json"
   },

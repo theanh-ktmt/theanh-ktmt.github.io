@@ -2318,6 +2318,168 @@ select {
 #dictionary-result .error {
   color: var(--muted);
 }
+.dictionary-view-switch {
+  display: flex;
+  gap: 0.4rem;
+  margin: 1rem 0;
+  padding-bottom: 0.8rem;
+  border-bottom: 1px solid var(--line);
+}
+.dictionary-view-switch[hidden],
+#dictionary-ai[hidden],
+#dictionary-result[hidden] {
+  display: none;
+}
+#dictionary .dictionary-view-switch button {
+  flex: 1;
+  min-width: 0;
+  font-size: 0.83rem;
+  padding: 0.5rem;
+}
+#dictionary .dictionary-view-switch button[aria-pressed="true"] {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 8%, var(--surface));
+}
+.dictionary-view-switch button span {
+  font: 0.65rem var(--mono);
+  margin-left: 0.25rem;
+}
+.dictionary-context-editor {
+  margin: 0.7rem 0 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+.dictionary-context-editor summary {
+  cursor: pointer;
+  padding: 0.4rem 0;
+}
+#dictionary-context-badge {
+  color: var(--accent);
+  margin-left: 0.35rem;
+  font: 0.65rem var(--mono);
+}
+#dictionary-context {
+  width: 100%;
+  resize: vertical;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  border-radius: 3px;
+  color: var(--text);
+  padding: 0.65rem;
+  font: 0.85rem/1.6 var(--sans);
+}
+.learning-note-header {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 0.8rem;
+  padding: 0.8rem 0 1.4rem;
+}
+.learning-note-header h3 {
+  margin: 0.25rem 0 0.6rem;
+  font-size: clamp(1.5rem, 5vw, 2rem);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.learning-note-header--sentence h3 {
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+.learning-note-eyebrow,
+.learning-note-label {
+  color: var(--muted);
+  font: 0.7rem/1.5 var(--mono);
+  letter-spacing: 0.035em;
+}
+.learning-note-badge {
+  color: var(--accent);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 0.2rem 0.4rem;
+  font: 0.65rem/1.5 var(--mono);
+  white-space: nowrap;
+}
+.learning-note-pronunciation {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  align-items: center;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+#dictionary .learning-note-listen {
+  font-size: 0.75rem;
+  padding: 0.3rem 0.6rem;
+}
+.learning-note-section {
+  padding: 1.2rem 0;
+  border-top: 1px solid var(--line);
+}
+.learning-note-section h4 {
+  margin: 0 0 0.8rem;
+}
+.learning-note p {
+  font-size: 0.88rem;
+  line-height: 1.75;
+  margin: 0.5rem 0;
+  overflow-wrap: anywhere;
+}
+.learning-note .learning-note-meaning,
+.learning-note .learning-note-context-meaning {
+  color: var(--text);
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+.learning-note .learning-note-definition {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.learning-note-context {
+  margin: 0 0 1rem;
+  padding: 0.1rem 0 0.1rem 0.8rem;
+  border-inline-start: 2px solid var(--accent);
+  color: var(--text);
+  font: 0.95rem/1.7 var(--sans);
+}
+.learning-note-context mark {
+  background: transparent;
+  color: var(--accent);
+  font-weight: 600;
+}
+.learning-note details {
+  margin-top: 0.6rem;
+}
+.learning-note summary {
+  cursor: pointer;
+  color: var(--accent);
+  font-size: 0.78rem;
+  padding-block: 0.4rem;
+}
+.learning-note .vocabulary-example + .vocabulary-example {
+  margin-top: 1.5rem;
+}
+.learning-note-phrases {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0.6rem 1rem;
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+.learning-note-phrases dt {
+  color: var(--text);
+  font-weight: 500;
+}
+.learning-note-phrases dd {
+  margin: 0;
+  color: var(--muted);
+}
+.learning-note .dictionary-source,
+.learning-note-status {
+  color: var(--muted);
+  font-size: 0.72rem;
+}
 #dictionary-result audio {
   display: block;
   max-width: 100%;
