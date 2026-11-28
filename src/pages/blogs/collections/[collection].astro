@@ -2,6 +2,7 @@
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { getVisiblePosts } from "../../../utils/posts";
 import { writingCollections } from "../../../utils/collections";
+import { WORD_BATCH_SIZE } from "../../../data/english-vocabulary-settings.js";
 export async function getStaticPaths() {
   return writingCollections(await getVisiblePosts()).map((collection) => ({
     params: { collection: collection.id },
@@ -155,7 +156,9 @@ const schema = {
                     : "Ôn từ vựng"}
                 </h2>
                 <a href={path(post)}>
-                  {post.id.endsWith("self-test") ? "Tự kiểm tra " : "100 từ "}
+                  {post.id.endsWith("self-test")
+                    ? "Tự kiểm tra "
+                    : `${WORD_BATCH_SIZE} từ `}
                   <span class="ef-link-ending">
                     {post.id.endsWith("self-test")
                       ? "40 câu ↗"

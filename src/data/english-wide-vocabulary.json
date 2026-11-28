@@ -163,1336 +163,239 @@
       ]
     },
     {
-      "term": "homefolk",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "the people of your home locality (especially your own family)",
-          "example": "he wrote his homefolk every day"
-        }
-      ]
-    },
-    {
-      "term": "inapplicable",
+      "term": "dripless",
       "senses": [
         {
           "pos": "adjective",
-          "definition": "not capable of being applied",
-          "example": "rules inapplicable to day students"
+          "definition": "designed to prevent dripping",
+          "example": "a dripless faucet"
         }
       ]
     },
     {
-      "term": "geostationary",
+      "term": "viable",
       "senses": [
         {
           "pos": "adjective",
-          "definition": "of or having a geosynchronous orbit such that the position in such an orbit is fixed with respect to the earth",
-          "example": "a geostationary satellite"
-        }
-      ]
-    },
-    {
-      "term": "burred",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "having or covered with protective barbs or quills or spines or thorns or setae etc.",
-          "example": "burred fruits"
-        }
-      ]
-    },
-    {
-      "term": "study",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "a detailed critical inspection"
-        },
-        {
-          "pos": "noun",
-          "definition": "applying the mind to learning and understanding a subject (especially by reading)",
-          "example": "no schools offer graduate study in interior design"
-        },
-        {
-          "pos": "noun",
-          "definition": "a written document describing the findings of some individual or group",
-          "example": "this accords with the recent study by Hill and Dale"
-        }
-      ]
-    },
-    {
-      "term": "bifocal",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "having two foci",
-          "example": "bifocal eyeglasses"
-        }
-      ]
-    },
-    {
-      "term": "suffocating",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "causing difficulty in breathing especially through lack of fresh air and presence of heat",
-          "example": "the room was suffocating--hot and airless"
-        }
-      ]
-    },
-    {
-      "term": "overactivity",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "excessive activity",
-          "example": "overactivity of the sebaceous glands causes the skin to become oily"
-        }
-      ]
-    },
-    {
-      "term": "soberly",
-      "senses": [
-        {
-          "pos": "adverb",
-          "definition": "in a grave and sober manner",
-          "example": "he walked soberly toward the altar"
-        }
-      ]
-    },
-    {
-      "term": "hypocorism",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "a name of endearment (especially one using a diminutive suffix)",
-          "example": "`Billy' is a hypocorism for `William'"
-        }
-      ]
-    },
-    {
-      "term": "spiff",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "attractiveness in appearance or dress or manner",
-          "example": "he gets by largely on pure spiff"
-        }
-      ]
-    },
-    {
-      "term": "unguiculate",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "a mammal having nails or claws"
+          "definition": "capable of being done with means at hand and circumstances as they are"
         },
         {
           "pos": "adjective",
-          "definition": "having or resembling claws or nails",
-          "example": "unguiculate animals"
+          "definition": "capable of life or normal growth and development",
+          "example": "viable seeds"
         }
       ]
     },
     {
-      "term": "gnomic",
+      "term": "inadvertent",
       "senses": [
         {
           "pos": "adjective",
-          "definition": "relating to or containing gnomes",
-          "example": "gnomic verse"
+          "definition": "happening by chance or unexpectedly or unintentionally",
+          "example": "with an inadvertent gesture she swept the vase off the table"
         }
       ]
     },
     {
-      "term": "tincture",
+      "term": "anodyne",
       "senses": [
         {
           "pos": "noun",
-          "definition": "a substance that colors or dyes"
-        },
-        {
-          "pos": "noun",
-          "definition": "an indication that something has been present",
-          "example": "a tincture of condescension"
-        },
-        {
-          "pos": "noun",
-          "definition": "a quality of a given color that differs slightly from another color"
-        }
-      ]
-    },
-    {
-      "term": "compress",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "a cloth pad or dressing (with or without medication) applied firmly to some part of the body (to relieve discomfort or reduce fever)"
-        },
-        {
-          "pos": "verb",
-          "definition": "make more compact by or as if by pressing",
-          "example": "compress the data"
-        },
-        {
-          "pos": "verb",
-          "definition": "squeeze or press together"
-        }
-      ]
-    },
-    {
-      "term": "geomorphological",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "pertaining to geological structure",
-          "example": "geomorphological features of the Black Hills"
-        }
-      ]
-    },
-    {
-      "term": "domiciliary",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "of or relating to or provided in a domicile",
-          "example": "domiciliary medical care"
-        }
-      ]
-    },
-    {
-      "term": "swing",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "a state of steady vigorous action that is characteristic of an activity",
-          "example": "the party went with a swing"
-        },
-        {
-          "pos": "noun",
-          "definition": "mechanical device used as a plaything to support someone swinging back and forth"
-        },
-        {
-          "pos": "noun",
-          "definition": "a sweeping blow or stroke",
-          "example": "he took a wild swing at my head"
-        }
-      ]
-    },
-    {
-      "term": "overexposure",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "the act of exposing film to too much light or for too long a time"
-        },
-        {
-          "pos": "noun",
-          "definition": "the act of exposing someone excessively to an influencing experience",
-          "example": "an overexposure to violence on television"
-        }
-      ]
-    },
-    {
-      "term": "insomniac",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "someone who cannot sleep"
+          "definition": "a medicine used to relieve pain"
         },
         {
           "pos": "adjective",
-          "definition": "experiencing or accompanied by sleeplessness",
-          "example": "insomniac old people"
+          "definition": "capable of relieving pain",
+          "example": "the anodyne properties of certain drugs"
         }
       ]
     },
     {
-      "term": "computable",
+      "term": "highschool",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "a public secondary school usually including grades 9 through 12",
+          "example": "he goes to the neighborhood highschool"
+        }
+      ]
+    },
+    {
+      "term": "spaced",
       "senses": [
         {
           "pos": "adjective",
-          "definition": "may be computed or estimated",
-          "example": "computable odds"
-        }
-      ]
-    },
-    {
-      "term": "unit",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "any division of quantity accepted as a standard of measurement or exchange",
-          "example": "the dollar is the United States unit of currency"
-        },
-        {
-          "pos": "noun",
-          "definition": "an individual or group or structure or other entity regarded as a structural or functional constituent of a whole",
-          "example": "the word is a basic linguistic unit"
-        },
-        {
-          "pos": "noun",
-          "definition": "an organization regarded as part of a larger social group",
-          "example": "the coach said the offensive unit did a good job"
-        }
-      ]
-    },
-    {
-      "term": "dialectic",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "any formal system of reasoning that arrives at the truth by the exchange of logical arguments"
-        },
-        {
-          "pos": "noun",
-          "definition": "a contradiction of ideas that serves as the determining factor in their interaction",
-          "example": "this situation created the inner dialectic of American history"
+          "definition": "spaced apart"
         },
         {
           "pos": "adjective",
-          "definition": "of or relating to or employing dialectic"
+          "definition": "arranged with spaces between; often used as a combining form",
+          "example": "widely spaced eyes"
         }
       ]
     },
     {
-      "term": "microscopically",
+      "term": "bodiless",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "not having a material body",
+          "example": "bodiless ghosts"
+        },
+        {
+          "pos": "adjective",
+          "definition": "having no trunk or main part",
+          "example": "a bodiless head"
+        }
+      ]
+    },
+    {
+      "term": "biomedical",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "relating to the activities and applications of science to clinical medicine",
+          "example": "biomedical research laboratory"
+        }
+      ]
+    },
+    {
+      "term": "parenthetically",
       "senses": [
         {
           "pos": "adverb",
-          "definition": "by using a microscope; so as to be visible only with a microscope; as seen with a microscope",
-          "example": "the blood was examined microscopically"
-        },
-        {
-          "pos": "adverb",
-          "definition": "as if by using a microscope; with extreme precision and attention to detail; in minute detail",
-          "example": "every manuscript was edited microscopically"
+          "definition": "in a parenthetical manner",
+          "example": "he added parenthetically that he would not attend the wedding ceremony"
         }
       ]
     },
     {
-      "term": "firm",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "the members of a business organization that owns or operates one or more establishments"
-        },
-        {
-          "pos": "verb",
-          "definition": "become taut or tauter",
-          "example": "Your muscles will firm when you exercise regularly"
-        },
-        {
-          "pos": "verb",
-          "definition": "make taut or tauter"
-        }
-      ]
-    },
-    {
-      "term": "scrawny",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "being very thin",
-          "example": "a long scrawny neck"
-        },
-        {
-          "pos": "adjective",
-          "definition": "inferior in size or quality",
-          "example": "scrawny cattle"
-        }
-      ]
-    },
-    {
-      "term": "tensile",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "of or relating to tension",
-          "example": "tensile stress"
-        },
-        {
-          "pos": "adjective",
-          "definition": "capable of being shaped or bent or drawn out",
-          "example": "made of highly tensile steel alloy"
-        }
-      ]
-    },
-    {
-      "term": "nickel",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "a hard malleable ductile silvery metallic element that is resistant to corrosion; used in alloys; occurs in pentlandite and smaltite and garnierite and millerite"
-        },
-        {
-          "pos": "noun",
-          "definition": "a United States coin worth one twentieth of a dollar"
-        },
-        {
-          "pos": "noun",
-          "definition": "five dollars worth of a drug",
-          "example": "a nickel bag of drugs"
-        }
-      ]
-    },
-    {
-      "term": "unsent",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "not dispatched or transmitted",
-          "example": "the letter remained unwritten and unsent"
-        }
-      ]
-    },
-    {
-      "term": "patent",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "a document granting an inventor sole rights to an invention"
-        },
-        {
-          "pos": "noun",
-          "definition": "an official document granting a right or privilege"
-        },
-        {
-          "pos": "verb",
-          "definition": "obtain a patent for",
-          "example": "Should I patent this invention?"
-        }
-      ]
-    },
-    {
-      "term": "idle",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "the state of an engine or other mechanism that is idling",
-          "example": "the car engine was running at idle"
-        },
-        {
-          "pos": "verb",
-          "definition": "run disconnected or idle"
-        },
-        {
-          "pos": "verb",
-          "definition": "be idle; exist in a changeless situation"
-        }
-      ]
-    },
-    {
-      "term": "romantic",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "a soulful or amorous idealist"
-        },
-        {
-          "pos": "noun",
-          "definition": "an artist of the Romantic Movement or someone influenced by Romanticism"
-        },
-        {
-          "pos": "adjective",
-          "definition": "belonging to or characteristic of Romanticism or the Romantic Movement in the arts",
-          "example": "romantic poetry"
-        }
-      ]
-    },
-    {
-      "term": "thumbed",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "(of pages) worn or soiled by thumb and fingers by frequent handling or turning",
-          "example": "well-thumbed pages of the dictionary"
-        }
-      ]
-    },
-    {
-      "term": "suspicion",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "an impression that something might be the case"
-        },
-        {
-          "pos": "noun",
-          "definition": "doubt about someone's honesty"
-        },
-        {
-          "pos": "noun",
-          "definition": "the state of being suspected",
-          "example": "he tried to shield me from suspicion"
-        }
-      ]
-    },
-    {
-      "term": "critically",
+      "term": "spuriously",
       "senses": [
         {
           "pos": "adverb",
-          "definition": "in a critical manner",
-          "example": "this must be examined critically"
+          "definition": "in a false and spurious manner",
+          "example": "the lawyer argued spuriously that his client knew nothing of the burglary"
         }
       ]
     },
     {
-      "term": "demineralize",
+      "term": "execrable",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "of very poor quality or condition"
+        },
+        {
+          "pos": "adjective",
+          "definition": "unequivocally detestable",
+          "example": "execrable crimes"
+        },
+        {
+          "pos": "adjective",
+          "definition": "deserving a curse"
+        }
+      ]
+    },
+    {
+      "term": "surgically",
+      "senses": [
+        {
+          "pos": "adverb",
+          "definition": "in a surgical manner; by means of surgery",
+          "example": "surgically removed"
+        }
+      ]
+    },
+    {
+      "term": "limbed",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "having or as if having limbs, especially limbs of a specified kind (usually used in combination)",
+          "example": "strong-limbed"
+        }
+      ]
+    },
+    {
+      "term": "palpable",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "capable of being perceived; especially capable of being handled or touched or felt",
+          "example": "a barely palpable dust"
+        },
+        {
+          "pos": "adjective",
+          "definition": "(medicine) can be felt by palpation",
+          "example": "a palpable tumor"
+        },
+        {
+          "pos": "adjective",
+          "definition": "clearly revealed to the mind or the senses or judgment",
+          "example": "a palpable lie"
+        }
+      ]
+    },
+    {
+      "term": "upbeat",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "a contented state of being happy and healthy and prosperous",
+          "example": "the town was finally on the upbeat after our recent troubles"
+        },
+        {
+          "pos": "noun",
+          "definition": "an unaccented beat (especially the last beat of a measure)"
+        },
+        {
+          "pos": "adjective",
+          "definition": "pleasantly (even unrealistically) optimistic"
+        }
+      ]
+    },
+    {
+      "term": "replacing",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "the act of furnishing an equivalent person or thing in the place of another",
+          "example": "replacing the star will not be easy"
+        }
+      ]
+    },
+    {
+      "term": "piscatory",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "relating to or characteristic of the activity of fishing",
+          "example": "a piscatory life"
+        }
+      ]
+    },
+    {
+      "term": "tolerable",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "capable of being borne or endured",
+          "example": "the climate is at least tolerable"
+        },
+        {
+          "pos": "adjective",
+          "definition": "about average; acceptable"
+        }
+      ]
+    },
+    {
+      "term": "ensile",
       "senses": [
         {
           "pos": "verb",
-          "definition": "remove the minerals or salts from",
-          "example": "demineralize water"
-        }
-      ]
-    },
-    {
-      "term": "subservience",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "the condition of being something that is useful in reaching an end or carrying out a plan",
-          "example": "all his actions were in subservience to the general plan"
-        },
-        {
-          "pos": "noun",
-          "definition": "in a subservient state"
-        },
-        {
-          "pos": "noun",
-          "definition": "abject or cringing submissiveness"
-        }
-      ]
-    },
-    {
-      "term": "powdered",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "consisting of fine particles",
-          "example": "powdered cellulose"
-        }
-      ]
-    },
-    {
-      "term": "never",
-      "senses": [
-        {
-          "pos": "adverb",
-          "definition": "not ever; at no time in the past or future",
-          "example": "I have never been to China"
-        },
-        {
-          "pos": "adverb",
-          "definition": "not at all; certainly not; not in any circumstances",
-          "example": "never fear"
-        }
-      ]
-    },
-    {
-      "term": "inhospitable",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "unfavorable to life or growth",
-          "example": "the barren inhospitable desert"
-        },
-        {
-          "pos": "adjective",
-          "definition": "not hospitable",
-          "example": "they are extremely inhospitable these days"
-        }
-      ]
-    },
-    {
-      "term": "sweltering",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "excessively hot and humid or marked by sweating and faintness",
-          "example": "a sweltering room"
-        }
-      ]
-    },
-    {
-      "term": "distressful",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "causing distress or worry or anxiety",
-          "example": "lived in heroic if something distressful isolation"
-        }
-      ]
-    },
-    {
-      "term": "assurgent",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "rising from the sea",
-          "example": "a seahorse assurgent"
-        },
-        {
-          "pos": "adjective",
-          "definition": "growing or extending upward",
-          "example": "an assurgent stem or leaf"
-        }
-      ]
-    },
-    {
-      "term": "comically",
-      "senses": [
-        {
-          "pos": "adverb",
-          "definition": "in a comical manner",
-          "example": "the tone was comically desperate"
-        }
-      ]
-    },
-    {
-      "term": "octal",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "of or pertaining to a number system having 8 as its base",
-          "example": "an octal digit"
-        }
-      ]
-    },
-    {
-      "term": "persistent",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "never-ceasing"
-        },
-        {
-          "pos": "adjective",
-          "definition": "continually recurring to the mind"
-        },
-        {
-          "pos": "adjective",
-          "definition": "retained; not shed",
-          "example": "persistent leaves remain attached past maturity"
-        }
-      ]
-    },
-    {
-      "term": "integrity",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "an undivided or unbroken completeness or totality with nothing wanting",
-          "example": "the integrity of the nervous system is required for normal development"
-        },
-        {
-          "pos": "noun",
-          "definition": "moral soundness",
-          "example": "he expects to find in us the common honesty and integrity of men of business"
-        }
-      ]
-    },
-    {
-      "term": "plaudits",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "enthusiastic approval",
-          "example": "he acknowledged the plaudits of the crowd"
-        }
-      ]
-    },
-    {
-      "term": "sonic",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "(of speed) having or caused by speed approximately equal to that of sound in air at sea level",
-          "example": "a sonic boom"
-        },
-        {
-          "pos": "adjective",
-          "definition": "relating to audible sound",
-          "example": "a sonic wave"
-        }
-      ]
-    },
-    {
-      "term": "polishing",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "the work of making something smooth and shiny by rubbing or waxing it",
-          "example": "every Sunday he gave his car a good polishing"
-        }
-      ]
-    },
-    {
-      "term": "disingenuous",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "not straightforward or candid; giving a false appearance of frankness",
-          "example": "an ambitious, disingenuous, philistine, and hypocritical operator, who...exemplified...the most disagreeable traits of his time"
-        }
-      ]
-    },
-    {
-      "term": "flexuous",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "having turns or windings",
-          "example": "the flexuous bed of the stream"
-        }
-      ]
-    },
-    {
-      "term": "sleet",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "partially melted snow (or a mixture of rain and snow)"
-        },
-        {
-          "pos": "verb",
-          "definition": "precipitate as a mixture of rain and snow",
-          "example": "If the temperature rises above freezing, it will probably sleet"
-        }
-      ]
-    },
-    {
-      "term": "eminence",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "high status importance owing to marked superiority",
-          "example": "a scholar of great eminence"
-        },
-        {
-          "pos": "noun",
-          "definition": "a protuberance on a bone especially for attachment of a muscle or ligament"
-        }
-      ]
-    },
-    {
-      "term": "doughy",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "having the consistency of dough because of insufficient leavening or improper cooking",
-          "example": "the cake fell; it's a doughy mess"
-        }
-      ]
-    },
-    {
-      "term": "crudeness",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "a wild or unrefined state"
-        },
-        {
-          "pos": "noun",
-          "definition": "an impolite manner that is vulgar and lacking tact or refinement",
-          "example": "the whole town was famous for its crudeness"
-        },
-        {
-          "pos": "noun",
-          "definition": "an unpolished unrefined quality",
-          "example": "the crudeness of frontier dwellings depressed her"
-        }
-      ]
-    },
-    {
-      "term": "modify",
-      "senses": [
-        {
-          "pos": "verb",
-          "definition": "make less severe or harsh or extreme",
-          "example": "please modify this letter to make it more polite"
-        },
-        {
-          "pos": "verb",
-          "definition": "add a modifier to a constituent"
-        },
-        {
-          "pos": "verb",
-          "definition": "cause to change; make different; cause a transformation"
-        }
-      ]
-    },
-    {
-      "term": "disjunct",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "progressing melodically by intervals larger than a major second"
-        },
-        {
-          "pos": "adjective",
-          "definition": "having deep constrictions separating head, thorax, and abdomen, as in insects"
-        },
-        {
-          "pos": "adjective",
-          "definition": "marked by separation of or from usually contiguous elements",
-          "example": "little isolated worlds, as abruptly disjunct and unexpected as a palm-shaded well in the Sahara"
-        }
-      ]
-    },
-    {
-      "term": "posting",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "a sign posted in a public place as an advertisement"
-        },
-        {
-          "pos": "noun",
-          "definition": "(bookkeeping) a listing on the company's records",
-          "example": "the posting was made in the cash account"
-        },
-        {
-          "pos": "noun",
-          "definition": "the transmission of a letter"
-        }
-      ]
-    },
-    {
-      "term": "rawboned",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "having a lean and bony physique",
-          "example": "a rawboned cow hand"
-        }
-      ]
-    },
-    {
-      "term": "qualitatively",
-      "senses": [
-        {
-          "pos": "adverb",
-          "definition": "in a qualitative manner",
-          "example": "this discoloration qualitatively suggests that the substance is low in inorganic iron"
-        }
-      ]
-    },
-    {
-      "term": "musically",
-      "senses": [
-        {
-          "pos": "adverb",
-          "definition": "in a musical manner",
-          "example": "She sang very musically"
-        }
-      ]
-    },
-    {
-      "term": "julienne",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "a vegetable cut into thin strips (usually used as a garnish)"
-        },
-        {
-          "pos": "noun",
-          "definition": "a clear soup garnished with julienne vegetables"
-        },
-        {
-          "pos": "verb",
-          "definition": "cut into long thin strips",
-          "example": "julienne the potatoes"
-        }
-      ]
-    },
-    {
-      "term": "congressional",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "of or relating to congress",
-          "example": "congressional hearing"
-        }
-      ]
-    },
-    {
-      "term": "unstylish",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "lacking in style or elegance",
-          "example": "wearing unstylish clothes"
-        },
-        {
-          "pos": "adjective",
-          "definition": "not in accord with or not following current fashion"
-        }
-      ]
-    },
-    {
-      "term": "sinuosity",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "having curves",
-          "example": "he hated the sinuosity of mountain roads"
-        }
-      ]
-    },
-    {
-      "term": "frisson",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "an almost pleasurable sensation of fright",
-          "example": "a frisson of surprise shot through him"
-        }
-      ]
-    },
-    {
-      "term": "mechanized",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "equipped with machinery",
-          "example": "a mechanized factory"
-        },
-        {
-          "pos": "adjective",
-          "definition": "using vehicles"
-        }
-      ]
-    },
-    {
-      "term": "holographic",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "of or relating to holography or holograms"
-        },
-        {
-          "pos": "adjective",
-          "definition": "written entirely in one's own hand",
-          "example": "holographic document"
-        },
-        {
-          "pos": "adjective",
-          "definition": "written wholly in the handwriting of the signer",
-          "example": "a holographic will"
-        }
-      ]
-    },
-    {
-      "term": "faultily",
-      "senses": [
-        {
-          "pos": "adverb",
-          "definition": "in an inaccurate manner",
-          "example": "these statements were faultily attributed to me"
-        }
-      ]
-    },
-    {
-      "term": "agonistic",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "of or relating to the athletic contests held in ancient Greece"
-        },
-        {
-          "pos": "adjective",
-          "definition": "striving to overcome in argument",
-          "example": "a dialectical and agonistic approach"
-        },
-        {
-          "pos": "adjective",
-          "definition": "struggling for effect",
-          "example": "agonistic poses"
-        }
-      ]
-    },
-    {
-      "term": "mordacious",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "capable of wounding"
-        },
-        {
-          "pos": "adjective",
-          "definition": "biting or given to biting",
-          "example": "they deliberately gave me a skittish and mordacious mount"
-        }
-      ]
-    },
-    {
-      "term": "liquefied",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "reduced to a liquid state",
-          "example": "liquefied petroleum gas"
-        },
-        {
-          "pos": "adjective",
-          "definition": "reduced to liquid form by heating"
-        }
-      ]
-    },
-    {
-      "term": "dainty",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "something considered choice to eat"
-        },
-        {
-          "pos": "adjective",
-          "definition": "delicately beautiful",
-          "example": "a dainty teacup"
-        },
-        {
-          "pos": "adjective",
-          "definition": "especially pleasing to the taste",
-          "example": "a dainty dish to set before a kind"
-        }
-      ]
-    },
-    {
-      "term": "plangent",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "loud and resounding",
-          "example": "plangent bells"
-        }
-      ]
-    },
-    {
-      "term": "supernatural",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "supernatural forces and events and beings collectively",
-          "example": "She doesn't believe in the supernatural"
-        },
-        {
-          "pos": "adjective",
-          "definition": "not existing in nature or subject to explanation according to natural laws; not physical or material",
-          "example": "supernatural forces and occurrences and beings"
-        }
-      ]
-    },
-    {
-      "term": "dystopian",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "of or pertaining to or resembling a dystopia"
-        },
-        {
-          "pos": "adjective",
-          "definition": "as bad as can be; characterized by human misery",
-          "example": "AIDS is one of the dystopian harbingers of the global villages"
-        }
-      ]
-    },
-    {
-      "term": "hungrily",
-      "senses": [
-        {
-          "pos": "adverb",
-          "definition": "in the manner of someone who is very hungry",
-          "example": "he pounced on the food hungrily"
-        }
-      ]
-    },
-    {
-      "term": "consensus",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "agreement in the judgment or opinion reached by a group as a whole",
-          "example": "the lack of consensus reflected differences in theoretical positions"
-        }
-      ]
-    },
-    {
-      "term": "vicarious",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "experienced at secondhand",
-          "example": "read about mountain climbing and felt vicarious excitement"
-        },
-        {
-          "pos": "adjective",
-          "definition": "occurring in an abnormal part of the body instead of the usual site involved in that function",
-          "example": "vicarious menstruation"
-        },
-        {
-          "pos": "adjective",
-          "definition": "suffered or done by one person as a substitute for another",
-          "example": "vicarious atonement"
-        }
-      ]
-    },
-    {
-      "term": "subsequently",
-      "senses": [
-        {
-          "pos": "adverb",
-          "definition": "happening at a time subsequent to a reference time",
-          "example": "he apologized subsequently"
-        }
-      ]
-    },
-    {
-      "term": "wishing",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "a specific feeling of desire",
-          "example": "he was above all wishing and desire"
-        }
-      ]
-    },
-    {
-      "term": "stand",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "a support or foundation"
-        },
-        {
-          "pos": "noun",
-          "definition": "the position where a thing or person stands"
-        },
-        {
-          "pos": "noun",
-          "definition": "a growth of similar plants (usually trees) in a particular area",
-          "example": "they cut down a stand of trees"
-        }
-      ]
-    },
-    {
-      "term": "alertly",
-      "senses": [
-        {
-          "pos": "adverb",
-          "definition": "in mentally perceptive and responsive way",
-          "example": "she got through the day alertly, despite being on drugs"
-        }
-      ]
-    },
-    {
-      "term": "alienation",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "the feeling of being alienated from other people"
-        },
-        {
-          "pos": "noun",
-          "definition": "separation resulting from hostility"
-        },
-        {
-          "pos": "noun",
-          "definition": "(law) the voluntary and absolute transfer of title and possession of real property from one person to another",
-          "example": "the power of alienation is an essential ingredient of ownership"
-        }
-      ]
-    },
-    {
-      "term": "simulated",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "not genuine or real; being an imitation of the genuine article",
-          "example": "a purse of simulated alligator hide"
-        },
-        {
-          "pos": "adjective",
-          "definition": "reproduced or made to resemble; imitative in character",
-          "example": "under simulated combat conditions"
-        }
-      ]
-    },
-    {
-      "term": "nonaddictive",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "not causing or characterized by addiction",
-          "example": "for years tobacco companies have contended that tobacco is nonaddictive"
-        }
-      ]
-    },
-    {
-      "term": "unornamented",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "lacking embellishment or ornamentation",
-          "example": "functional architecture featuring stark unornamented concrete"
-        }
-      ]
-    },
-    {
-      "term": "commanding",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "used of a height or viewpoint",
-          "example": "a commanding view of the ocean"
-        }
-      ]
-    },
-    {
-      "term": "blemish",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "a mark or flaw that spoils the appearance of something (especially on a person's body)",
-          "example": "a facial blemish"
-        },
-        {
-          "pos": "verb",
-          "definition": "mar or spoil the appearance of"
-        },
-        {
-          "pos": "verb",
-          "definition": "mar or impair with a flaw"
-        }
-      ]
-    },
-    {
-      "term": "austral",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "the basic unit of money in Argentina; equal to 100 centavos"
-        },
-        {
-          "pos": "adjective",
-          "definition": "of the south or coming from the south",
-          "example": "sailed the austral seas"
-        }
-      ]
-    },
-    {
-      "term": "digitize",
-      "senses": [
-        {
-          "pos": "verb",
-          "definition": "put into digital form, as for use in a computer",
-          "example": "he bought a device to digitize the data"
-        }
-      ]
-    },
-    {
-      "term": "oceanic",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "relating to or occurring or living in or frequenting the open ocean",
-          "example": "oceanic islands like Bermuda"
-        },
-        {
-          "pos": "adjective",
-          "definition": "resembling the ocean in apparent limitlessness in extent or degree",
-          "example": "the oceanic violence of his rage"
-        },
-        {
-          "pos": "adjective",
-          "definition": "constituting or living in the open sea",
-          "example": "oceanic waters"
-        }
-      ]
-    },
-    {
-      "term": "vocalic",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "being or containing or characterized by vowels",
-          "example": "vocalic sounds"
-        },
-        {
-          "pos": "adjective",
-          "definition": "relating to or associated with or containing a vowel",
-          "example": "vocalic segments"
-        }
-      ]
-    },
-    {
-      "term": "sceptically",
-      "senses": [
-        {
-          "pos": "adverb",
-          "definition": "with scepticism; in a sceptical manner",
-          "example": "he looked at her sceptically"
-        }
-      ]
-    },
-    {
-      "term": "shape",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "any spatial attributes (especially as defined by outline)"
-        },
-        {
-          "pos": "noun",
-          "definition": "the spatial arrangement of something as distinct from its substance",
-          "example": "geometry is the mathematical science of shape"
-        },
-        {
-          "pos": "noun",
-          "definition": "alternative names for the body of a human being"
-        }
-      ]
-    },
-    {
-      "term": "famously",
-      "senses": [
-        {
-          "pos": "adverb",
-          "definition": "in a manner or to an extent that is well known",
-          "example": "in his famously anecdotal style"
-        },
-        {
-          "pos": "adverb",
-          "definition": "extremely well",
-          "example": "we got along famously"
-        }
-      ]
-    },
-    {
-      "term": "inhabitation",
-      "senses": [
-        {
-          "pos": "noun",
-          "definition": "the act of dwelling in or living permanently in a place (said of both animals and men)",
-          "example": "he studied the creation and inhabitation and demise of the colony"
-        }
-      ]
-    },
-    {
-      "term": "branched",
-      "senses": [
-        {
-          "pos": "adjective",
-          "definition": "resembling a fork; divided or separated into two branches",
-          "example": "long branched hairs on its legson which pollen collects"
-        },
-        {
-          "pos": "adjective",
-          "definition": "having branches"
+          "definition": "store in a silo",
+          "example": "ensile fodder for the cows"
         }
       ]
     }

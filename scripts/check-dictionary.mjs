@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { exampleParts } from "../src/scripts/vocabulary-example.js";
+import { WORD_BATCH_SIZE } from "../src/data/english-vocabulary-settings.js";
 import {
   rememberContext,
   findContext,
@@ -9,6 +10,7 @@ import {
 import {
   normalizeWiktionary,
   lookupDictionary,
+  fetchDictionary,
   vietnameseSenses,
 } from "../src/scripts/reader-dictionary-api.js";
 import {
@@ -66,8 +68,8 @@ assert.equal(seen.size, manifest.count);
 assert.equal(exampleCount, manifest.withExamples);
 assert.equal(
   manifest.initial.length,
-  100,
-  "Static HTML needs a complete set of 100 words",
+  WORD_BATCH_SIZE,
+  "Static HTML needs one complete vocabulary set",
 );
 assert.ok(
   manifest.initial.every((entry) =>
@@ -237,6 +239,49 @@ assert.equal(
 await assert.rejects(
   lookupDictionary("missing", async () => ({ entries: [] }), signal),
 );
+const originalFetch = globalThis.fetch;
+try {
+  const requests = [];
+  globalThis.fetch = (url, { signal }) =>
+    new Promise((resolve, reject) => {
+      requests.push({
+        signal,
+        complete: () => resolve(Response.json(fixture)),
+      });
+      signal.addEventListener("abort", () => reject(signal.reason), {
+        once: true,
+      });
+    });
+  const background = new AbortController();
+  const explicit = new AbortController();
+  const first = fetchDictionary("sharedword", background.signal);
+  const second = fetchDictionary(" SHAREDWORD ", explicit.signal);
+  const cancelledFirst = assert.rejects(first);
+  background.abort();
+  assert.equal(requests.length, 1, "Prefetch and lookup share a request");
+  assert.equal(
+    requests[0].signal.aborted,
+    false,
+    "Keep explicit lookup alive when prefetch is cancelled",
+  );
+  requests[0].complete();
+  await cancelledFirst;
+  assert.equal((await second)[0].provider, "FreeDictionaryAPI.com");
+  await fetchDictionary("sharedword", new AbortController().signal);
+  assert.equal(requests.length, 1, "Completed dictionary entries are reused");
+  const obsolete = new AbortController();
+  const abandoned = fetchDictionary("obsoleteword", obsolete.signal);
+  const cancelledLast = assert.rejects(abandoned);
+  obsolete.abort();
+  await cancelledLast;
+  assert.equal(
+    requests[1].signal.aborted,
+    true,
+    "Cancel transport when no readers remain",
+  );
+} finally {
+  globalThis.fetch = originalFetch;
+}
 console.log(
   `PASS ${manifest.count.toLocaleString("en-US")} defined headwords, valid examples, bounded shards, dictionary registration, primary/fallback providers and Vietnamese sense mapping.`,
 );
