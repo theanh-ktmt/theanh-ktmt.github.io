@@ -1,0 +1,211 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { getVisiblePosts } from "../../../utils/posts";
+import { writingCollections } from "../../../utils/collections";
+export async function getStaticPaths() {
+  return writingCollections(await getVisiblePosts()).map((collection) => ({
+    params: { collection: collection.id },
+    props: { collection },
+  }));
+}
+const { collection } = Astro.props;
+const graded = collection.chapters.some((p: any) => p.data.studyGrade);
+const grades = Array.from({ length: 12 }, (_, i) => i + 1)
+  .map((grade) => ({
+    grade,
+    posts: collection.chapters.filter((p: any) => p.data.studyGrade === grade),
+  }))
+  .filter((group) => group.posts.length);
+const extras = collection.chapters.filter((p: any) => !p.data.studyGrade);
+const path = (post: any) => `/blogs/${post.id}.html`;
+const shortTitle = (post: any) =>
+  post.data.title
+    .replace(/^English Foundations(?:\s*\d+)?\s*:\s*/i, "")
+    .replace(/^Lớp\s+\d+\s*—\s*/, "");
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  name: collection.title,
+  description: collection.description,
+  url: canonical,
+  hasPart: collection.chapters.map((post: any) => ({
+    "@type": "BlogPosting",
+    headline: post.data.title,
+    url: new URL(path(post), Astro.site).href,
+  })),
+};
+---
+
+<BaseLayout
+  lang={graded ? "vi" : "en"}
+  title={`${collection.title} - The Anh Tran`}
+  description={collection.description}
+  robots={collection.draft ? "noindex, nofollow" : undefined}
+>
+  <Fragment slot="head">
+    {!collection.draft && (
+      <script
+        type="application/ld+json"
+        set:html={JSON.stringify(schema).replace(/</g, "\\u003c")}
+      />
+    )}
+  </Fragment>
+  <div class="wrap writing-collection">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li>
+          <a href="/blogs.html">Writing</a>
+        </li>
+        <li aria-current="page">{collection.title}</li>
+      </ol>
+    </nav>
+    <header class="collection-heading">
+      <p class="eyebrow">
+        {graded
+          ? `LỘ TRÌNH · ${grades.length} LỚP · ${grades.reduce((n, g) => n + g.posts.length, 0)} BÀI`
+          : `WRITING COLLECTION · ${collection.chapters.length} CHAPTERS`}
+        {collection.draft ? " · LOCAL DRAFT" : ""}
+      </p>
+      <h1>
+        {collection.title}
+        <span class="accent">.</span>
+      </h1>
+      <p>{collection.description}</p>
+      <div class="collection-links">
+        {graded && (
+          <a class="text-link" href="/blogs/english-foundations/self-test.html">
+            Tự kiểm tra · 40 câu / 30 phút ↗
+          </a>
+        )}
+        {collection.chapters[0] && (
+          <a class="button primary" href={path(collection.chapters[0])}>
+            {graded ? "Bắt đầu từ lớp 1" : "Start with chapter 01"}{" "}
+            <span aria-hidden="true">↗</span>
+          </a>
+        )}
+        {collection.guide && (
+          <a class="text-link" href={path(collection.guide)}>
+            {graded
+              ? "Cách học & bản đồ kiến thức ↗"
+              : "Study guide & mixed practice ↗"}
+          </a>
+        )}
+      </div>
+    </header>
+    <div class="collection-chapter-heading">
+      <h2>{graded ? "Chọn lớp và chủ điểm" : "Chapters"}</h2>
+      <a href={`/blogs/posts.html?tag=${encodeURIComponent(collection.title)}`}>
+        {graded ? "Xem danh sách bài viết ↗" : "View as individual posts ↗"}
+      </a>
+    </div>
+    {graded ? (
+      <>
+        <nav class="ef-grade-jump" aria-label="Chọn lớp">
+          {grades.map((group) => (
+            <a href={`#grade-${group.grade}`}>Lớp {group.grade}</a>
+          ))}
+        </nav>
+        {grades.map((group) => (
+          <details
+            class="ef-grade-group"
+            id={`grade-${group.grade}`}
+            open={group.grade === 1}
+          >
+            <summary>
+              <h2>Lớp {group.grade}</h2>
+              <span>
+                {group.grade <= 5
+                  ? "Tiểu học"
+                  : group.grade <= 9
+                    ? "THCS"
+                    : "THPT"}{" "}
+                · {group.posts.length} bài
+              </span>
+            </summary>
+            <ol class="collection-chapters">
+              {group.posts.map((post: any) => (
+                <li>
+                  <span class="collection-chapter-number" aria-hidden="true">
+                    {String(post.data.lessonOrder).padStart(2, "0")}
+                  </span>
+                  <div>
+                    <h3>
+                      <a href={path(post)}>
+                        {shortTitle(post)} <span aria-hidden="true">↗</span>
+                      </a>
+                    </h3>
+                    <p>{post.data.description}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </details>
+        ))}
+        {extras.length > 0 && (
+          <section
+            class="ef-grade-extra ef-study-tools"
+            aria-label="Công cụ ôn tập"
+          >
+            {extras.map((post: any) => (
+              <div>
+                <h2>
+                  {post.id.endsWith("self-test")
+                    ? "Làm test kiến thức"
+                    : "Ôn từ vựng"}
+                </h2>
+                <a href={path(post)}>
+                  {post.id.endsWith("self-test") ? "Tự kiểm tra " : "100 từ "}
+                  <span class="ef-link-ending">
+                    {post.id.endsWith("self-test")
+                      ? "40 câu ↗"
+                      : "ngẫu nhiên ↗"}
+                  </span>
+                </a>
+              </div>
+            ))}
+          </section>
+        )}
+      </>
+    ) : (
+      <ol class="collection-chapters">
+        {collection.chapters.map((post: any, i: number) => (
+          <li>
+            <span class="collection-chapter-number" aria-hidden="true">
+              {String(i + 1).padStart(2, "0")}
+            </span>
+            <div>
+              <h3>
+                <a href={path(post)}>
+                  {shortTitle(post)} <span aria-hidden="true">↗</span>
+                </a>
+              </h3>
+              <p>{post.data.description}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    )}
+    <p class="collection-end-note">
+      {graded
+        ? "Học tuần tự hoặc mở phần đang cần. Giải thích tiếng Việt; công thức, ví dụ và bài tập tiếng Anh."
+        : "Read in order, or open the chapter you need."}
+    </p>
+  </div>
+</BaseLayout>
+<script>
+  function revealGrade() {
+    const target = document.getElementById(location.hash.slice(1));
+    if (target instanceof HTMLDetailsElement) target.open = true;
+  }
+  document
+    .querySelectorAll<HTMLAnchorElement>(".ef-grade-jump a")
+    .forEach((link) =>
+      link.addEventListener("click", () => {
+        const target = document.getElementById(link.hash.slice(1));
+        if (target instanceof HTMLDetailsElement) target.open = true;
+      }),
+    );
+  window.addEventListener("hashchange", revealGrade);
+  revealGrade();
+</script>

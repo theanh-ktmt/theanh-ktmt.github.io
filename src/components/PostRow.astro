@@ -1,11 +1,15 @@
 ﻿---
+import { collectionSlug } from "../utils/collections";
 const { post } = Astro.props;
 const { title, description, date, tags, readTime } = post.data;
 ---
 
 <article
+  lang={post.data.lang || "en"}
   class="post-row"
   data-post
+  data-post-id={post.id}
+  data-collection-id={post.data.series ? collectionSlug(post.data.series) : ""}
   data-title={title}
   data-description={description}
   data-date={date.toISOString()}
@@ -27,6 +31,7 @@ const { title, description, date, tags, readTime } = post.data;
     </h2>
     <p>{description}</p>
     <div class="post-meta">
+      {post.data.draft && <span class="post-draft-label">Local draft</span>}
       <span>{readTime}</span>
       <span aria-hidden="true">/</span>
       {tags.map((tag: string) => (

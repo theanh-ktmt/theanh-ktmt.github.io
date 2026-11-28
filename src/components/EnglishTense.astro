@@ -1,0 +1,158 @@
+---
+import SpeakButton from "./SpeakButton.astro";
+import FormulaGlossary from "./FormulaGlossary.astro";
+import type { TenseGuide } from "../data/english-tense-guide";
+import TenseTimeline from "./TenseTimeline.astro";
+interface Props {
+  id: string;
+  guide: TenseGuide;
+  lang?: "en" | "vi";
+}
+const { id, guide, lang = "en" } = Astro.props;
+const vi = lang === "vi";
+const examples: Record<string, string[]> = {
+  "present-simple": [
+    "She works here.",
+    "She does not work here.",
+    "Does she work here?",
+  ],
+  "present-continuous": [
+    "She is working now.",
+    "She is not working now.",
+    "Is she working now?",
+  ],
+  "present-perfect": [
+    "She has finished her work.",
+    "She has not finished her work yet.",
+    "Has she finished her work?",
+  ],
+  "present-perfect-continuous": [
+    "She has been working for an hour.",
+    "She has not been working all morning.",
+    "Has she been working for an hour?",
+  ],
+  "past-simple": [
+    "She worked yesterday.",
+    "She did not work yesterday.",
+    "Did she work yesterday?",
+  ],
+  "past-continuous": [
+    "She was working at eight.",
+    "She was not working at eight.",
+    "Was she working at eight?",
+  ],
+  "past-perfect": [
+    "She had finished before I arrived.",
+    "She had not finished when I arrived.",
+    "Had she finished before you arrived?",
+  ],
+  "past-perfect-continuous": [
+    "She had been working for an hour when I arrived.",
+    "She had not been working long when I arrived.",
+    "Had she been working long when you arrived?",
+  ],
+  "will-going": [
+    "She will call tomorrow.",
+    "She will not call tomorrow.",
+    "Will she call tomorrow?",
+  ],
+  "future-continuous": [
+    "She will be working at ten tomorrow.",
+    "She will not be working at ten tomorrow.",
+    "Will she be working at ten tomorrow?",
+  ],
+  "future-perfect": [
+    "She will have finished by Friday.",
+    "She will not have finished by Friday.",
+    "Will she have finished by Friday?",
+  ],
+  "future-perfect-continuous": [
+    "She will have been working for an hour by then.",
+    "She will not have been working long by then.",
+    "Will she have been working for an hour by then?",
+  ],
+};
+---
+
+<section class="ef-tense-guide" id={`tense-${id}`} aria-label={guide.title}>
+  {vi && <TenseTimeline id={id} />}
+  <div class="ef-tense-uses">
+    <h4>{vi ? "Khi nào dùng?" : "When to use it"}</h4>
+    <dl>
+      {guide.uses.map((use) => (
+        <div>
+          <dt>{use.meaning}</dt>
+          <dd lang="en">
+            {use.example} <SpeakButton text={use.example} />
+          </dd>
+        </div>
+      ))}
+    </dl>
+  </div>
+  <h4>{vi ? "Công thức" : "Build the sentence"}</h4>
+  <div
+    class="ef-table-scroll"
+    role="region"
+    tabindex="0"
+    aria-label={`${guide.title} sentence forms`}
+  >
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">{vi ? "Dạng câu" : "Sentence"}</th>
+          <th scope="col">{vi ? "Cấu trúc" : "Pattern"}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {guide.forms.map((form, i) => (
+          <tr>
+            <th scope="row">
+              {
+                (vi
+                  ? ["Khẳng định (+)", "Phủ định (−)", "Nghi vấn (?)"]
+                  : ["Positive (+)", "Negative (−)", "Question (?)"])[i]
+              }
+            </th>
+            <td>{form}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  {vi && examples[id] && (
+    <div class="ef-form-examples">
+      <p>Ví dụ ba dạng câu:</p>
+      <ul>
+        {examples[id].map((example) => (
+          <li lang="en">
+            {example} <SpeakButton text={example} />
+          </li>
+        ))}
+      </ul>
+    </div>
+  )}
+  <FormulaGlossary patterns={guide.forms} />
+  <p class="ef-tense-time">
+    <strong>{vi ? "Cụm thời gian thường gặp:" : "Common time phrases:"}</strong>{" "}
+    {guide.timeWords}
+  </p>
+  <h4>{vi ? "So sánh để hiểu nghĩa" : "Compare the meaning"}</h4>
+  <dl class="ef-tense-contrasts">
+    {guide.compare.map(([example, meaning, contrast]) => (
+      <div>
+        <dt>
+          {example} <SpeakButton text={example} />
+        </dt>
+        <dd>
+          {meaning}
+          <br />
+          {contrast}
+        </dd>
+      </div>
+    ))}
+  </dl>
+  <aside class="ef-remember">
+    <strong>{vi ? "Điểm cần nhớ" : "Remember"}</strong>
+    <p>{guide.remember}</p>
+  </aside>
+</section>

@@ -1,0 +1,33 @@
+---
+interface Props {
+  note: {
+    example: string;
+    form: string;
+    rule: string;
+    wrong: string;
+    fix: string;
+  };
+}
+const { note } = Astro.props;
+const parts = note.form.split(";").map((part) => part.trim());
+---
+
+<div class="ef-lesson-note">
+  <p class="ef-note-example">{note.example}</p>
+  <p class="ef-note-rule">{note.rule}</p>
+  <div class="ef-note-form" aria-label="Sentence pattern">
+    {parts.map((part) => (
+      <span>{part}</span>
+    ))}
+  </div>
+  <div class="ef-note-compare">
+    <div>
+      <span class="ef-note-label">Instead of</span>
+      <p>{note.wrong}</p>
+    </div>
+    <div>
+      <span class="ef-note-label">Use</span>
+      <p>{note.fix}</p>
+    </div>
+  </div>
+</div>

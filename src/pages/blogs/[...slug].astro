@@ -1,14 +1,15 @@
-﻿---
-import { getCollection, render } from "astro:content";
+---
+import { getVisiblePosts } from "../../utils/posts";
+import { render } from "astro:content";
 import BlogPost from "../../layouts/BlogPost.astro";
 export async function getStaticPaths() {
-  const posts = await getCollection("blog");
+  const posts = await getVisiblePosts({ includeUnlisted: true });
   return posts.map((post) => ({
     params: { slug: post.id },
     props: {
       post,
       related: posts
-        .filter((p) => p.id !== post.id && !p.data.sample)
+        .filter((p) => p.id !== post.id && !p.data.sample && !p.data.unlisted)
         .map((p) => ({
           post: p,
           score: p.data.tags.filter((t) => post.data.tags.includes(t)).length,
@@ -25,6 +26,7 @@ export async function getStaticPaths() {
   }));
 }
 const { post, related } = Astro.props;
+if (post.data.redirectTo) return Astro.redirect(post.data.redirectTo);
 const { Content, headings } = await render(post);
 ---
 

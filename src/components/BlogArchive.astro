@@ -1,30 +1,106 @@
 ---
-import { getCollection } from "astro:content";
+import { getVisiblePosts } from "../utils/posts";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import PostRow from "./PostRow.astro";
-const { page = 1 } = Astro.props;
-const posts = (await getCollection("blog")).sort(
+import CollectionRow from "./CollectionRow.astro";
+import { groupedWriting, writingCollections } from "../utils/collections";
+const { page = 1, view: requestedView } = Astro.props;
+const posts = (await getVisiblePosts()).sort(
   (a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
 );
 const size = 6;
-const pages = Math.ceil(posts.length / size);
+const collections = writingCollections(posts);
+const view = requestedView || (collections.length ? "collections" : "posts");
+const items =
+  view === "collections"
+    ? groupedWriting(posts)
+    : posts.map((post) => ({ kind: "post" as const, post }));
+const pages = Math.ceil(items.length / size);
 const tags = [...new Set(posts.flatMap((p) => p.data.tags))].sort();
-const visible = posts.slice((page - 1) * size, page * size);
+const topicCount = tags.length;
+const latest = posts.length
+  ? new Date(Math.max(...posts.map((p) => p.data.date.valueOf())))
+  : null;
+const visible = items.slice((page - 1) * size, page * size);
 const pageUrl = (n: number) =>
-  n === 1 ? "/blogs.html" : `/blogs/page/${n}.html`;
+  view === "collections"
+    ? n === 1
+      ? "/blogs.html"
+      : `/blogs/collections/page/${n}.html`
+    : n === 1
+      ? "/blogs/posts.html"
+      : `/blogs/page/${n}.html`;
 ---
 
 <BaseLayout
-  title={`Writing${page > 1 ? ` - Page ${page}` : ""} - The Anh Tran`}
+  title={`Writing${requestedView === "posts" ? " - All posts" : ""}${page > 1 ? ` - Page ${page}` : ""} - The Anh Tran`}
   description={`Technical writing on agent loops, world models, LLM inference, and GPU performance by The Anh Tran.${page > 1 ? ` Archive page ${page}.` : ""}`}
 >
-  <div class="wrap archive" data-archive data-page={page} data-size={size}>
+  <div
+    class="wrap archive"
+    data-archive
+    data-page={page}
+    data-size={size}
+    data-default-view={view}
+  >
     <header class="page-heading">
       <h1>
         Writing<span class="accent">.</span>
       </h1>
-      <p>Notes on agent loops, world models, and ML systems.</p>
+      <p>Notes on ML systems, engineering, and what I’m learning.</p>
     </header>
+    <dl class="writing-stats" aria-label="Writing overview">
+      <div>
+        <dt>Articles</dt>
+        <dd>{posts.length}</dd>
+      </div>
+      <div>
+        <dt>Collections</dt>
+        <dd>{collections.length}</dd>
+      </div>
+      <div>
+        <dt>Topics</dt>
+        <dd>{topicCount}</dd>
+      </div>
+      {latest && (
+        <div>
+          <dt>Latest post</dt>
+          <dd>
+            <time datetime={latest.toISOString()}>
+              {latest.toLocaleDateString("en-GB", {
+                day: "2-digit",
+                month: "short",
+                year: "numeric",
+                timeZone: "UTC",
+              })}
+            </time>
+          </dd>
+        </div>
+      )}
+    </dl>
+    {posts.some((p) => p.data.draft) && (
+      <p class="ef-preview-count">
+        Local preview · counts include unpublished drafts.
+      </p>
+    )}
+    {collections.length > 0 && (
+      <nav class="writing-view-switch" aria-label="Writing view">
+        <a
+          href="/blogs.html"
+          data-writing-view="collections"
+          aria-current={view === "collections" ? "page" : undefined}
+        >
+          Collections
+        </a>
+        <a
+          href="/blogs/posts.html"
+          data-writing-view="posts"
+          aria-current={view === "posts" ? "page" : undefined}
+        >
+          All posts
+        </a>
+      </nav>
+    )}
     <form class="blog-controls" role="search" id="blog-filters">
       <label class="control">
         <span>SEARCH POSTS</span>
@@ -69,15 +145,22 @@ const pageUrl = (n: number) =>
       ))}
     </nav>
     <p class="results-status" id="results-status" role="status">
-      {posts.length} posts · page {page} of {Math.max(1, pages)}
+      {view === "posts"
+        ? `${posts.length} posts`
+        : `${collections.length} ${collections.length === 1 ? "collection" : "collections"} · ${posts.filter((p) => !p.data.series).length} standalone ${posts.filter((p) => !p.data.series).length === 1 ? "post" : "posts"}`}{" "}
+      · page {page} of {Math.max(1, pages)}
     </p>
     <div id="blog-results">
-      {visible.map((post) => (
-        <PostRow post={post} />
-      ))}
+      {visible.map((item) =>
+        item.kind === "collection" ? (
+          <CollectionRow collection={item.collection} />
+        ) : (
+          <PostRow post={item.post} />
+        ),
+      )}
     </div>
     <p id="blog-empty" class="empty-state" hidden>
-      No posts match your search. Try another topic or clear the filters.
+      No writing matches your search. Try another topic or clear the filters.
     </p>
     <nav id="blog-pagination" class="pagination" aria-label="Blog pagination">
       {page > 1 && (
@@ -103,6 +186,11 @@ const pageUrl = (n: number) =>
     <template id="all-posts">
       {posts.map((post) => (
         <PostRow post={post} />
+      ))}
+    </template>
+    <template id="all-collections">
+      {collections.map((collection) => (
+        <CollectionRow collection={collection} />
       ))}
     </template>
   </div>

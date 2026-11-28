@@ -1,0 +1,137 @@
+---
+import QuestionText from "./QuestionText.astro";
+interface Question {
+  instruction?: string;
+  id: string;
+  prompt: string;
+  answer: string;
+  options?: string[];
+  accepted?: string[];
+  why: string;
+  kind?: string;
+}
+interface Props {
+  id: string;
+  questions: Question[];
+  count?: number;
+  lang?: "en" | "vi";
+}
+const {
+  id,
+  questions,
+  count = Math.min(12, questions.length),
+  lang = "en",
+} = Astro.props;
+const initial = questions.slice(0, count);
+const vi = lang === "vi";
+const rotate = (q: Question, i: number) => [
+  ...q.options!.slice(i % q.options!.length),
+  ...q.options!.slice(0, i % q.options!.length),
+];
+---
+
+<section
+  class="ef-quiz"
+  data-ef-quiz
+  data-quiz-id={id}
+  data-quiz-lang={lang}
+  data-quiz-count={initial.length}
+  aria-label={vi ? "Bài tập luyện tập" : "Practice quiz"}
+>
+  <script
+    type="application/json"
+    data-quiz-data
+    set:html={JSON.stringify(questions).replace(/</g, "\\u003c")}
+  />
+  <div class="ef-quiz-heading">
+    <span class="ef-quiz-label">{vi ? "Luyện tập" : "Practice"}</span>
+    <span>
+      {initial.length}{" "}
+      {vi ? "câu · Trắc nghiệm & điền từ" : "questions · Choose or complete"}
+    </span>
+  </div>
+  <p class="ef-quiz-intro">
+    {vi
+      ? "Làm đủ các câu rồi bấm Kiểm tra để xem điểm và lời giải."
+      : "Answer each question, then submit to see your score and explanations."}
+  </p>
+  <noscript>
+    <p>
+      {vi
+        ? "Bật JavaScript để chấm bài và làm lại."
+        : "Enable JavaScript to check your answers and retake."}
+    </p>
+  </noscript>
+  <form data-quiz-form>
+    <div data-quiz-questions>
+      {initial.map((q, i) => (
+        <fieldset class="ef-quiz-question" data-question-id={q.id}>
+          <legend>
+            <span class="ef-quiz-number">{String(i + 1).padStart(2, "0")}</span>
+            <QuestionText question={q} />
+          </legend>
+          {q.kind === "gap" ? (
+            <label class="ef-gap-label" lang="en">
+              <span>Missing word or phrase</span>
+              <input
+                type="text"
+                required
+                maxlength="100"
+                data-gap-input
+                autocomplete="off"
+                autocapitalize="off"
+                spellcheck="false"
+                lang="en"
+                placeholder="Type your answer…"
+              />
+            </label>
+          ) : (
+            <div class="ef-quiz-options">
+              {rotate(q, i).map((option, j) => (
+                <label class="ef-quiz-option">
+                  <input
+                    type="radio"
+                    name={`${id}-question-${i}`}
+                    value={option}
+                    required
+                  />
+                  <span class="ef-option-key" aria-hidden="true">
+                    {String.fromCharCode(65 + j)}
+                  </span>
+                  <span lang="en">{option}</span>
+                </label>
+              ))}
+            </div>
+          )}
+          <div
+            class="ef-quiz-explanation"
+            data-quiz-explanation
+            id={`${id}-explanation-${i}`}
+            hidden
+          ></div>
+        </fieldset>
+      ))}
+    </div>
+    <div class="ef-quiz-footer">
+      <p data-quiz-progress role="status">
+        0 / {initial.length} {vi ? "câu đã trả lời" : "answered"}
+      </p>
+      <button class="ef-quiz-button" type="submit" data-quiz-submit>
+        {vi ? "Kiểm tra" : "Submit answers"} <span aria-hidden="true">→</span>
+      </button>
+      <button class="ef-quiz-button" type="button" data-quiz-retake hidden>
+        {vi ? "Làm lại" : "Retake quiz"} <span aria-hidden="true">↻</span>
+      </button>
+    </div>
+  </form>
+  <div
+    class="ef-quiz-result"
+    data-quiz-result
+    tabindex="-1"
+    role="status"
+    hidden
+  ></div>
+</section>
+<script>
+  import "../scripts/english-practice.js";
+</script>

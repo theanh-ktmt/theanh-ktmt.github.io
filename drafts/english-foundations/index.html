@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>English Foundations - Bản duyệt</title>
+    <script>
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem("ef-theme") ||
+          (matchMedia("(prefers-color-scheme:light)").matches
+            ? "light"
+            : "dark");
+      } catch {}
+    </script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a href="#main" class="skip">Đến nội dung</a>
+    <header class="top">
+      <a href="#" class="brand" aria-label="English Foundations, về tổng quan"
+        >ta<span>.</span> / English Foundations</a
+      >
+      <div>
+        <span class="draft-label">BẢN DUYỆT · CHƯA XUẤT BẢN</span>
+        <button id="theme-toggle" aria-label="Đổi theme sáng tối">
+          Sáng / tối
+        </button>
+      </div>
+    </header>
+    <div class="shell">
+      <aside class="sidebar">
+        <label for="search">TRA NHANH</label
+        ><input
+          id="search"
+          type="search"
+          placeholder="Thì, since, điều kiện…"
+        />
+        <nav id="contents" aria-label="Mục lục series"></nav>
+        <p class="small muted">
+          Giải thích Việt · Ví dụ Anh<br />Ôn theo chủ điểm, không chia cứng
+          theo lớp.
+        </p>
+      </aside>
+      <main id="main" tabindex="-1">
+        <div class="view-tabs" aria-label="Chọn chế độ">
+          <button data-view="notes" aria-pressed="true">Đọc note</button
+          ><button data-view="vocab" aria-pressed="false">Từ vựng</button
+          ><button data-view="review" aria-pressed="false">Ôn tập Q&A</button
+          ><button data-view="outline" aria-pressed="false">
+            Phạm vi & nguồn
+          </button>
+        </div>
+        <div id="reading-content"></div>
+      </main>
+    </div>
+    <button id="dictionary-launch" class="floating">Tra từ / Dịch</button>
+    <button id="selection-lookup" class="selection-action" hidden>
+      Tra từ
+    </button>
+    <dialog id="dictionary" aria-labelledby="dictionary-title">
+      <header class="dictionary-header">
+        <div>
+          <h2 id="dictionary-title">Tra từ / Dịch</h2>
+          <p class="small muted">Một từ: EN–EN + EN–VI · Cụm/câu: EN → VI</p>
+        </div>
+        <button id="dictionary-close" aria-label="Đóng tra cứu">Đóng</button>
+      </header>
+      <div class="dictionary-body">
+        <form id="dictionary-form">
+          <label for="dictionary-input">Từ hoặc câu tiếng Anh</label
+          ><textarea
+            id="dictionary-input"
+            rows="2"
+            placeholder="Ví dụ: reliable hoặc I have been studying. Translation limit: 500 bytes."
+            autocomplete="off"
+            autocapitalize="off"
+            spellcheck="false"
+          ></textarea>
+          <div class="inline">
+            <button type="submit" class="primary">Tra / Dịch</button
+            ><span id="dictionary-mode" class="small muted"
+              >Anh–Anh + Anh–Việt</span
+            >
+          </div>
+        </form>
+        <p class="small muted">
+          Chỉ gửi phần bạn chọn tra tới dịch vụ từ điển/dịch. Không tự gửi toàn
+          bài.
+        </p>
+        <div id="dictionary-result" aria-live="polite">
+          <p class="muted">
+            Gõ từ để tra hoặc bôi đen nội dung trong bài rồi bấm “Tra từ /
+            Dịch”.
+          </p>
+        </div>
+      </div>
+    </dialog>
+    <div id="status" class="sr-only" role="status" aria-live="polite"></div>
+    <script type="module" src="app.mjs"></script>
+  </body>
+</html>

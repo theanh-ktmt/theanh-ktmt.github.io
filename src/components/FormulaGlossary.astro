@@ -1,0 +1,90 @@
+---
+const { patterns = [] } = Astro.props;
+const text = patterns.join(" ");
+const entries = [
+  [
+    /vowel/i,
+    "Vowel sound · Âm nguyên âm",
+    "Âm có luồng hơi thoát ra tương đối tự do, như /æ/ trong apple. A, E, I, O, U là các chữ nguyên âm; nhớ bằng “UỂ OẢI” (U–E–O–A–I). Chữ viết không luôn trùng loại âm: an hour dù hour bắt đầu bằng h.",
+  ],
+  [
+    /consonant/i,
+    "Consonant sound · Âm phụ âm",
+    "Âm có luồng hơi bị cản hoặc thu hẹp bởi môi, răng, lưỡi…, như /b/ trong book. A/an chọn theo âm đầu được đọc: a university vì university bắt đầu bằng /j/ như yes.",
+  ],
+  [
+    /\bS\b|\b[Ss]ubject\b/,
+    "S · Subject",
+    "Chủ ngữ: người/vật được nói đến. Trong “Lan reads a book”, Lan là chủ ngữ.",
+  ],
+  [
+    /\bV\b|\b[Vv]erb\b/,
+    "V · Verb",
+    "Động từ. V nguyên mẫu không có to: read, go, be. V(s/es) là dạng hiện tại đơn theo chủ ngữ: reads, goes.",
+  ],
+  [
+    /\bO\b|\b[Oo]bject\b/,
+    "O · Object",
+    "Tân ngữ: người/vật nhận tác động. Trong “Lan reads a book”, a book là tân ngữ.",
+  ],
+  [
+    /V2|V3|participle/i,
+    "V2 / V3",
+    "V2: quá khứ; V3: quá khứ phân từ. Go → went → gone. Động từ có quy tắc thường dùng -ed cho cả hai.",
+  ],
+  [
+    /\bV-?ing\b|\bgerund\b/i,
+    "V-ing",
+    "Dạng thêm -ing: read → reading. Có thể là thành phần của thì tiếp diễn hoặc đóng vai trò danh từ, tùy cấu trúc.",
+  ],
+  [
+    /\bnoun\b|\bplural\b|\bsingular\b/i,
+    "Noun · Danh từ",
+    "Tên người, vật, nơi chốn hoặc ý niệm: teacher, book, school, happiness. Singular = số ít; plural = số nhiều.",
+  ],
+  [
+    /adjective|\badj\b/i,
+    "Adjective · Tính từ",
+    "Miêu tả danh từ hoặc chủ ngữ: a useful book; the book is useful.",
+  ],
+  [
+    /adverb|\badv\b/i,
+    "Adverb · Trạng từ",
+    "Bổ sung cách thức, thời gian hoặc mức độ: She reads slowly. Slowly cho biết đọc như thế nào.",
+  ],
+  [
+    /clause/i,
+    "Clause · Mệnh đề",
+    "Một cụm có chủ ngữ và động từ: because it rains. Mệnh đề phụ cần gắn với mệnh đề chính để hoàn chỉnh ý.",
+  ],
+  [
+    /modal/i,
+    "Modal · Động từ khuyết thiếu",
+    "Can, must, should… diễn đạt khả năng, nghĩa vụ hoặc lời khuyên; theo sau thường là V nguyên mẫu không to.",
+  ],
+  [
+    /\bto\s*[-+]?\s*V(?![-\w])|\binfinitive\b/i,
+    "To-V",
+    "Động từ nguyên mẫu có to: to read, to learn. Phân biệt want to learn và enjoy learning: động từ đứng trước quyết định cách nối.",
+  ],
+  [
+    /\+|\/|\(/,
+    "Cách đọc ký hiệu",
+    "Dấu + nối các thành phần theo thứ tự; không viết dấu + vào câu thật. Is/are nghĩa là chọn một trong hai. Cặp dấu / / quanh một âm, như /j/, là phiên âm. Phần trong ( ) có thể là ghi chú hoặc thành phần tùy chọn; đọc theo từng mẫu, chẳng hạn (by + người thực hiện) trong câu bị động thường có thể bỏ.",
+  ],
+].filter(([test]) => (test as RegExp).test(text));
+---
+
+{entries.length > 0 && (
+  <details class="ef-formula-glossary">
+    <summary>Đọc công thức & mẹo nhớ</summary>
+    <dl>
+      {entries.map(([, term, meaning]) => (
+        <div>
+          <dt>{term}</dt>
+          <dd>{meaning}</dd>
+        </div>
+      ))}
+    </dl>
+  </details>
+)}

@@ -1,0 +1,56 @@
+---
+import { topicReference } from "../../drafts/english-foundations/topic-reference.mjs";
+import SpeakButton from "./SpeakButton.astro";
+const { slug } = Astro.props;
+const tables = topicReference[slug] || [];
+---
+
+{tables.map((table) => (
+  <section class="ef-topic-reference" aria-label={table.title}>
+    <h3>{table.title}</h3>
+    <p class="ef-table-hint">Vuốt ngang để xem hết bảng →</p>
+    <div
+      class="ef-table-scroll"
+      role="region"
+      aria-label={table.title}
+      tabindex="0"
+    >
+      <table>
+        <thead>
+          <tr>
+            {table.columns.map((col) => (
+              <th scope="col">{col}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {table.rows.map((row) => (
+            <tr>
+              {row.map((cell, i) =>
+                i === 0 ? (
+                  <th scope="row" lang="en">
+                    {cell}
+                  </th>
+                ) : (
+                  <td>
+                    {cell}
+                    {table.columns[i] === "Example" && (
+                      <>
+                        {" "}
+                        <SpeakButton text={cell} />
+                      </>
+                    )}
+                  </td>
+                ),
+              )}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <aside class="ef-remember ef-exception">
+      <strong>Ngoại lệ & cách nhớ</strong>
+      <p>{table.note}</p>
+    </aside>
+  </section>
+))}

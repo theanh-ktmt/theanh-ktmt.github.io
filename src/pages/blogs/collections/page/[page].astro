@@ -1,0 +1,15 @@
+---
+import BlogArchive from "../../../../components/BlogArchive.astro";
+import { getVisiblePosts } from "../../../../utils/posts";
+import { groupedWriting } from "../../../../utils/collections";
+export async function getStaticPaths() {
+  const count = groupedWriting(await getVisiblePosts()).length;
+  return Array.from(
+    { length: Math.max(0, Math.ceil(count / 6) - 1) },
+    (_, i) => ({ params: { page: String(i + 2) }, props: { page: i + 2 } }),
+  );
+}
+const { page } = Astro.props;
+---
+
+<BlogArchive view="collections" page={page} />

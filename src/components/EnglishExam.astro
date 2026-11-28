@@ -1,0 +1,83 @@
+---
+import {
+  curriculum,
+  lessonUrl,
+} from "../../drafts/english-foundations/curriculum.mjs";
+import { buildPractice } from "../../drafts/english-foundations/grade-practice.mjs";
+const bank = curriculum.flatMap((lesson) =>
+  buildPractice(lesson).map((q) => ({
+    ...q,
+    grade: lesson.grade,
+    lesson: lesson.title,
+    url: lessonUrl(lesson),
+  })),
+);
+---
+
+<section
+  class="ef-exam"
+  data-english-exam
+  aria-label="Bài tự kiểm tra tiếng Anh"
+>
+  <script
+    type="application/json"
+    data-exam-bank
+    set:html={JSON.stringify(bank).replace(/</g, "\\u003c")}
+  />
+  <div data-exam-intro>
+    <dl class="writing-stats">
+      <div>
+        <dt>Câu hỏi</dt>
+        <dd>40</dd>
+      </div>
+      <div>
+        <dt>Thời gian</dt>
+        <dd>30 phút</dd>
+      </div>
+      <div>
+        <dt>Phạm vi</dt>
+        <dd>Lớp 1–12</dd>
+      </div>
+    </dl>
+    <p>
+      Mỗi lớp có 3–4 câu, gồm trắc nghiệm và điền từ. Mỗi câu đúng được 1 điểm;
+      câu bỏ trống tính 0 điểm. Hết giờ, bài tự nộp.
+    </p>
+    <p>
+      Mỗi lần mở lại trang hoặc làm đề mới sẽ tạo một lượt mới. Đồng hồ bắt đầu
+      khi bạn nhấn Bắt đầu; chỉ xem lời giải sau khi nộp bài.
+    </p>
+    <button type="button" class="button primary" data-exam-start>
+      Bắt đầu làm bài
+    </button>
+  </div>
+  <div data-exam-active hidden>
+    <div class="ef-exam-toolbar">
+      <span data-exam-progress>0 / 40 câu</span>
+      <span>
+        Thời gian còn lại <strong data-exam-clock>30:00</strong>
+      </span>
+    </div>
+    <p class="sr-only" role="status" data-exam-announcement></p>
+    <form data-exam-form novalidate>
+      <div data-exam-questions></div>
+      <p>Câu chưa trả lời sẽ tính 0 điểm.</p>
+      <button type="submit" class="button primary" data-exam-submit>
+        Nộp bài
+      </button>
+    </form>
+    <section
+      data-exam-result
+      hidden
+      tabindex="-1"
+      aria-label="Kết quả bài kiểm tra"
+    ></section>
+    <button type="button" class="button primary" data-exam-retake hidden>
+      Làm đề mới · 30 phút
+    </button>
+  </div>
+  <noscript>Bật JavaScript để tạo đề, tính giờ và chấm điểm.</noscript>
+</section>
+<script>
+  import "../scripts/english-exam.js";
+</script>
