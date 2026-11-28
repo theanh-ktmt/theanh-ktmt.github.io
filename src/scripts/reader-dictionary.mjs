@@ -1,6 +1,6 @@
-// Generated dictionary UI; edit drafts/english-foundations/dictionary.mjs.
+// Generated dictionary UI; edit blogs/english-foundations/dictionary.mjs.
 import { stopSpeaking } from './english-speech.js';
-// Browser-only prototype; no keys, scraping, paid endpoints or automatic page uploads.
+// Reader dictionary template, generated into src/scripts; no API keys or automatic page uploads.
 export function lookupKind(text) {
   const normalized = text
     .trim()

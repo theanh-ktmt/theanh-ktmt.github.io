@@ -2,8 +2,8 @@
 import {
   curriculum,
   lessonUrl,
-} from "../../drafts/english-foundations/curriculum.mjs";
-import { buildPractice } from "../../drafts/english-foundations/grade-practice.mjs";
+} from "../../blogs/english-foundations/curriculum.mjs";
+import { buildPractice } from "../../blogs/english-foundations/grade-practice.mjs";
 const bank = curriculum.flatMap((lesson) =>
   buildPractice(lesson).map((q) => ({
     ...q,

@@ -1,0 +1,802 @@
+[
+  {
+    "term": "parent",
+    "meaning": "bố hoặc mẹ",
+    "example": "A parent must sign this form."
+  },
+  {
+    "term": "sibling",
+    "meaning": "anh/chị/em ruột",
+    "example": "I have one younger sibling."
+  },
+  {
+    "term": "relative",
+    "meaning": "họ hàng",
+    "example": "We visit our relatives in summer."
+  },
+  {
+    "term": "neighbour",
+    "meaning": "hàng xóm",
+    "example": "Our neighbour grows vegetables."
+  },
+  {
+    "term": "child",
+    "meaning": "đứa trẻ",
+    "example": "Each child receives a book."
+  },
+  {
+    "term": "adult",
+    "meaning": "người trưởng thành",
+    "example": "An adult should accompany the children."
+  },
+  {
+    "term": "friend",
+    "meaning": "bạn bè",
+    "example": "A friend helped me move."
+  },
+  {
+    "term": "surname",
+    "meaning": "họ",
+    "example": "Please write your surname here."
+  },
+  {
+    "term": "age",
+    "meaning": "tuổi",
+    "example": "What is the minimum age for this course?"
+  },
+  {
+    "term": "relationship",
+    "meaning": "mối quan hệ",
+    "example": "They have a close relationship."
+  },
+  {
+    "term": "room",
+    "meaning": "căn phòng",
+    "example": "My room has a small desk."
+  },
+  {
+    "term": "kitchen",
+    "meaning": "nhà bếp",
+    "example": "We eat breakfast in the kitchen."
+  },
+  {
+    "term": "window",
+    "meaning": "cửa sổ",
+    "example": "Open the window for some fresh air."
+  },
+  {
+    "term": "chair",
+    "meaning": "ghế",
+    "example": "There is a chair beside the door."
+  },
+  {
+    "term": "table",
+    "meaning": "bàn",
+    "example": "Put the books on the table."
+  },
+  {
+    "term": "blanket",
+    "meaning": "chăn",
+    "example": "Take a blanket; it is cold tonight."
+  },
+  {
+    "term": "mirror",
+    "meaning": "gương",
+    "example": "The mirror is above the sink."
+  },
+  {
+    "term": "shelf",
+    "meaning": "kệ",
+    "example": "The dictionary is on the top shelf."
+  },
+  {
+    "term": "rent",
+    "meaning": "thuê",
+    "example": "We rent a small apartment."
+  },
+  {
+    "term": "tidy",
+    "meaning": "gọn gàng",
+    "example": "Keep your workspace tidy."
+  },
+  {
+    "term": "lesson",
+    "meaning": "bài học/buổi học",
+    "example": "The next lesson starts at ten."
+  },
+  {
+    "term": "subject",
+    "meaning": "môn học",
+    "example": "History is my favourite subject."
+  },
+  {
+    "term": "homework",
+    "meaning": "bài tập về nhà",
+    "example": "I do my homework after dinner."
+  },
+  {
+    "term": "exam",
+    "meaning": "kỳ thi",
+    "example": "The exam lasts ninety minutes."
+  },
+  {
+    "term": "revise",
+    "meaning": "ôn tập (thường dùng trong Anh-Anh)",
+    "example": "I revise vocabulary every evening."
+  },
+  {
+    "term": "explain",
+    "meaning": "giải thích",
+    "example": "Could you explain this rule?"
+  },
+  {
+    "term": "example",
+    "meaning": "ví dụ",
+    "example": "Write an example of your own."
+  },
+  {
+    "term": "mistake",
+    "meaning": "lỗi",
+    "example": "Making a mistake is part of learning."
+  },
+  {
+    "term": "knowledge",
+    "meaning": "kiến thức",
+    "example": "Reading broadens our knowledge."
+  },
+  {
+    "term": "skill",
+    "meaning": "kỹ năng",
+    "example": "Writing is a skill you can practise."
+  },
+  {
+    "term": "first",
+    "meaning": "thứ nhất",
+    "example": "This is my first visit to Hue."
+  },
+  {
+    "term": "second",
+    "meaning": "thứ hai",
+    "example": "Read the second sentence again."
+  },
+  {
+    "term": "twelve",
+    "meaning": "mười hai",
+    "example": "There are twelve students in the group."
+  },
+  {
+    "term": "hundred",
+    "meaning": "trăm",
+    "example": "One hundred people attended the event."
+  },
+  {
+    "term": "blue",
+    "meaning": "màu xanh dương",
+    "example": "She carries a blue backpack."
+  },
+  {
+    "term": "green",
+    "meaning": "màu xanh lá",
+    "example": "The leaves are still green."
+  },
+  {
+    "term": "Monday",
+    "meaning": "thứ Hai",
+    "example": "The library closes early on Monday."
+  },
+  {
+    "term": "month",
+    "meaning": "tháng",
+    "example": "I read two books last month."
+  },
+  {
+    "term": "quarter",
+    "meaning": "một phần tư",
+    "example": "We waited for a quarter of an hour."
+  },
+  {
+    "term": "deadline",
+    "meaning": "hạn chót",
+    "example": "The application deadline is Friday."
+  },
+  {
+    "term": "meal",
+    "meaning": "bữa ăn",
+    "example": "We cook a simple meal together."
+  },
+  {
+    "term": "rice",
+    "meaning": "gạo/cơm",
+    "example": "Would you like some rice?"
+  },
+  {
+    "term": "vegetable",
+    "meaning": "rau",
+    "example": "Try to eat a variety of vegetables."
+  },
+  {
+    "term": "fruit",
+    "meaning": "trái cây",
+    "example": "Fresh fruit makes a good snack."
+  },
+  {
+    "term": "water",
+    "meaning": "nước",
+    "example": "Please bring enough water."
+  },
+  {
+    "term": "hungry",
+    "meaning": "đói",
+    "example": "I feel hungry after swimming."
+  },
+  {
+    "term": "order",
+    "meaning": "gọi món",
+    "example": "We ordered noodles and tea."
+  },
+  {
+    "term": "price",
+    "meaning": "giá",
+    "example": "The price includes delivery."
+  },
+  {
+    "term": "change",
+    "meaning": "tiền thừa",
+    "example": "Keep the change."
+  },
+  {
+    "term": "receipt",
+    "meaning": "hóa đơn/biên lai mua hàng",
+    "example": "Could I have a receipt, please?"
+  },
+  {
+    "term": "headache",
+    "meaning": "đau đầu",
+    "example": "I have a headache today."
+  },
+  {
+    "term": "fever",
+    "meaning": "sốt",
+    "example": "The child has a fever."
+  },
+  {
+    "term": "cough",
+    "meaning": "cơn ho",
+    "example": "Her cough kept her awake."
+  },
+  {
+    "term": "medicine",
+    "meaning": "thuốc",
+    "example": "Keep this medicine away from children."
+  },
+  {
+    "term": "appointment",
+    "meaning": "cuộc hẹn",
+    "example": "I have a dental appointment tomorrow."
+  },
+  {
+    "term": "exercise",
+    "meaning": "hoạt động tập thể dục",
+    "example": "Walking is a useful form of exercise."
+  },
+  {
+    "term": "healthy",
+    "meaning": "khỏe mạnh/lành mạnh",
+    "example": "Sleep is part of a healthy routine."
+  },
+  {
+    "term": "rest",
+    "meaning": "nghỉ ngơi",
+    "example": "You should rest after the journey."
+  },
+  {
+    "term": "recover",
+    "meaning": "hồi phục",
+    "example": "He is recovering from an illness."
+  },
+  {
+    "term": "balanced",
+    "meaning": "cân bằng",
+    "example": "A balanced diet includes different foods."
+  },
+  {
+    "term": "wake up",
+    "meaning": "thức dậy",
+    "example": "I wake up before seven."
+  },
+  {
+    "term": "brush",
+    "meaning": "chải/đánh",
+    "example": "Brush your teeth before bed."
+  },
+  {
+    "term": "routine",
+    "meaning": "thói quen sinh hoạt",
+    "example": "My morning routine is simple."
+  },
+  {
+    "term": "spend",
+    "meaning": "dành (thời gian)/chi tiêu",
+    "example": "I spend an hour reading each day."
+  },
+  {
+    "term": "hobby",
+    "meaning": "sở thích",
+    "example": "Photography is an enjoyable hobby."
+  },
+  {
+    "term": "collect",
+    "meaning": "sưu tầm",
+    "example": "My cousin collects postcards."
+  },
+  {
+    "term": "practise",
+    "meaning": "luyện tập (chính tả Anh-Anh)",
+    "example": "We practise speaking in pairs."
+  },
+  {
+    "term": "relax",
+    "meaning": "thư giãn",
+    "example": "Music helps me relax."
+  },
+  {
+    "term": "prefer",
+    "meaning": "thích hơn",
+    "example": "I prefer walking to driving."
+  },
+  {
+    "term": "join",
+    "meaning": "tham gia",
+    "example": "You can join the club next week."
+  },
+  {
+    "term": "station",
+    "meaning": "nhà ga/trạm",
+    "example": "The station is across the road."
+  },
+  {
+    "term": "library",
+    "meaning": "thư viện",
+    "example": "I borrowed a novel from the library."
+  },
+  {
+    "term": "hospital",
+    "meaning": "bệnh viện",
+    "example": "The hospital is near the river."
+  },
+  {
+    "term": "airport",
+    "meaning": "sân bay",
+    "example": "We arrived at the airport early."
+  },
+  {
+    "term": "journey",
+    "meaning": "hành trình",
+    "example": "The journey took three hours."
+  },
+  {
+    "term": "ticket",
+    "meaning": "vé",
+    "example": "You can buy a ticket online."
+  },
+  {
+    "term": "direction",
+    "meaning": "hướng đi",
+    "example": "Could you point me in the right direction?"
+  },
+  {
+    "term": "traffic",
+    "meaning": "giao thông/xe cộ",
+    "example": "Traffic is heavy this morning."
+  },
+  {
+    "term": "abroad",
+    "meaning": "ở/ra nước ngoài",
+    "example": "She plans to study abroad."
+  },
+  {
+    "term": "accommodation",
+    "meaning": "chỗ ở",
+    "example": "We need affordable accommodation."
+  },
+  {
+    "term": "animal",
+    "meaning": "động vật",
+    "example": "This animal is active at night."
+  },
+  {
+    "term": "forest",
+    "meaning": "rừng",
+    "example": "The path leads into a forest."
+  },
+  {
+    "term": "river",
+    "meaning": "sông",
+    "example": "The river flows through the town."
+  },
+  {
+    "term": "weather",
+    "meaning": "thời tiết",
+    "example": "The weather changes quickly here."
+  },
+  {
+    "term": "climate",
+    "meaning": "khí hậu",
+    "example": "The region has a dry climate."
+  },
+  {
+    "term": "pollution",
+    "meaning": "ô nhiễm",
+    "example": "Air pollution affects many cities."
+  },
+  {
+    "term": "recycle",
+    "meaning": "tái chế",
+    "example": "We recycle paper and glass."
+  },
+  {
+    "term": "reduce",
+    "meaning": "giảm",
+    "example": "Walking can reduce transport costs."
+  },
+  {
+    "term": "protect",
+    "meaning": "bảo vệ",
+    "example": "We should protect local wildlife."
+  },
+  {
+    "term": "sustainable",
+    "meaning": "bền vững",
+    "example": "The town is investing in sustainable transport."
+  },
+  {
+    "term": "device",
+    "meaning": "thiết bị",
+    "example": "This device measures temperature."
+  },
+  {
+    "term": "screen",
+    "meaning": "màn hình",
+    "example": "The screen is too bright."
+  },
+  {
+    "term": "password",
+    "meaning": "mật khẩu",
+    "example": "Never share your password."
+  },
+  {
+    "term": "download",
+    "meaning": "tải xuống",
+    "example": "Download the worksheet before class."
+  },
+  {
+    "term": "upload",
+    "meaning": "tải lên",
+    "example": "Upload your assignment by Friday."
+  },
+  {
+    "term": "search",
+    "meaning": "tìm kiếm",
+    "example": "Search the page for a keyword."
+  },
+  {
+    "term": "source",
+    "meaning": "nguồn",
+    "example": "Check the source before sharing a claim."
+  },
+  {
+    "term": "reliable",
+    "meaning": "đáng tin cậy",
+    "example": "Use a reliable source of information."
+  },
+  {
+    "term": "privacy",
+    "meaning": "quyền riêng tư",
+    "example": "The app provides privacy controls."
+  },
+  {
+    "term": "artificial intelligence",
+    "meaning": "trí tuệ nhân tạo",
+    "example": "Artificial intelligence can assist researchers."
+  },
+  {
+    "term": "career",
+    "meaning": "sự nghiệp",
+    "example": "She is considering a career in education."
+  },
+  {
+    "term": "apply",
+    "meaning": "ứng tuyển/nộp đơn",
+    "example": "You can apply for the position online."
+  },
+  {
+    "term": "interview",
+    "meaning": "buổi phỏng vấn",
+    "example": "The interview begins at nine."
+  },
+  {
+    "term": "experience",
+    "meaning": "kinh nghiệm",
+    "example": "This role requires teaching experience."
+  },
+  {
+    "term": "qualification",
+    "meaning": "bằng cấp/trình độ chuyên môn",
+    "example": "What qualifications does the role require?"
+  },
+  {
+    "term": "responsibility",
+    "meaning": "trách nhiệm",
+    "example": "Checking the equipment is my responsibility."
+  },
+  {
+    "term": "opportunity",
+    "meaning": "cơ hội",
+    "example": "This course offers an opportunity to practise."
+  },
+  {
+    "term": "achieve",
+    "meaning": "đạt được",
+    "example": "Small steps help us achieve larger goals."
+  },
+  {
+    "term": "improve",
+    "meaning": "cải thiện",
+    "example": "Regular practice can improve accuracy."
+  },
+  {
+    "term": "goal",
+    "meaning": "mục tiêu",
+    "example": "Set a goal you can measure."
+  },
+  {
+    "term": "community",
+    "meaning": "cộng đồng",
+    "example": "The whole community supports the library."
+  },
+  {
+    "term": "volunteer",
+    "meaning": "làm tình nguyện",
+    "example": "We volunteer at a local shelter."
+  },
+  {
+    "term": "tradition",
+    "meaning": "truyền thống",
+    "example": "Sharing a meal is a family tradition."
+  },
+  {
+    "term": "festival",
+    "meaning": "lễ hội",
+    "example": "The festival attracts visitors every spring."
+  },
+  {
+    "term": "culture",
+    "meaning": "văn hóa",
+    "example": "Language reflects culture."
+  },
+  {
+    "term": "respect",
+    "meaning": "tôn trọng",
+    "example": "We should respect different opinions."
+  },
+  {
+    "term": "charity",
+    "meaning": "tổ chức/hoạt động từ thiện",
+    "example": "The concert raises money for charity."
+  },
+  {
+    "term": "local",
+    "meaning": "địa phương",
+    "example": "We bought food from local farmers."
+  },
+  {
+    "term": "heritage",
+    "meaning": "di sản",
+    "example": "The museum preserves our cultural heritage."
+  },
+  {
+    "term": "generation",
+    "meaning": "thế hệ",
+    "example": "Each generation faces new challenges."
+  },
+  {
+    "term": "happy",
+    "meaning": "vui vẻ",
+    "example": "I am happy with my progress."
+  },
+  {
+    "term": "worried",
+    "meaning": "lo lắng",
+    "example": "She is worried about the exam."
+  },
+  {
+    "term": "excited",
+    "meaning": "hào hứng",
+    "example": "We are excited about the trip."
+  },
+  {
+    "term": "boring",
+    "meaning": "gây chán",
+    "example": "The long wait was boring."
+  },
+  {
+    "term": "bored",
+    "meaning": "cảm thấy chán",
+    "example": "I felt bored during the wait."
+  },
+  {
+    "term": "patient",
+    "meaning": "kiên nhẫn",
+    "example": "A patient teacher gives learners time."
+  },
+  {
+    "term": "confident",
+    "meaning": "tự tin",
+    "example": "Practice makes me more confident."
+  },
+  {
+    "term": "curious",
+    "meaning": "tò mò/ham tìm hiểu",
+    "example": "Curious students ask useful questions."
+  },
+  {
+    "term": "honest",
+    "meaning": "trung thực",
+    "example": "Please give me an honest answer."
+  },
+  {
+    "term": "responsible",
+    "meaning": "có trách nhiệm",
+    "example": "She is responsible for the schedule."
+  },
+  {
+    "term": "education",
+    "meaning": "giáo dục",
+    "example": "Everyone should have access to education."
+  },
+  {
+    "term": "environment",
+    "meaning": "môi trường",
+    "example": "A quiet environment helps me concentrate."
+  },
+  {
+    "term": "population",
+    "meaning": "dân số",
+    "example": "The population of the city is growing."
+  },
+  {
+    "term": "development",
+    "meaning": "sự phát triển",
+    "example": "Education contributes to social development."
+  },
+  {
+    "term": "equality",
+    "meaning": "sự bình đẳng",
+    "example": "The policy aims to promote equality."
+  },
+  {
+    "term": "evidence",
+    "meaning": "bằng chứng",
+    "example": "The claim needs stronger evidence."
+  },
+  {
+    "term": "benefit",
+    "meaning": "lợi ích",
+    "example": "What are the benefits of this approach?"
+  },
+  {
+    "term": "challenge",
+    "meaning": "thách thức",
+    "example": "Finding reliable data is a challenge."
+  },
+  {
+    "term": "solution",
+    "meaning": "giải pháp",
+    "example": "We need a practical solution."
+  },
+  {
+    "term": "impact",
+    "meaning": "tác động",
+    "example": "Consider the impact on local residents."
+  },
+  {
+    "term": "make a mistake",
+    "meaning": "mắc lỗi",
+    "example": "It is normal to make a mistake while learning."
+  },
+  {
+    "term": "do homework",
+    "meaning": "làm bài tập về nhà",
+    "example": "I do homework before dinner."
+  },
+  {
+    "term": "take a break",
+    "meaning": "nghỉ giải lao",
+    "example": "Let us take a break after this exercise."
+  },
+  {
+    "term": "pay attention",
+    "meaning": "chú ý",
+    "example": "Please pay attention to the ending of the verb."
+  },
+  {
+    "term": "catch a bus",
+    "meaning": "bắt/kịp xe buýt",
+    "example": "We left early to catch a bus."
+  },
+  {
+    "term": "make a decision",
+    "meaning": "đưa ra quyết định",
+    "example": "You do not need to make a decision today."
+  },
+  {
+    "term": "look up",
+    "meaning": "tra cứu",
+    "example": "Look the word up in a dictionary."
+  },
+  {
+    "term": "find out",
+    "meaning": "tìm ra thông tin",
+    "example": "We need to find out what happened."
+  },
+  {
+    "term": "give up",
+    "meaning": "từ bỏ",
+    "example": "Do not give up after one difficult lesson."
+  },
+  {
+    "term": "look after",
+    "meaning": "chăm sóc",
+    "example": "She looks after her younger sister."
+  },
+  {
+    "term": "however",
+    "meaning": "tuy nhiên",
+    "example": "The method is simple. However, it takes time."
+  },
+  {
+    "term": "therefore",
+    "meaning": "vì vậy",
+    "example": "The road is closed; therefore, we must turn back."
+  },
+  {
+    "term": "although",
+    "meaning": "mặc dù",
+    "example": "Although it was cold, we went for a walk."
+  },
+  {
+    "term": "unless",
+    "meaning": "trừ khi/nếu không",
+    "example": "We will walk unless it rains."
+  },
+  {
+    "term": "instead",
+    "meaning": "thay vào đó",
+    "example": "I could not call, so I sent a message instead."
+  },
+  {
+    "term": "especially",
+    "meaning": "đặc biệt là",
+    "example": "I enjoy science, especially biology."
+  },
+  {
+    "term": "in addition",
+    "meaning": "ngoài ra",
+    "example": "In addition, the course includes practice tasks."
+  },
+  {
+    "term": "for example",
+    "meaning": "ví dụ",
+    "example": "Some verbs are irregular, for example, go and take."
+  },
+  {
+    "term": "as a result",
+    "meaning": "kết quả là",
+    "example": "The bus was late. As a result, we missed the start."
+  },
+  {
+    "term": "in contrast",
+    "meaning": "trái lại; ngược lại",
+    "example": "The first room is quiet. In contrast, the second is noisy."
+  }
+]
