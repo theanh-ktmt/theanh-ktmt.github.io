@@ -2,6 +2,7 @@
 import { stopSpeaking } from "./english-speech.js";
 import { findLocalEntry } from "./local-english-dictionary.js";
 import { lookupDictionary, vietnameseSenses } from "./reader-dictionary-api.js";
+import { contextExample } from "./vocabulary-example.js";
 // Reader dictionary template, generated into src/scripts; no API keys or automatic page uploads.
 export function lookupKind(text) {
   const normalized = text
@@ -338,8 +339,7 @@ export function mountDictionary({ vocabulary = [] } = {}) {
           el("p", sense.pos, "dictionary-pos"),
           el("p", sense.definition),
         );
-        if (sense.example)
-          en.append(el("p", sense.example, "dictionary-example"));
+        if (sense.example) en.append(contextExample(sense.example, query.text));
       }
       const attribution = el("p", undefined, "small muted");
       attribution.append(
@@ -359,18 +359,36 @@ export function mountDictionary({ vocabulary = [] } = {}) {
             if (!isCurrent()) return;
             if (!Array.isArray(data) || !data.length)
               throw Error("No definition found.");
+            // Keep the local meaning/example pair if the remote response would
+            // replace it with definitions alone. Examples must retain their sense.
+            const hasRemoteExample = data
+              .slice(0, 2)
+              .some((entry) =>
+                (entry.meanings || [])
+                  .slice(0, 3)
+                  .some((meaning) =>
+                    (meaning.definitions || [])
+                      .slice(0, 3)
+                      .some((sense) => sense.example),
+                  ),
+              );
+            if (
+              localEnglish?.senses.some((sense) => sense.example) &&
+              !hasRemoteExample
+            )
+              return;
             en.replaceChildren(el("h4", "English"));
-            for (const entry of data.slice(0, 1)) {
+            for (const entry of data.slice(0, 2)) {
               const phonetic =
                 entry.phonetic || entry.phonetics?.find((p) => p.text)?.text;
               if (phonetic) en.append(el("p", phonetic, "phonetic"));
               for (const meaning of (entry.meanings || []).slice(0, 3)) {
                 en.append(el("p", meaning.partOfSpeech, "dictionary-pos"));
                 const list = el("ol");
-                for (const d of (meaning.definitions || []).slice(0, 2)) {
+                for (const d of (meaning.definitions || []).slice(0, 3)) {
                   const item = el("li", d.definition);
                   if (d.example)
-                    item.append(el("p", d.example, "dictionary-example"));
+                    item.append(contextExample(d.example, query.text));
                   list.append(item);
                 }
                 en.append(list);
@@ -417,7 +435,7 @@ export function mountDictionary({ vocabulary = [] } = {}) {
               vi.replaceChildren(
                 el("h4", "Vietnamese"),
                 el("p", local.meaning),
-                el("p", local.example, "dictionary-example"),
+                contextExample(local.example, query.text),
                 el(
                   "p",
                   "English Foundations",

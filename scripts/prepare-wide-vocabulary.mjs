@@ -9,7 +9,9 @@ const source = `https://raw.githubusercontent.com/moos/wordnet-db/${revision}/`;
 const checksum = (text) => createHash("sha256").update(text).digest("hex");
 const checksums = {};
 async function download(file) {
-  const response = await fetch(source + file);
+  const response = await fetch(source + file, {
+    signal: AbortSignal.timeout(30000),
+  });
   if (!response.ok) throw new Error(`${file}: HTTP ${response.status}`);
   const text = await response.text();
   checksums[file] = checksum(text);
@@ -105,7 +107,13 @@ for (let offset = 0; offset < words.length; offset += size) {
   const contents = JSON.stringify(part) + "\n";
   const name = `${files.length}-${checksum(contents).slice(0, 12)}.json`;
   await writeFile(new URL(name, root), contents);
-  files.push({ url: `/assets/learning/wordlist/${name}`, count: part.length });
+  files.push({
+    url: `/assets/learning/wordlist/${name}`,
+    count: part.length,
+    withExamples: part.filter((entry) =>
+      entry.senses.some((sense) => sense.example),
+    ).length,
+  });
 }
 await writeFile(new URL("LICENSE.txt", root), license.replace(/[ \t]+$/gm, ""));
 const activeFiles = new Set(files.map((file) => file.url.split("/").pop()));
@@ -113,6 +121,9 @@ for (const name of await readdir(root)) {
   if (/^\d+-[a-f0-9]{12}\.json$/.test(name) && !activeFiles.has(name))
     await unlink(new URL(name, root));
 }
+const exampleWords = words.filter((word) =>
+  word.senses.some((sense) => sense.example),
+);
 const metadata = {
   source: "https://wordnet.princeton.edu/",
   mirror: "https://github.com/moos/wordnet-db",
@@ -128,8 +139,8 @@ const metadata = {
   ).length,
   shardSize: size,
   files,
-  initial: words
-    .filter((_, i) => i % Math.floor(words.length / 100) === 0)
+  initial: exampleWords
+    .filter((_, i) => i % Math.floor(exampleWords.length / 100) === 0)
     .slice(0, 100),
 };
 await writeFile(

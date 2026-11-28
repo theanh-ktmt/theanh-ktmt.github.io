@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
+import { exampleParts } from "../src/scripts/vocabulary-example.js";
 import {
   normalizeWiktionary,
   lookupDictionary,
@@ -18,6 +19,7 @@ const manifest = JSON.parse(
   ),
 );
 const seen = new Set();
+let exampleCount = 0;
 for (const file of manifest.files) {
   const raw = await readFile(
     new URL("../public" + file.url, import.meta.url),
@@ -29,6 +31,11 @@ for (const file of manifest.files) {
   );
   const entries = JSON.parse(raw);
   assert.equal(entries.length, file.count);
+  const withExamples = entries.filter((entry) =>
+    entry.senses.some((sense) => sense.example),
+  ).length;
+  assert.equal(withExamples, file.withExamples);
+  exampleCount += withExamples;
   assert.ok(
     entries.length > 2100,
     "Each shard must exceed recent history plus a new set",
@@ -51,6 +58,24 @@ for (const file of manifest.files) {
   }
 }
 assert.equal(seen.size, manifest.count);
+assert.equal(exampleCount, manifest.withExamples);
+assert.equal(
+  manifest.initial.length,
+  100,
+  "Static HTML needs a complete set of 100 words",
+);
+assert.ok(
+  manifest.initial.every((entry) =>
+    entry.senses.some((sense) => sense.example),
+  ),
+  "Every initial word must show context",
+);
+assert.deepEqual(exampleParts("A bright light in daylight.", "light"), [
+  { text: "A bright ", match: false },
+  { text: "light", match: true },
+  { text: " in daylight.", match: false },
+]);
+assert.equal(exampleParts("TEST and testing", "test")[0].match, true);
 assert.ok(seen.size > 50000, "Retain broad coverage");
 registerLocalEntries(manifest.initial);
 assert.ok(

@@ -2247,6 +2247,40 @@ select {
   font-style: italic;
   margin-top: 6px;
 }
+.vocabulary-example {
+  margin: 1rem 0 0;
+  padding: 0.2rem 0 0.2rem 1rem;
+  border-inline-start: 2px solid var(--accent);
+}
+.vocabulary-example figcaption {
+  margin-bottom: 0.35rem;
+  color: var(--muted);
+  font: 0.7rem var(--mono);
+}
+.prose .vocabulary-example blockquote,
+.vocabulary-example blockquote {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: var(--text);
+  font-size: 1rem;
+  font-style: normal;
+  overflow-wrap: anywhere;
+}
+.vocabulary-example mark {
+  background: transparent;
+  color: var(--accent);
+  font-weight: 600;
+}
+.vocabulary-example .ef-speak {
+  display: inline-flex;
+  vertical-align: middle;
+}
+.prose .vocabulary-example .vocabulary-example-sense {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+  font-size: 0.84rem;
+}
 .dictionary-links {
   display: flex;
   gap: 10px 14px;
