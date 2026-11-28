@@ -1,0 +1,142 @@
+---
+import SpeakButton from "./SpeakButton.astro";
+import LessonIllustration from "./LessonIllustration.astro";
+import { gradeTeaching } from "../../drafts/english-foundations/grade-teaching-vi.mjs";
+import { vietnameseTenses } from "../data/english-tense-vi";
+interface Props {
+  slug: string;
+  tenses?: string[];
+}
+const { slug, tenses = [] } = Astro.props;
+const units = gradeTeaching[slug] || [];
+const scenes = units.length
+  ? units.slice(0, 4).map((u) => ({
+      label: u.title,
+      sentence: u.examples[0],
+      pattern: u.pattern[0],
+      explain: u.rule,
+    }))
+  : (vietnameseTenses[tenses[0]]?.uses || []).map((use) => ({
+      label: use.meaning,
+      sentence: use.example,
+      pattern: vietnameseTenses[tenses[0]].forms[0],
+      explain: use.meaning,
+    }));
+const positions = slug === "in-on-under";
+const points: {
+  label: string;
+  sentence: string;
+  pattern: string;
+  explain: string;
+  y?: number;
+}[] = positions
+  ? [
+      {
+        label: "in",
+        sentence: "The ball is in the box.",
+        pattern: "in + place",
+        explain: "Quả bóng nằm bên trong hộp.",
+        y: 105,
+      },
+      {
+        label: "on",
+        sentence: "The ball is on the box.",
+        pattern: "on + surface",
+        explain: "Quả bóng ở trên và tiếp xúc mặt hộp.",
+        y: 54,
+      },
+      {
+        label: "under",
+        sentence: "The ball is under the box.",
+        pattern: "under + object",
+        explain: "Quả bóng ở phía dưới hộp.",
+        y: 184,
+      },
+    ]
+  : scenes;
+---
+
+<section
+  class="ef-school-visual"
+  data-school-visual
+  aria-label="Khám phá qua ví dụ"
+>
+  {!positions && <LessonIllustration slug={slug} />}
+  <p class="ef-school-hint">Chọn một ý để xem ví dụ.</p>
+  <div class="ef-scene-picker" role="group" aria-label="Chọn ví dụ">
+    {points.map((scene, i) => (
+      <button
+        type="button"
+        data-example-choice={i}
+        aria-pressed={i === 0}
+        aria-controls={`example-${slug}-${i}`}
+      >
+        {scene.label}
+      </button>
+    ))}
+  </div>
+  <div aria-live="polite" aria-atomic="true">
+    {points.map((scene, i) => (
+      <div
+        class="ef-school-scene"
+        data-example-scene={i}
+        id={`example-${slug}-${i}`}
+        hidden={i !== 0}
+      >
+        {positions && (
+          <svg
+            class="ef-position-picture"
+            viewBox="0 0 400 220"
+            role="img"
+            aria-label={scene.explain}
+          >
+            <path
+              d="M130 70H270V150H130Z"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            />
+            <path
+              d="M130 70l25-20h90l25 20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+            />
+            <circle cx="200" cy={scene.y} r="16" fill="var(--accent)" />
+            <path d="M50 207H350" stroke="var(--line)" />
+          </svg>
+        )}
+        <p class="ef-school-example" lang="en">
+          {scene.sentence} <SpeakButton text={scene.sentence} />
+        </p>
+        <p class="ef-school-formula" lang="en">
+          {scene.pattern}
+        </p>
+        <p>{scene.explain}</p>
+      </div>
+    ))}
+  </div>
+</section>
+<script>
+  document
+    .querySelectorAll<HTMLElement>("[data-school-visual]")
+    .forEach((visual) => {
+      visual
+        .querySelectorAll<HTMLButtonElement>("[data-example-choice]")
+        .forEach((button) =>
+          button.addEventListener("click", () => {
+            visual
+              .querySelectorAll("[data-example-choice]")
+              .forEach((other) =>
+                other.setAttribute("aria-pressed", String(other === button)),
+              );
+            visual
+              .querySelectorAll<HTMLElement>("[data-example-scene]")
+              .forEach((scene) => {
+                scene.hidden =
+                  scene.dataset.exampleScene !== button.dataset.exampleChoice;
+              });
+          }),
+        );
+    });
+</script>

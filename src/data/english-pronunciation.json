@@ -1,0 +1,2734 @@
+{
+  "sibling": {
+    "ipa": "/ˈsɪblɪŋ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/sibling",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "relative": {
+    "ipa": "[ˈɹɛl.ə.tʰɪv]",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/relative",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "parent": {
+    "ipa": "/ˈpɛəɹənt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/parent",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "adult": {
+    "ipa": "/əˈdʌlt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/adult",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "child": {
+    "ipa": "/t͡ʃaɪld/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/child",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "friend": {
+    "ipa": "/fɹɛnd/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/friend",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "neighbour": {
+    "ipa": "/ˈneɪbə/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/neighbour",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "age": {
+    "ipa": "/eɪd͡ʒ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/age",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "surname": {
+    "ipa": "/ˈsɜːneɪm/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/surname",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "relationship": {
+    "ipa": "/ɹɪˈleɪʃ(ə)nʃɪp/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/relationship",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "room": {
+    "ipa": "/ɹuːm/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/room",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "kitchen": {
+    "ipa": "/ˈkɪt͡ʃən/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/kitchen",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "window": {
+    "ipa": "/ˈwɪndəʊ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/chaff",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "chair": {
+    "ipa": "/t͡ʃɛə(ɹ)/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/chair",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "table": {
+    "ipa": "/ˈteɪbəl/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/table",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "blanket": {
+    "ipa": "/ˈblæŋkɪt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/blanket",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "mirror": {
+    "ipa": "/ˈmɘ.ɹɘ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/mirror",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "shelf": {
+    "ipa": "/ʃɛlf/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/shelf",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "rent": {
+    "ipa": "/ɹɛnt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/rent",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "tidy": {
+    "ipa": "/ˈtaɪdi/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/tidy",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "lesson": {
+    "ipa": "/ˈlɛsn̩/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/lesson",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "revise": {
+    "ipa": "/ɹɪˈvaɪ̯z/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/revise",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "example": {
+    "ipa": "/əɡˈzæmpl̩/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/example",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "explain": {
+    "ipa": "/ɛkˈspleɪn/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/explain",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "mistake": {
+    "ipa": "/mɪˈsteɪk/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/mistake",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "knowledge": {
+    "ipa": "/ˈnɒlɪdʒ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/knowledge",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "skill": {
+    "ipa": "/skɪl/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/skill",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "second": {
+    "ipa": "/ˈsɛkɪnd/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/second",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "twelve": {
+    "ipa": "/twɛlv/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/twelve",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "blue": {
+    "ipa": "/bluː/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/blue",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "first": {
+    "ipa": "/fɪrst/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/first",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "green": {
+    "ipa": "/ɡɹiːn/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/green",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "hundred": {
+    "ipa": "/ˈhʌndɚd/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/hundred",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "quarter": {
+    "ipa": "/ˈkoː.tɘ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/quarter",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "month": {
+    "ipa": "/mʌnθ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/month",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "vegetable": {
+    "ipa": "/ˈvɛd͡ʒtəbəl/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/vegetable",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "fruit": {
+    "ipa": "/fɹuːt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/fruit",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "water": {
+    "ipa": "/ˈwoːtə/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/water",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "hungry": {
+    "ipa": "/ˈhʌŋ.ɡɹi/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/hungry",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "order": {
+    "ipa": "/ˈɔːdə/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/order",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "price": {
+    "ipa": "/pɹaɪs/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/price",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "receipt": {
+    "ipa": "/ɹɪˈsiːt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/receipt",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "change": {
+    "ipa": "/tʃeɪndʒ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/change",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "headache": {
+    "ipa": "/ˈhɛdeɪk/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/headache",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "fever": {
+    "ipa": "/ˈfiːvə/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/fever",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "cough": {
+    "ipa": "/kɑf/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/cough",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "medicine": {
+    "ipa": "/ˈmed(ɪ).sn̩/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/medicine",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "appointment": {
+    "ipa": "/əˈpɔɪnt.mɛnt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/appointment",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "exercise": {
+    "ipa": "/ˈɛk.sə.saɪz/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/exercise",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "rest": {
+    "ipa": "/ɹɛst/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/rest",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "recover": {
+    "ipa": "/ɹɪˈkʌvə/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/recover",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "balanced": {
+    "ipa": "/ˈbælənst/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/balance",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "healthy": {
+    "ipa": "/ˈhɛl.θi/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/healthy",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "brush": {
+    "ipa": "/bɹʌʃ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/brush",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "routine": {
+    "ipa": "/ɹuːˈtiːn/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/routine",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "practise": {
+    "ipa": "/ˈpɹæktɪs/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/practise",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "relax": {
+    "ipa": "/ɹɪˈlæks/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/relax",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "prefer": {
+    "ipa": "/pɹɪˈfɜː/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/prefer",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "join": {
+    "ipa": "/ˈdʒɔɪn/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/join",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "station": {
+    "ipa": "/ˈsteɪʃən/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/station",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "library": {
+    "ipa": "/ˈlaɪbɹi/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/library",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "hospital": {
+    "ipa": "/ˈhɒs.pɪ.tl̩/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/hospital",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "airport": {
+    "ipa": "/ˈɛə.pɔːt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/airport",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "journey": {
+    "ipa": "/ˈd͡ʒɜːni/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/journey",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "ticket": {
+    "ipa": "/ˈtɪkɪt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/ticket",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "direction": {
+    "ipa": "/d(a)ɪˈɹɛk.ʃən/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/direction",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "traffic": {
+    "ipa": "/ˈtɹæfɪk/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/traffic",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "abroad": {
+    "ipa": "/əˈbɹɔːd/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/abroad",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "accommodation": {
+    "ipa": "/ə.ˌkɒm.ə.ˈdeɪ.ʃən/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/accommodation",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "animal": {
+    "ipa": "/ˈænɪməl/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/animal",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "forest": {
+    "ipa": "/ˈfɒɹɪst/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/forest",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "weather": {
+    "ipa": "/ˈwɛðə/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/weather",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "climate": {
+    "ipa": "/ˈklaɪmɪt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/climate",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "pollution": {
+    "ipa": "/pəˈl(j)uːʃn̩/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/pollution",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "recycle": {
+    "ipa": "/ɹiˈsaɪkəl/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/recycle",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "river": {
+    "ipa": "/ˈɹɪvə/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/river",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "device": {
+    "ipa": "/dəˈvaɪs/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/device",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "screen": {
+    "ipa": "/skɹiːn/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/screen",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "download": {
+    "ipa": "/ˈdaʊnˌləʊd/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/download",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "password": {
+    "ipa": "/ˈpæswɜːd/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/password",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "upload": {
+    "ipa": "/əpˈləʊd/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/upload",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "search": {
+    "ipa": "/sɜːt͡ʃ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/search",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "source": {
+    "ipa": "/sɔːs/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/source",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "reliable": {
+    "ipa": "/ɹɪˈlaɪəbəl/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/reliable",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "privacy": {
+    "ipa": "/ˈpɹaɪv.ə.sɪ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/privacy",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "career": {
+    "ipa": "/kəˈɹɪə/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/career",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "apply": {
+    "ipa": "/əˈplaɪ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/apply",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "interview": {
+    "ipa": "/ˈɪntəvjuː/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/interview",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "experience": {
+    "ipa": "/ɪkˈspɪə.ɹɪəns/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/experience",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "qualification": {
+    "ipa": "/ˌkwɒlɪfɪˈkeɪʃən/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/qualification",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "responsibility": {
+    "ipa": "/ɹɪˌspɑnsəˈbɪlɪɾi/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/responsibility",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "goal": {
+    "ipa": "/ɡɒʊl/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/goal",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "community": {
+    "ipa": "/k(ə)ˈmjunəti/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/community",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "volunteer": {
+    "ipa": "/vɒl.ənˈtɪə/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/volunteer",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "tradition": {
+    "ipa": "/tɹəˈdɪʃn̩/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/tradition",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "festival": {
+    "ipa": "/ˈfɛstəvəl/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/festival",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "culture": {
+    "ipa": "/ˈkʌlt͡ʃə/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/culture",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "respect": {
+    "ipa": "/ɹɪˈspɛkt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/respect",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "charity": {
+    "ipa": "/ˈtʃæɹɪti/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/charity",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "local": {
+    "ipa": "/ˈləʊkl̩/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/local",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "heritage": {
+    "ipa": "/ˈhɛɹɪtɪd͡ʒ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/heritage",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "generation": {
+    "ipa": "/ˌd͡ʒɛnəˈɹeɪʃən/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/generation",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "happy": {
+    "ipa": "/ˈhæpiː/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/happy",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "excited": {
+    "ipa": "/ɪkˈsaɪtɪd/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/excite",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "boring": {
+    "ipa": "/ˈbɔːɹɪŋ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/bore",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "bored": {
+    "ipa": "/bɔːd/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/bore",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "patient": {
+    "ipa": "/ˈpeɪʃənt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/patient",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "worried": {
+    "ipa": "/ˈwʌɹid/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/worried",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "confident": {
+    "ipa": "/ˈkɒn.fɪ.dənt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/confidant",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "curious": {
+    "ipa": "/ˈkjɔː-/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/curious",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "honest": {
+    "ipa": "/ˈɒnɪst/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/honest",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "population": {
+    "ipa": "/ˌpɒpjʊˈleɪʃən/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/population",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "development": {
+    "ipa": "/dɪˈvɛləpmənt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/development",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "equality": {
+    "ipa": "/ɪˈkwɒl.ɪ.ti/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/equality",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "evidence": {
+    "ipa": "[ˈɛvəɾəns]",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/evidence",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "benefit": {
+    "ipa": "/ˈbɛn.ɪ.fɪt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/benefit",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "challenge": {
+    "ipa": "/ˈtʃæl.əndʒ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/challenge",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "solution": {
+    "ipa": "/səˈl(j)uːʃən/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/solution",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "however": {
+    "ipa": "/hɑʊˈɛvə/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/however",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "therefore": {
+    "ipa": "/ˈðɛəfɔː/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/therefore",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "although": {
+    "ipa": "/ɔːlˈðəʊ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/although",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "unless": {
+    "ipa": "/ənˈlɛs/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/unless",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "instead": {
+    "ipa": "/ɪnˈstɛd/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/instead",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "especially": {
+    "ipa": "/əˈspɛʃ(ə)li/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/especially",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "compare": {
+    "ipa": "/kəmˈpɛə/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/compare",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "contrast": {
+    "ipa": "/kənˈtrɑːst/",
+    "source": "English Foundations · editorial IPA (verb)",
+    "sourceUrl": null,
+    "referenceUrl": "https://dictionary.cambridge.org/pronunciation/english/contrast",
+    "license": null
+  },
+  "identify": {
+    "ipa": "/aɪˈdɛn.tɪ.faɪ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/identify",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "describe": {
+    "ipa": "/dəˈskɹaɪb/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/describe",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "define": {
+    "ipa": "/dɪˈfaɪn/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/define",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "predict": {
+    "ipa": "/pɹɪˈdɪkt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/predict",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "infer": {
+    "ipa": "/ɪnˈfɜː/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/infer",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "conclude": {
+    "ipa": "/kən.ˈkluːd/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/conclude",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "review": {
+    "ipa": "/ɹɪˈvjuː/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/review",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "concentrate": {
+    "ipa": "/ˈkɒn.sən.tɹeɪt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/concentrate",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "prepare": {
+    "ipa": "/pɹɪˈpɛə/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/prepare",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "focus": {
+    "ipa": "/ˈfəʊ.kəs/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/focus",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "record": {
+    "ipa": "/rɪˈkɔːd/",
+    "source": "English Foundations · editorial IPA (verb)",
+    "sourceUrl": null,
+    "referenceUrl": "https://dictionary.cambridge.org/pronunciation/english/record",
+    "license": null
+  },
+  "notice": {
+    "ipa": "/ˈnəʊtɪs/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/notice",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "highlight": {
+    "ipa": "/ˈhaɪ.ˌlaɪt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/highlight",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "forget": {
+    "ipa": "/fəˈɡɛt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/forget",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "understand": {
+    "ipa": "/ˌɞndəɹˈstand/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/understand",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "remember": {
+    "ipa": "/ɹɪˈmɛmbə/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/remember",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "discuss": {
+    "ipa": "/dɪsˈkʊs/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/discuss",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "suggest": {
+    "ipa": "/səˈdʒɛst/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/suggest",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "recommend": {
+    "ipa": "/ɹɛkəˈmɛnd/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/recommend",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "persuade": {
+    "ipa": "/pəˈsweɪd/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/persuade",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "convince": {
+    "ipa": "/kənˈvɪns/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/convince",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "inform": {
+    "ipa": "/ɪnˈfɔːm/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/inform",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "remind": {
+    "ipa": "/ɹəˈmaɪnd/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/remind",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "reply": {
+    "ipa": "/ɹɪˈplaɪ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/reply",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "pronounce": {
+    "ipa": "/pɹəˈnaʊns/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/pronounce",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "express": {
+    "ipa": "/ɛk.ˈspɹɛs/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/express",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "translate": {
+    "ipa": "/ˈtɹɛnzlæet/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/translate",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "interrupt": {
+    "ipa": "/ˌɪntəˈɹʌpt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/interrupt",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "arrangement": {
+    "ipa": "/əˈɹeɪnd͡ʒmənt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/arrangement",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "schedule": {
+    "ipa": "/ˈskɛ.dʒu.əl/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/schedule",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "colleague": {
+    "ipa": "/ˈkɒliːɡ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/colleague",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "task": {
+    "ipa": "/tɑːsk/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/task",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "employer": {
+    "ipa": "/ɛmplɔɪˈə/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/employer",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "employee": {
+    "ipa": "/(ˌ)ɪm-/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/employee",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "requirement": {
+    "ipa": "/ɹɪˈkwʌɪəm(ə)nt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/requirement",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "achievement": {
+    "ipa": "/əˈtʃiːvmənt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/achievement",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "ambition": {
+    "ipa": "/æmˈbɪ.ʃən/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/ambition",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "avoid": {
+    "ipa": "/əˈvɔɪd/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/avoid",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "manage": {
+    "ipa": "/ˈmænɪdʒ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/manage",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "afford": {
+    "ipa": "/əˈfɔːd/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/afford",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "allow": {
+    "ipa": "/əˈlaʊ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/allow",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "arrange": {
+    "ipa": "/əˈɹeɪndʒ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/arrange",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "depend": {
+    "ipa": "/dɪˈpɛnd/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/depend",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "involve": {
+    "ipa": "/ɪnˈvɒlv/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/involve",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "require": {
+    "ipa": "/ɹɪˈkwaɪə/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/require",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "provide": {
+    "ipa": "/pɹəˈvaɪd/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/provide",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "support": {
+    "ipa": "/səˈpɔːt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/support",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "aware": {
+    "ipa": "/əˈweːɹ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/aware",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "available": {
+    "ipa": "/əˈveɪləb(ə)l/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/available",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "capable": {
+    "ipa": "/ˈkeɪpəbl̩/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/capable",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "common": {
+    "ipa": "/ˈkɒmən/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/common",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "certain": {
+    "ipa": "/ˈsɝtn̩/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/certain",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "convenient": {
+    "ipa": "/kənˈviːniənt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/convenient",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "effective": {
+    "ipa": "/əˈfɛktɪv/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/effective",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "efficient": {
+    "ipa": "/əˈfɪʃənt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/efficient",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "essential": {
+    "ipa": "/ɪˈsɛn.ʃəl/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/essential",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "familiar": {
+    "ipa": "/fəˈmɪl.i.ə/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/familiar",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "flexible": {
+    "ipa": "/ˈflɛk.sə.bəl/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/flexible",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "independent": {
+    "ipa": "/ɪndɪˈpɛndənt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/independent",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "likely": {
+    "ipa": "/ˈlaɪkli/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/likely",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "obvious": {
+    "ipa": "/ˈɒ.vɪəs/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/obvious",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "ordinary": {
+    "ipa": "/ˈɔːdənɹi/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/ordinary",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "recent": {
+    "ipa": "/ˈɹiːsənt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/recent",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "relevant": {
+    "ipa": "/ˈɹɛləvənt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/relevant",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "similar": {
+    "ipa": "/ˈsɪmələ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/similar",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "specific": {
+    "ipa": "/spəˈsɪf.ɪk/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/specific",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "suitable": {
+    "ipa": "/ˈsuːtəbl/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/suitable",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "temporary": {
+    "ipa": "/ˈtɛmpəɹi/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/temporary",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "typical": {
+    "ipa": "/ˈtɪpɪkl̩/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/typical",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "valuable": {
+    "ipa": "/ˈvæljuəbl̩/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/valuable",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "destination": {
+    "ipa": "/dɛstɪˈneɪʃən/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/destination",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "departure": {
+    "ipa": "/dɪˈpɑː(ɹ)tjə(ɹ)/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/departure",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "arrival": {
+    "ipa": "/əˈɹaɪ.vəl/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/arrival",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "unusual": {
+    "ipa": "/ʌnˈjuːʒuəl/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/unusual",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "route": {
+    "ipa": "/ɹʉːt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/route",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "distance": {
+    "ipa": "/ˈdɪs.təns/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/distance",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "entrance": {
+    "ipa": "/ˈɛn.tɹəns/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/entrance",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "exit": {
+    "ipa": "/ˈɛksɪt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/exit",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "remote": {
+    "ipa": "[ɹəˈməʊt]",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/remote",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "crowded": {
+    "ipa": "/ˈkɹaʊdɪd/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/crowd",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "delay": {
+    "ipa": "/dɪˈleɪ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/delay",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "habit": {
+    "ipa": "/ˈhæbət/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/habit",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "mental": {
+    "ipa": "/ˈmɛntəl/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/mental",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "physical": {
+    "ipa": "/ˈfɪzɪkəl/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/physical",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "energy": {
+    "ipa": "/ˈɛnəd͡ʒi/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/energy",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "pressure": {
+    "ipa": "[ˈpɹɛʃ.ə(ɹ)]",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/pressure",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "stress": {
+    "ipa": "/stɹɛs/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/distress",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "access": {
+    "ipa": "/ˈæksɛs/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/access",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "behaviour": {
+    "ipa": "/bɪˈheɪvjə/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/behaviour",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "citizen": {
+    "ipa": "/ˈsɪtɪzən/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/citizen",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "resource": {
+    "ipa": "/ɹɪˈsɔɹs/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/resource",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "species": {
+    "ipa": "/ˈspiːsiːz/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/species",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "conservation": {
+    "ipa": "/ˌkɑnsə(ɹ)ˈveɪʃən/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/conservation",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "wildlife": {
+    "ipa": "/ˈwaɪldlaɪf/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/wildlife",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "approach": {
+    "ipa": "/əˈpɹəʊt͡ʃ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/approach",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "aspect": {
+    "ipa": "/ˈæspɛkt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/aspect",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "concept": {
+    "ipa": "/ˈkɒn.sɛpt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/concept",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "context": {
+    "ipa": "/ˈkɒntɛkst/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/context",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "factor": {
+    "ipa": "/ˈfæktə/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/factor",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "feature": {
+    "ipa": "/ˈfiːtʃə/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/feature",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "method": {
+    "ipa": "/ˈmɛθəd/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/method",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "function": {
+    "ipa": "/ˈfʌŋ(k)ʃən/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/function",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "process": {
+    "ipa": "/ˈpɹoʊsɛs/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/process",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "range": {
+    "ipa": "/ɹeɪndʒ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/range",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "principle": {
+    "ipa": "/ˈpɹɪnsəpəl/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/principle",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "research": {
+    "ipa": "/ɹɪˈsɜːtʃ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/research",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "response": {
+    "ipa": "/ɹɪˈspɒns/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/response",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "structure": {
+    "ipa": "/ˈstɹʌktʃə(ɹ)/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/structure",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "theory": {
+    "ipa": "/ˈθiːəɹi/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/theory",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "moreover": {
+    "ipa": "/mɔːˈɹəʊvə/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/moreover",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "nevertheless": {
+    "ipa": "/ˈnɛvəðəlɛs/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/nevertheless",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "otherwise": {
+    "ipa": "/ˈʌð.əˌwaɪz/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/otherwise",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "whereas": {
+    "ipa": "/weəɹˈæz/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/whereas",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "meanwhile": {
+    "ipa": "/ˈmiːnhwaɪl/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/meanwhile",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "consequently": {
+    "ipa": "/ˈkɒnsɪˌkwɛntli/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/consequently",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "probably": {
+    "ipa": "/ˈpɹɒbli/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/probably",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "approximately": {
+    "ipa": "/əˈpɹɒk.sɪ.mət.li/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/approximately",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "frequently": {
+    "ipa": "/ˈfɹiː.kwənt.li/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/frequently",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "rarely": {
+    "ipa": "/ˈɹɛːli/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/rarely",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "exam": {
+    "ipa": "/ɛɡˈzæm/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/exam",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "subject": {
+    "ipa": "/ˈsʌb.dʒɪkt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/subject",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "homework": {
+    "ipa": "/ˈhəʊmˌwɜːk/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/homework",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "meal": {
+    "ipa": "/miːl/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/meal",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "deadline": {
+    "ipa": "/ˈdɛdˌlaɪn/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/deadline",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "rice": {
+    "ipa": "/ɹaɪs/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/rice",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "spend": {
+    "ipa": "/spɛnd/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/spend",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "reduce": {
+    "ipa": "/ɹɪˈdjuːs/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/reduce",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "hobby": {
+    "ipa": "/ˈhɒ.bi/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/hobby",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "collect": {
+    "ipa": "/kəˈlɛkt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/collect",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "protect": {
+    "ipa": "/pɹəˈtɛkt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/protect",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "sustainable": {
+    "ipa": "/səˈsteɪnəbəl/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/sustainable",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "opportunity": {
+    "ipa": "/ˌɒp.əˈtjuː.nɪ.tɪ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/opportunity",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "improve": {
+    "ipa": "/ɪmˈpɹuːv/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/improve",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "achieve": {
+    "ipa": "/əˈtʃiːv/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/achieve",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "responsible": {
+    "ipa": "/ɹɪˈspɒnsəbl̩/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/responsible",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "environment": {
+    "ipa": "/-mɪnt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/environment",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "assume": {
+    "ipa": "/əˈsuːm/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/assume",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "consider": {
+    "ipa": "/kənˈsɪdə/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/consider",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "recognise": {
+    "ipa": "/ˈɹɛkənaɪz/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/recognise",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "mention": {
+    "ipa": "/ˈmɛnʃən/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/mention",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "salary": {
+    "ipa": "/ˈsælɚi/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/salary",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "training": {
+    "ipa": "/ˈtɹeɪnɪŋ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/train",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "profession": {
+    "ipa": "/pɹəˈfɛʃən/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/profession",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "encourage": {
+    "ipa": "/ɪnˈkʌɹɪdʒ/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/encourage",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "prevent": {
+    "ipa": "/pɹəˈvɛnt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/prevent",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "accurate": {
+    "ipa": "/ˈæk.jə.ɹɪt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/accurate",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "previous": {
+    "ipa": "/ˈpɹiːvɪəs/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/previous",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "symptom": {
+    "ipa": "/ˈsɪm(p)təm/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/symptom",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "treatment": {
+    "ipa": "/ˈtɹiːtmənt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/treatment",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "injury": {
+    "ipa": "/ˈɪn.dʒə.ɹi/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/injury",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "waste": {
+    "ipa": "/weɪst/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/waste",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "consume": {
+    "ipa": "/kənˈsjuːm/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/consume",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "contribute": {
+    "ipa": "/kənˈt(ʃ)ɹɪb.juːt/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/contribute",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "eventually": {
+    "ipa": "/ɪ.ˈvɛn.tjʊ.li/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/eventually",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "gradually": {
+    "ipa": "/ˈɡɹædʒuəli/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/gradually",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "particularly": {
+    "ipa": "/pəˈtɪkjəli/",
+    "source": "Free Dictionary API / Wiktionary",
+    "sourceUrl": "https://en.wiktionary.org/wiki/particularly",
+    "license": {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "Monday": {
+    "ipa": "/ˈmʌndeɪ/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "wake up": {
+    "ipa": "/weɪk ʌp/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "artificial intelligence": {
+    "ipa": "/ˌɑːtɪˈfɪʃəl ɪnˈtelɪdʒəns/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "education": {
+    "ipa": "/ˌedʒʊˈkeɪʃən/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "impact": {
+    "ipa": "/ˈɪmpækt/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "make a mistake": {
+    "ipa": "/meɪk ə mɪˈsteɪk/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "do homework": {
+    "ipa": "/duː ˈhəʊmwɜːk/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "take a break": {
+    "ipa": "/teɪk ə breɪk/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "pay attention": {
+    "ipa": "/peɪ əˈtenʃən/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "catch a bus": {
+    "ipa": "/kætʃ ə bʌs/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "make a decision": {
+    "ipa": "/meɪk ə dɪˈsɪʒən/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "look up": {
+    "ipa": "/lʊk ʌp/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "find out": {
+    "ipa": "/faɪnd aʊt/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "give up": {
+    "ipa": "/ɡɪv ʌp/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "look after": {
+    "ipa": "/lʊk ˈɑːftə/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "in addition": {
+    "ipa": "/ɪn əˈdɪʃən/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "for example": {
+    "ipa": "/fər ɪɡˈzɑːmpəl/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "as a result": {
+    "ipa": "/æz ə rɪˈzʌlt/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "in contrast": {
+    "ipa": "/ɪn ˈkɒntrɑːst/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "analyse": {
+    "ipa": "/ˈænəlaɪz/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "summarise": {
+    "ipa": "/ˈsʌməraɪz/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "memorise": {
+    "ipa": "/ˈmeməraɪz/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "organise": {
+    "ipa": "/ˈɔːɡənaɪz/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "repeat": {
+    "ipa": "/rɪˈpiːt/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "progress": {
+    "ipa": "/ˈprəʊɡres/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "confidence": {
+    "ipa": "/ˈkɒnfɪdəns/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "respond": {
+    "ipa": "/rɪˈspɒnd/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "project": {
+    "ipa": "/ˈprɒdʒekt/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "appropriate": {
+    "ipa": "/əˈprəʊpriət/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "complex": {
+    "ipa": "/ˈkɒmpleks/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "particular": {
+    "ipa": "/pəˈtɪkjələ/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "practical": {
+    "ipa": "/ˈpræktɪkəl/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  },
+  "renewable": {
+    "ipa": "/rɪˈnjuːəbəl/",
+    "source": "English Foundations · editorial IPA",
+    "sourceUrl": null,
+    "license": null
+  }
+}

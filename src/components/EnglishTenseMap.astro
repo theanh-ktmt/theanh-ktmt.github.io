@@ -1,0 +1,98 @@
+---
+interface Props {
+  lang?: "en" | "vi";
+}
+const vi = Astro.props.lang === "vi";
+const paths: Record<string, string> = {
+  "present-simple": "grade-03/present-simple",
+  "present-continuous": "grade-03/present-continuous",
+  "present-perfect": "grade-08/present-perfect",
+  "past-simple": "grade-05/past-simple",
+  "past-continuous": "grade-08/past-continuous",
+  "past-perfect": "grade-09/past-perfect",
+  "will-going": "grade-05/future-simple",
+};
+const rows = [
+  [
+    "Present",
+    ["I work.", "I am working.", "I have worked.", "I have been working."],
+    [
+      "present-simple",
+      "present-continuous",
+      "present-perfect",
+      "present-perfect-continuous",
+    ],
+  ],
+  [
+    "Past",
+    ["I worked.", "I was working.", "I had worked.", "I had been working."],
+    [
+      "past-simple",
+      "past-continuous",
+      "past-perfect",
+      "past-perfect-continuous",
+    ],
+  ],
+  [
+    "Future",
+    [
+      "I will work.",
+      "I will be working.",
+      "I will have worked.",
+      "I will have been working.",
+    ],
+    [
+      "will-going",
+      "future-continuous",
+      "future-perfect",
+      "future-perfect-continuous",
+    ],
+  ],
+] as const;
+---
+
+<div
+  class="ef-tense-map ef-table-scroll"
+  role="region"
+  tabindex="0"
+  aria-label="Twelve tense forms"
+>
+  <table>
+    <caption>
+      {vi
+        ? "12 dạng thì — chọn một ô để học chi tiết."
+        : "12 forms at a glance — follow a link to study one."}
+    </caption>
+    <thead>
+      <tr>
+        <th scope="col">Time</th>
+        {["Simple", "Continuous", "Perfect", "Perfect continuous"].map(
+          (title) => (
+            <th scope="col">{title}</th>
+          ),
+        )}
+      </tr>
+    </thead>
+    <tbody>
+      {rows.map(([time, forms, ids], i) => (
+        <tr>
+          <th scope="row">{time}</th>
+          {forms.map((form, j) => (
+            <td>
+              <a
+                href={`/blogs/english-foundations/${paths[ids[j]] || "grade-10/tenses-and-time-clauses"}.html#tense-${ids[j]}`}
+              >
+                {form}
+              </a>
+            </td>
+          ))}
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+<p class="ef-map-note">
+  {vi
+    ? "Đây là hệ thống “12 thì” quen thuộc trong tài liệu học. Tiếng Anh còn diễn đạt tương lai bằng going to và hiện tại tiếp diễn."
+    : "These are the familiar “12 tenses” used in learning materials. English also uses other forms for future time, including going to and present continuous."}
+</p>

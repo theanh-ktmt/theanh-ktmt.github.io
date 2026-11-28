@@ -1,0 +1,413 @@
+// Generated dictionary UI; edit drafts/english-foundations/dictionary.mjs.
+import { stopSpeaking } from './english-speech.js';
+// Browser-only prototype; no keys, scraping, paid endpoints or automatic page uploads.
+export function lookupKind(text) {
+  const normalized = text
+    .trim()
+    .replace(/^[“”"'‘’.,!?;:()\[\]]+|[“”"'‘’.,!?;:()\[\]]+$/g, "")
+    .trim();
+  return {
+    text: /^[a-z]+(?:['’-][a-z]+)*$/i.test(normalized)
+      ? normalized
+      : text.trim(),
+    kind: /^[a-z]+(?:['’-][a-z]+)*$/i.test(normalized) ? "word" : "translation",
+  };
+}
+const cache = new Map();
+function safeURL(value) {
+  try {
+    const u = new URL(value);
+    return u.protocol === "https:" ? u.href : null;
+  } catch {
+    return null;
+  }
+}
+function el(tag, text, className) {
+  const e = document.createElement(tag);
+  if (text !== undefined) e.textContent = text;
+  if (className) e.className = className;
+  return e;
+}
+function link(label, url) {
+  const a = el("a", label);
+  a.href = url;
+  a.target = "_blank";
+  a.rel = "noopener noreferrer";
+  return a;
+}
+async function json(url, signal) {
+  if (cache.has(url)) return cache.get(url);
+  const response = await fetch(url, {
+    signal,
+    credentials: "omit",
+    referrerPolicy: "no-referrer",
+  });
+  if (!response.ok)
+    throw Error(
+      response.status === 429
+        ? "Too many requests. Try again shortly."
+        : response.status === 404
+          ? "Word not found. Try its base form or Oxford below."
+          : "Service unavailable. Try a link below.",
+    );
+  const data = await response.json();
+  if (
+    url.includes("mymemory") &&
+    (Number(data.responseStatus) !== 200 || data.quotaFinished)
+  )
+    throw Error(
+      "Translation unavailable. Try Google Translate below.",
+    );
+  if (cache.size >= 50) cache.delete(cache.keys().next().value);
+  cache.set(url, data);
+  return data;
+}
+function decode(text) {
+  const node = document.createElement("textarea");
+  node.innerHTML = String(text);
+  return node.value;
+}
+// Listen shares the same device voice as lesson examples.
+function pronunciation(text) {
+  const root = el('div', undefined, 'dictionary-pronunciation');
+  const listen = el('button', 'Listen');
+  listen.type = 'button';
+  listen.dataset.speak = text;
+  listen.setAttribute('aria-label', 'Listen: ' + text);
+  listen.setAttribute('aria-pressed', 'false');
+  listen.title = 'Device voice';
+  root.append(listen);
+  return { element: root, stop: stopSpeaking };
+}
+export function mountDictionary({ vocabulary = [] } = {}) {
+  const launch = document.querySelector("#dictionary-launch");
+  const action = document.querySelector("#selection-lookup");
+  const dialog = document.querySelector("#dictionary");
+  const input = document.querySelector("#dictionary-input");
+  const form = document.querySelector("#dictionary-form");
+  const result = document.querySelector("#dictionary-result");
+  const hint = document.querySelector("#dictionary-mode");
+  let activePronunciation;
+  let selected = "",
+    controller,
+    sequence = 0,
+    lastFocus = launch,
+    timer;
+  function open(value = "") {
+    lastFocus = document.activeElement;
+    if (!dialog.open) {
+      if (matchMedia("(max-width: 700px)").matches) dialog.showModal();
+      else dialog.show();
+    }
+    action.hidden = true;
+    if (value) {
+      input.value = value;
+      run(value);
+    } else {
+      input.focus();
+    }
+  }
+  launch.addEventListener("click", () => open(selected));
+  action.addEventListener("pointerdown", (e) => e.preventDefault());
+  launch.addEventListener("pointerdown", (e) => { if (selected) e.preventDefault(); });
+  action.addEventListener("click", () => open(selected));
+  document
+    .querySelector("#dictionary-close")
+    .addEventListener("click", () => dialog.close());
+  dialog.addEventListener("close", () => {
+    activePronunciation?.stop();
+    controller?.abort();
+    sequence++;
+    if (result.getAttribute("aria-busy") === "true") {
+      result.replaceChildren(
+        el("p", "Search stopped. Try again.", "muted"),
+      );
+    }
+    result.removeAttribute("aria-busy");
+    (lastFocus?.isConnected ? lastFocus : launch).focus();
+  });
+  window.addEventListener("pagehide", () => activePronunciation?.stop());
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) activePronunciation?.stop();
+  });
+  dialog.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      e.preventDefault();
+      dialog.close();
+    }
+  });
+  dialog.addEventListener("click", (e) => {
+    if (e.target === dialog) {
+      const r = dialog.getBoundingClientRect();
+      if (e.clientY < r.top || e.clientX < r.left || e.clientX > r.right)
+        dialog.close();
+    }
+  });
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    run(input.value);
+  });
+  input.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.shiftKey) {
+      e.preventDefault();
+      form.requestSubmit();
+    }
+  });
+  input.addEventListener("input", () => {
+    form.querySelector("[type=submit]").textContent =
+      lookupKind(input.value).kind === "word" ? "Look up" : "Translate";
+    hint.textContent =
+      lookupKind(input.value).kind === "word"
+        ? "EN · VI"
+        : "EN → VI";
+  });
+  document.addEventListener("selectionchange", () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      const selection = getSelection();
+      if (!selection || selection.isCollapsed) {
+        if (action.matches(":active") || launch.matches(":active") || dialog.open) return;
+        selected = "";
+        action.hidden = true;
+        launch.textContent = "Look up";
+        return;
+      }
+      const anchor = selection.anchorNode?.parentElement;
+      if (
+        !anchor?.closest("#reading-content") ||
+        anchor.closest("button,input,textarea,dialog")
+      )
+        return;
+      selected = selection.toString().trim().replace(/\s+/g, " ");
+      if (!selected || selected.length > 500) {
+        selected = "";
+        action.hidden = true;
+        return;
+      }
+      const kind = lookupKind(selected).kind;
+      launch.textContent =
+        kind === "word" ? "Look up" : "Translate";
+      action.hidden = false;
+      action.textContent = kind === "word" ? "Look up" : "Translate";
+      if (matchMedia("(pointer:fine) and (min-width:701px)").matches) {
+        const box = selection.getRangeAt(0).getBoundingClientRect();
+        action.hidden = false;
+        action.textContent = kind === "word" ? "Look up" : "Translate";
+        action.style.left =
+          Math.max(8, Math.min(innerWidth - 110, box.left)) + "px";
+        action.style.top =
+          Math.max(8, Math.min(innerHeight - 50, box.bottom + 8)) + "px";
+      }
+    }, 180);
+  });
+  document.addEventListener(
+    "scroll",
+    () => {
+      action.hidden = true;
+    },
+    true,
+  );
+  async function run(raw) {
+    const query = lookupKind(raw);
+    input.value = query.text;
+    if (!query.text) {
+      input.focus();
+      return;
+    }
+    controller?.abort();
+    activePronunciation?.stop();
+    const runId = ++sequence;
+    result.removeAttribute("aria-busy");
+    const bytes = new TextEncoder().encode(query.text).length;
+    if (bytes > 500 || /[\r\n]{2}/.test(query.text)) {
+      result.replaceChildren(
+        el(
+          "p",
+          "Text too long. Use a word or short sentence.",
+          "error",
+        ),
+      );
+      return;
+    }
+    controller = new AbortController();
+    const signal = controller.signal;
+    const timeout = setTimeout(
+      () => controller?.signal === signal && controller.abort(),
+      10000,
+    );
+    form.querySelector("[type=submit]").textContent =
+      query.kind === "word" ? "Look up" : "Translate";
+    hint.textContent =
+      query.kind === "word"
+        ? "EN · VI"
+        : "EN → VI";
+    result.replaceChildren();
+    result.setAttribute("aria-busy", "true");
+    const title = el("h3", query.text);
+    result.append(title);
+    activePronunciation = pronunciation(query.text);
+    const currentPronunciation = activePronunciation;
+    result.append(currentPronunciation.element);
+    const en = el("section");
+    const vi = el("section");
+    if (query.kind === "word") {
+      en.append(el("h4", "English"), el("p", "Looking up…", "muted"));
+      result.append(en);
+    }
+    vi.append(
+      el(
+        "h4",
+        query.kind === "word" ? "Vietnamese" : "Vietnamese",
+      ),
+      el("p", "Translating…", "muted"),
+    );
+    result.append(vi);
+    const fallback = el("nav", undefined, "dictionary-links");
+    fallback.setAttribute("aria-label", "Look up in another source");
+    if (query.kind === "word") {
+      fallback.append(
+        link(
+          "Oxford ↗",
+          "https://www.oxfordlearnersdictionaries.com/search/english/?q=" +
+            encodeURIComponent(query.text),
+        ),
+      );
+      fallback.append(
+        link(
+          "Cambridge EN–VI ↗",
+          "https://dictionary.cambridge.org/dictionary/english-vietnamese/" +
+            encodeURIComponent(query.text.toLowerCase()),
+        ),
+      );
+    }
+    fallback.append(
+      link(
+        "Google Translate ↗",
+        "https://translate.google.com/?sl=en&tl=vi&text=" +
+          encodeURIComponent(query.text) +
+          "&op=translate",
+      ),
+    );
+    result.append(fallback);
+    const isCurrent = () => runId === sequence && dialog.open;
+    const failure = (host, error) => {
+      if (isCurrent())
+        host.replaceChildren(
+          el(
+            "p",
+            error.name === "AbortError"
+              ? "Timed out. Retry or use a link below."
+              : error.message,
+            "error",
+          ),
+        );
+    };
+    const tasks = [];
+    if (query.kind === "word")
+      tasks.push(
+        (async () => {
+          try {
+            const data = await json(
+              "https://api.dictionaryapi.dev/api/v2/entries/en/" +
+                encodeURIComponent(query.text.toLowerCase()),
+              signal,
+            );
+            if (!isCurrent()) return;
+            if (!Array.isArray(data) || !data.length)
+              throw Error("No definition found.");
+            en.replaceChildren(el("h4", "English"));
+            for (const entry of data.slice(0, 1)) {
+              const phonetic =
+                entry.phonetic || entry.phonetics?.find((p) => p.text)?.text;
+              if (phonetic) en.append(el("p", phonetic, "phonetic"));
+              for (const meaning of (entry.meanings || []).slice(0, 3)) {
+                en.append(el("p", meaning.partOfSpeech, "dictionary-pos"));
+                const list = el("ol");
+                for (const d of (meaning.definitions || []).slice(0, 2)) {
+                  const item = el("li", d.definition);
+                  if (d.example)
+                    item.append(el("p", d.example, "dictionary-example"));
+                  list.append(item);
+                }
+                en.append(list);
+              }
+              const attribution = el("p", undefined, "small muted");
+              const url = entry.sourceUrls?.map(safeURL).find(Boolean);
+              attribution.append(
+                url
+                  ? link("Source", url)
+                  : link("Free Dictionary API", "https://dictionaryapi.dev/"),
+              );
+              if (entry.license?.name) {
+                attribution.append(" · ");
+                const license = safeURL(entry.license.url);
+                attribution.append(
+                  license
+                    ? link(entry.license.name, license)
+                    : document.createTextNode(entry.license.name),
+                );
+              }
+              en.append(attribution);
+            }
+          } catch (error) {
+            failure(en, error);
+          }
+        })(),
+      );
+    tasks.push(
+      (async () => {
+        try {
+          const local =
+            query.kind === "word"
+              ? vocabulary.find(
+                  (v) => v.term.toLowerCase() === query.text.toLowerCase(),
+                )
+              : null;
+          if (local) {
+            if (isCurrent())
+              vi.replaceChildren(
+                el("h4", "Vietnamese"),
+                el("p", local.meaning),
+                el("p", local.example, "dictionary-example"),
+                el(
+                  "p",
+                  "English Foundations",
+                  "small muted",
+                ),
+              );
+            return;
+          }
+          const data = await json(
+            "https://api.mymemory.translated.net/get?" +
+              new URLSearchParams({ q: query.text, langpair: "en|vi" }),
+            signal,
+          );
+          if (!isCurrent()) return;
+          const translated = data.responseData?.translatedText;
+          if (!translated)
+            throw Error("No translation. Try Google Translate.");
+          vi.replaceChildren(
+            el(
+              "h4",
+              query.kind === "word"
+                ? "Vietnamese"
+                : "Vietnamese",
+            ),
+            el("p", decode(translated)),
+            el(
+              "p",
+              "MyMemory · machine translation",
+              "small muted",
+            ),
+          );
+        } catch (error) {
+          failure(vi, error);
+        }
+      })(),
+    );
+    await Promise.allSettled(tasks);
+    clearTimeout(timeout);
+    if (isCurrent()) result.removeAttribute("aria-busy");
+  }
+  return { open };
+}

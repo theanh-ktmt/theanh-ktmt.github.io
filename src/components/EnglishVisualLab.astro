@@ -1,0 +1,239 @@
+---
+import { englishVisuals } from "../data/english-visuals";
+interface Props {
+  chapter: string;
+}
+const { chapter } = Astro.props;
+const lab = englishVisuals[chapter];
+---
+
+<section class="ef-visual" data-visual-lab aria-label={lab.title}>
+  <p class="ef-visual-eyebrow">Explore the idea</p>
+  <h3>{lab.title}</h3>
+  <p class="ef-visual-invitation">{lab.invitation}</p>
+  <div class="ef-scene-picker" role="group" aria-label="Choose an example">
+    {lab.scenes.map((scene, i) => (
+      <button
+        type="button"
+        data-scene-choice={i}
+        aria-pressed={i === 0}
+        aria-controls={`visual-${chapter}-${i}`}
+      >
+        {scene.label}
+      </button>
+    ))}
+  </div>
+  <div class="ef-scene-area" aria-live="polite" aria-atomic="true">
+    {lab.scenes.map((scene, i) => (
+      <div
+        class="ef-scene"
+        id={`visual-${chapter}-${i}`}
+        data-scene={i}
+        hidden={i !== 0}
+      >
+        <p class="ef-scene-sentence">{scene.sentence}</p>
+        {lab.kind === "timeline" && (
+          <>
+            <svg
+              class="ef-timeline"
+              viewBox="0 0 640 155"
+              role="img"
+              aria-label={`${scene.focus}. ${scene.marks?.map((m) => `${m.label}: ${m.caption}`).join(". ")}`}
+            >
+              <path class="ef-axis" d="M25 94H615m-10-7 10 7-10 7" />
+              <path class="ef-now" d="M320 23V107" />
+              <text x="45" y="139">
+                PAST
+              </text>
+              <text x="320" y="139" text-anchor="middle">
+                NOW
+              </text>
+              <text x="590" y="139" text-anchor="end">
+                FUTURE
+              </text>
+              {scene.band && (
+                <rect
+                  class="ef-time-band"
+                  x={scene.band[0]}
+                  y="66"
+                  width={scene.band[1] - scene.band[0]}
+                  height="28"
+                  rx="14"
+                />
+              )}
+              {scene.reference && (
+                <path class="ef-reference" d={`M${scene.reference.x} 37V107`} />
+              )}
+              {scene.marks?.map((m) => (
+                <g>
+                  <circle class="ef-time-dot" cx={m.x} cy="80" r="7" />
+                  <text class="ef-mark" x={m.x} y="54" text-anchor="middle">
+                    {m.label}
+                  </text>
+                </g>
+              ))}
+            </svg>
+            <div class="ef-timeline-key">
+              {Array.from(
+                new Map(
+                  scene.marks?.map((m) => [m.label, m.caption]),
+                ).entries(),
+              ).map(([key, caption]) => (
+                <span>
+                  <b>{key}</b> {caption}
+                </span>
+              ))}
+              {scene.reference && (
+                <span>
+                  <i aria-hidden="true"></i>
+                  {scene.reference.label}
+                </span>
+              )}
+            </div>
+          </>
+        )}
+        {scene.tokens && (
+          <div class="ef-sentence-blocks">
+            {scene.tokens.map((token, j) => (
+              <>
+                <div class="ef-word-block">
+                  <span>{token.role}</span>
+                  <strong>{token.text}</strong>
+                </div>
+                {j < scene.tokens!.length - 1 && (
+                  <span class="ef-token-plus" aria-hidden="true">
+                    +
+                  </span>
+                )}
+              </>
+            ))}
+          </div>
+        )}
+        {scene.objects && (
+          <svg
+            class="ef-objects"
+            viewBox="0 0 440 150"
+            role="img"
+            aria-label={
+              scene.objects === "apples"
+                ? "Three individual apples"
+                : scene.objects === "one-apple"
+                  ? "One apple"
+                  : scene.objects === "water"
+                    ? "Water in a glass: an amount, not separate items"
+                    : "A clock showing one hour"
+            }
+          >
+            {(scene.objects === "one-apple" || scene.objects === "apples") &&
+              (scene.objects === "apples" ? [110, 220, 330] : [220]).map(
+                (x) => (
+                  <g transform={`translate(${x} 74)`}>
+                    <path d="M0-28C-35-47-50-6-35 23S-9 48 0 41C9 48 23 51 35 23S35-47 0-28Z" />
+                    <path d="M0-28C0-47 9-54 17-58M4-40C24-60 35-42 11-35" />
+                  </g>
+                ),
+              )}
+            {scene.objects === "water" && (
+              <g>
+                <path d="M172 20H268L257 130H183Z" />
+                <path
+                  class="ef-water"
+                  d="M178 65Q195 57 220 65T262 65L256 127H184Z"
+                />
+                <path d="M170 20H270" />
+              </g>
+            )}
+            {scene.objects === "clock" && (
+              <g>
+                <circle cx="220" cy="75" r="58" />
+                <path d="M220 29V38M266 75H257M220 121V112M174 75H183M220 75V42M220 75L244 88" />
+              </g>
+            )}
+          </svg>
+        )}
+        {scene.compare && (
+          <div
+            class="ef-comparison"
+            aria-label="Compare the widths of box A and box B"
+          >
+            {scene.compare.map((width, j) => (
+              <div class="ef-comparison-row">
+                <span>Box {j === 0 ? "A" : "B"}</span>
+                <div
+                  style={`width:${(width / 215) * 75}%`}
+                  aria-hidden="true"
+                ></div>
+              </div>
+            ))}
+          </div>
+        )}
+        {scene.dialogue && (
+          <div class="ef-dialogue">
+            {scene.dialogue.map((line) => (
+              <p>
+                <span>{line.speaker}</span>
+                {line.text}
+              </p>
+            ))}
+          </div>
+        )}
+        <div class="ef-scene-explanation">
+          <strong>{scene.focus}</strong>
+          <p>{scene.explain}</p>
+        </div>
+      </div>
+    ))}
+  </div>
+  {lab.kind === "timeline" && (
+    <p class="ef-visual-footnote">
+      Shading = activity · Dot = event. Not to scale.
+    </p>
+  )}
+  <details class="ef-compare-details">
+    <summary>Compare the forms</summary>
+    <div
+      class="ef-table-scroll"
+      tabindex="0"
+      role="region"
+      aria-label={`${lab.title}: comparison table`}
+    >
+      <table>
+        <caption>{lab.title}</caption>
+        <thead>
+          <tr>
+            {lab.headers.map((header) => (
+              <th scope="col">{header}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {lab.rows.map((row) => (
+            <tr>
+              {row.map((cell, j) =>
+                j === 0 ? <th scope="row">{cell}</th> : <td>{cell}</td>,
+              )}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </details>
+</section>
+
+<script>
+  document.querySelectorAll<HTMLElement>("[data-visual-lab]").forEach((lab) => {
+    const choices = lab.querySelectorAll<HTMLButtonElement>(
+      "[data-scene-choice]",
+    );
+    choices.forEach((choice) =>
+      choice.addEventListener("click", () => {
+        choices.forEach((button) =>
+          button.setAttribute("aria-pressed", String(button === choice)),
+        );
+        lab.querySelectorAll<HTMLElement>("[data-scene]").forEach((scene) => {
+          scene.hidden = scene.dataset.scene !== choice.dataset.sceneChoice;
+        });
+      }),
+    );
+  });
+</script>

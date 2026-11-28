@@ -1,0 +1,54 @@
+<button
+  id="dictionary-launch"
+  class="reader-lookup-launch"
+  type="button"
+  lang="en"
+>
+  Look up
+</button>
+<button
+  id="selection-lookup"
+  class="reader-selection-action"
+  type="button"
+  hidden
+>
+  Look up
+</button>
+<dialog id="dictionary" aria-labelledby="dictionary-title" lang="en">
+  <header class="dictionary-header">
+    <div>
+      <h2 id="dictionary-title">Dictionary</h2>
+    </div>
+    <button id="dictionary-close" type="button">
+      Close
+    </button>
+  </header>
+  <div class="dictionary-body">
+    <form id="dictionary-form">
+      <label for="dictionary-input" class="sr-only">
+        English word or sentence
+      </label>
+      <textarea
+        id="dictionary-input"
+        rows="2"
+        placeholder="Word or sentence…"
+        autocomplete="off"
+        autocapitalize="off"
+        spellcheck="false"
+      ></textarea>
+      <div class="dictionary-form-actions">
+        <button type="submit">Look up</button>
+        <span id="dictionary-mode">EN · VI</span>
+      </div>
+    </form>
+    <p class="dictionary-privacy">
+      Only your search is sent to lookup services.
+    </p>
+    <div id="dictionary-result" aria-live="polite">
+      <p>Select text or type above.</p>
+    </div>
+  </div>
+</dialog>
+<script>
+  import "../scripts/reader-lookup.js";
+</script>

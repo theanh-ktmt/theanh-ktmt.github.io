@@ -1,0 +1,30 @@
+{
+  "project": "Tabler Icons",
+  "url": "https://github.com/tabler/tabler-icons",
+  "revision": "a1422751964ae9c7d9acb5c8d9a7a9c1ff0f8192",
+  "license": "MIT",
+  "copyright": "Paweł Kuna",
+  "files": [
+    "book.svg",
+    "apple.svg",
+    "user.svg",
+    "users.svg",
+    "school.svg",
+    "clock.svg",
+    "calendar.svg",
+    "bus.svg",
+    "bike.svg",
+    "message-circle.svg",
+    "bulb.svg",
+    "mail.svg",
+    "heart.svg",
+    "map-pin.svg",
+    "pencil.svg",
+    "check.svg",
+    "x.svg",
+    "arrow-right.svg",
+    "volume.svg",
+    "cloud-rain.svg"
+  ],
+  "changes": "Unmodified icons, composed inside original lesson diagrams."
+}

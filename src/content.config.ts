@@ -17,6 +17,14 @@ const blog = defineCollection({
     ogImage: z.string().optional(),
     ogDescription: z.string().optional(),
     sample: z.boolean().default(false),
+    draft: z.boolean().default(false),
+    series: z.string().optional(),
+    seriesOrder: z.number().optional(),
+    studyGrade: z.number().int().min(1).max(12).optional(),
+    lessonOrder: z.number().int().optional(),
+    lang: z.enum(["en", "vi"]).default("en"),
+    unlisted: z.boolean().default(false),
+    redirectTo: z.string().optional(),
   }),
 });
 

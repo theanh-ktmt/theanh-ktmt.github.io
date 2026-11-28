@@ -2,7 +2,9 @@ import rss from "@astrojs/rss";
 import { getCollection } from "astro:content";
 
 export async function GET(context) {
-  const posts = await getCollection("blog");
+  const posts = (await getCollection("blog")).filter(
+    (post) => !post.data.draft && !post.data.unlisted,
+  );
   return rss({
     title: "The Anh Tran — Blog",
     description:

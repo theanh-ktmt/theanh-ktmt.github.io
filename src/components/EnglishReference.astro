@@ -1,0 +1,45 @@
+---
+import { lessonReferences } from "../data/english-reference";
+interface Props {
+  chapter: string;
+}
+const groups = lessonReferences[Astro.props.chapter] || [];
+---
+
+{groups.map((group) => (
+  <section class="ef-reference">
+    <h3>{group.title}</h3>
+    {group.intro && <p>{group.intro}</p>}
+    <div
+      class="ef-table-scroll"
+      role="region"
+      tabindex="0"
+      aria-label={group.title}
+    >
+      <table>
+        <caption class="sr-only">{group.title}</caption>
+        <thead>
+          <tr>
+            {group.headers.map((header) => (
+              <th scope="col">{header}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {group.rows.map((row) => (
+            <tr>
+              {row.map((cell, i) =>
+                i === 0 ? <th scope="row">{cell}</th> : <td>{cell}</td>,
+              )}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    {group.note && (
+      <p class="ef-reference-note">
+        <strong>Remember:</strong> {group.note}
+      </p>
+    )}
+  </section>
+))}

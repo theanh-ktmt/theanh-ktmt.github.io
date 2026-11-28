@@ -1,0 +1,40 @@
+---
+import SpeakButton from "./SpeakButton.astro";
+import FormulaGlossary from "./FormulaGlossary.astro";
+interface Unit {
+  title: string;
+  rule: string;
+  pattern: string[];
+  examples: string[];
+  remember?: string;
+}
+interface Props {
+  unit: Unit;
+}
+const { unit } = Astro.props;
+---
+
+<section class="ef-school-unit" aria-label={unit.title}>
+  <p class="ef-unit-rule">
+    <strong class="ef-rule-label">Quy tắc</strong> {unit.rule}
+  </p>
+  <div class="ef-unit-patterns" aria-label="Công thức">
+    {unit.pattern.map((pattern) => (
+      <p lang="en">{pattern}</p>
+    ))}
+  </div>
+  <FormulaGlossary patterns={unit.pattern} />
+  <ul class="ef-unit-examples" aria-label="Ví dụ tiếng Anh">
+    {unit.examples.map((example) => (
+      <li lang="en">
+        {example} <SpeakButton text={example} />
+      </li>
+    ))}
+  </ul>
+  {unit.remember && (
+    <aside class="ef-remember">
+      <strong>Cách nhớ & điểm cần chú ý</strong>
+      <p>{unit.remember}</p>
+    </aside>
+  )}
+</section>

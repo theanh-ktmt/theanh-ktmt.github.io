@@ -5,6 +5,7 @@ interface Props {
   ogImage?: string;
   ogType?: string;
   robots?: string;
+  lang?: "en" | "vi";
 }
 const {
   title,
@@ -22,7 +23,10 @@ const image = new URL(ogImage, Astro.site).href;
 {robots && <meta name="robots" content={robots} />}
 <link rel="canonical" href={canonical} />
 <meta property="og:site_name" content="The Anh Tran" />
-<meta property="og:locale" content="en_US" />
+<meta
+  property="og:locale"
+  content={Astro.props.lang === "vi" ? "vi_VN" : "en_US"}
+/>
 <meta property="og:type" content={ogType} />
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />

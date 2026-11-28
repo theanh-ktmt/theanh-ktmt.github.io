@@ -1,4 +1,4 @@
-import { getCollection } from "astro:content";
+import { getVisiblePosts } from "../../utils/posts";
 import { ogImage } from "../../utils/og";
 export async function getStaticPaths() {
   return [
@@ -9,9 +9,12 @@ export async function getStaticPaths() {
         label: "NVIDIA",
       },
     },
-    ...(await getCollection("blog")).map((post) => ({
+    ...(await getVisiblePosts()).map((post) => ({
       params: { slug: post.id },
-      props: { title: post.data.title, label: "ENGINEERING NOTES" },
+      props: {
+        title: post.data.title,
+        label: post.data.series?.toUpperCase() || "ENGINEERING NOTES",
+      },
     })),
   ];
 }

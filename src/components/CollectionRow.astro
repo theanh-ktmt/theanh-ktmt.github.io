@@ -1,0 +1,47 @@
+---
+import type { WritingCollection } from "../utils/collections";
+const { collection } = Astro.props as { collection: WritingCollection };
+const lessonCount = collection.chapters.filter((p) => p.data.studyGrade).length;
+---
+
+<article
+  lang={collection.guide?.data.lang || "en"}
+  class="post-row collection-row"
+  data-writing-collection
+  data-collection-id={collection.id}
+  data-title={collection.title}
+  data-description={collection.description}
+  data-tags={JSON.stringify(collection.tags)}
+  data-date={collection.date.toISOString()}
+  data-post-ids={JSON.stringify(collection.posts.map((p) => p.id))}
+>
+  <div class="collection-row-label">
+    <span>COLLECTION</span>
+    <span>
+      {lessonCount
+        ? `${lessonCount} bài học`
+        : `${collection.chapters.length} ${collection.chapters.length === 1 ? "chapter" : "chapters"}`}
+    </span>
+  </div>
+  <div>
+    <h2>
+      <a href={collection.url}>
+        {collection.title} <span aria-hidden="true">↗</span>
+      </a>
+    </h2>
+    <p>{collection.description}</p>
+    <div class="post-meta">
+      {collection.draft && <span class="post-draft-label">Local draft</span>}
+      {lessonCount ? (
+        <span>Grammar & vocabulary</span>
+      ) : (
+        collection.tags
+          .filter((t) => t !== collection.title)
+          .map((tag) => (
+            <a href={`/blogs.html?tag=${encodeURIComponent(tag)}`}>{tag}</a>
+          ))
+      )}
+    </div>
+    <p class="collection-matches" data-collection-matches hidden></p>
+  </div>
+</article>

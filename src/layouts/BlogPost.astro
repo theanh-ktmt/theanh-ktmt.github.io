@@ -2,15 +2,31 @@
 import BaseLayout from "./BaseLayout.astro";
 import PostRow from "../components/PostRow.astro";
 import TableOfContents from "../components/TableOfContents.astro";
+import BlogDictionary from "../components/BlogDictionary.astro";
 import { dimensions } from "../utils/images";
+import { collectionUrl } from "../utils/collections";
 import "katex/dist/katex.min.css";
 import katexMain from "katex/dist/fonts/KaTeX_Main-Regular.woff2?url";
 import katexMath from "katex/dist/fonts/KaTeX_Math-Italic.woff2?url";
 const { post, headings, related } = Astro.props;
-const { title, description, date, tags, readTime, hero, heroAlt, sample } =
-  post.data;
+const {
+  title,
+  description,
+  date,
+  tags,
+  readTime,
+  hero,
+  heroAlt,
+  sample,
+  draft,
+  series,
+} = post.data;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const image = new URL(`/og/${post.id}.png`, Astro.site).href;
+const displayTitle =
+  series === "English Foundations"
+    ? title.replace(/^English Foundations(?: \d+)?: /, "")
+    : title;
 const schema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -34,7 +50,7 @@ const schema = {
       image: [image],
       mainEntityOfPage: { "@type": "WebPage", "@id": canonical },
       url: canonical,
-      inLanguage: "en",
+      inLanguage: post.data.lang || "en",
       keywords: tags.join(", "),
     },
     {
@@ -52,7 +68,22 @@ const schema = {
           name: "Writing",
           item: new URL("/blogs.html", Astro.site).href,
         },
-        { "@type": "ListItem", position: 3, name: title, item: canonical },
+        ...(series
+          ? [
+              {
+                "@type": "ListItem",
+                position: 3,
+                name: series,
+                item: new URL(collectionUrl(series), Astro.site).href,
+              },
+            ]
+          : []),
+        {
+          "@type": "ListItem",
+          position: series ? 4 : 3,
+          name: title,
+          item: canonical,
+        },
       ],
     },
   ],
@@ -60,17 +91,23 @@ const schema = {
 ---
 
 <BaseLayout
-  title={`${title} — The Anh Tran`}
+  lang={post.data.lang}
+  title={`${title} - The Anh Tran`}
   description={description}
   ogType="article"
   ogImage={`/og/${post.id}.png`}
+  robots={draft ? "noindex, nofollow" : undefined}
 >
   <Fragment slot="head">
-    <script
-      type="application/ld+json"
-      set:html={JSON.stringify(schema).replace(/</g, "\\u003c")}
-    />
-    <meta property="article:published_time" content={date.toISOString()} />
+    {!draft && (
+      <script
+        type="application/ld+json"
+        set:html={JSON.stringify(schema).replace(/</g, "\\u003c")}
+      />
+    )}
+    {!draft && (
+      <meta property="article:published_time" content={date.toISOString()} />
+    )}
     <meta property="article:author" content={Astro.site?.href} />
     <link
       rel="preload"
@@ -96,17 +133,24 @@ const schema = {
         <li>
           <a href="/blogs.html">Writing</a>
         </li>
-        <li aria-current="page">{title}</li>
+        {series && (
+          <li>
+            <a href={collectionUrl(series)}>{series}</a>
+          </li>
+        )}
+        <li aria-current="page">{displayTitle}</li>
       </ol>
     </nav>
     <header class="post-header">
-      <div class="post-meta">
-        {tags.map((tag: string) => (
-          <a href={`/blogs.html?tag=${encodeURIComponent(tag)}`}>{tag}</a>
-        ))}
-      </div>
-      <h1>{title}</h1>
-      <p class="post-deck">{description}</p>
+      {!post.data.studyGrade && (
+        <div class="post-meta">
+          {tags.map((tag: string) => (
+            <a href={`/blogs.html?tag=${encodeURIComponent(tag)}`}>{tag}</a>
+          ))}
+        </div>
+      )}
+      <h1>{displayTitle}</h1>
+      {!post.data.studyGrade && <p class="post-deck">{description}</p>}
       <div class="byline">
         <a href="/experience.html#about">The Anh Tran</a>
         <span aria-hidden="true">/</span>
@@ -129,7 +173,10 @@ const schema = {
             SAMPLE POST / A demonstration of this site’s publishing features.
           </p>
         )}
-        {!sample && (
+        {draft && (
+          <p class="ef-draft-notice">Local draft · Preview for review</p>
+        )}
+        {!sample && !series && (
           <img
             class="post-hero"
             src={hero}
@@ -139,7 +186,7 @@ const schema = {
             decoding="async"
           />
         )}
-        <article class="prose" aria-label={title}>
+        <article class="prose" id="reading-content" aria-label={title}>
           <slot />
         </article>
         <div class="post-bottom">
@@ -159,20 +206,23 @@ const schema = {
             ))}
           </section>
         )}
-        <section class="comments" aria-labelledby="comments-title">
-          <h2 id="comments-title">Discussion.</h2>
-          <p>
-            Questions, corrections, or a different perspective? Join with
-            GitHub.
-          </p>
-          <details id="comments-disclosure">
-            <summary>Load comments from GitHub</summary>
-            <div class="giscus-container" id="giscus-container"></div>
-          </details>
-        </section>
+        {!draft && (
+          <section class="comments" aria-labelledby="comments-title">
+            <h2 id="comments-title">Discussion.</h2>
+            <p>
+              Questions, corrections, or a different perspective? Join with
+              GitHub.
+            </p>
+            <details id="comments-disclosure">
+              <summary>Load comments from GitHub</summary>
+              <div class="giscus-container" id="giscus-container"></div>
+            </details>
+          </section>
+        )}
       </div>
       <TableOfContents headings={headings} />
       <TableOfContents headings={headings} mobile />
     </div>
   </div>
+  <BlogDictionary />
 </BaseLayout>

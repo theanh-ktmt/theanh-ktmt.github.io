@@ -1,0 +1,13 @@
+---
+interface Props {
+  question: { instruction?: string; prompt: string };
+}
+const { question } = Astro.props;
+---
+
+<span class="ef-question-copy" lang="en">
+  {question.instruction && (
+    <span class="ef-question-task">{question.instruction}</span>
+  )}
+  <span class="ef-question-stem">{question.prompt}</span>
+</span>

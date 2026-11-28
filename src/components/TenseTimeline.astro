@@ -1,0 +1,132 @@
+---
+interface Props {
+  id: string;
+}
+const { id } = Astro.props;
+const diagrams: Record<
+  string,
+  {
+    band?: [number, number];
+    dots: number[];
+    reference?: number;
+    caption: string;
+  }
+> = {
+  "present-simple": {
+    dots: [55, 115, 255, 320],
+    caption:
+      "Việc lặp lại theo thói quen; không có nghĩa đang xảy ra đúng lúc nói.",
+  },
+  "present-continuous": {
+    band: [135, 265],
+    dots: [],
+    caption: "Nhìn vào một hoạt động đang diễn ra quanh hiện tại.",
+  },
+  "present-perfect": {
+    dots: [105],
+    caption:
+      "Một việc trước hiện tại, được nhìn từ kết quả hoặc kinh nghiệm đến bây giờ.",
+  },
+  "present-perfect-continuous": {
+    band: [65, 200],
+    dots: [],
+    caption: "Nhìn lại quá trình kéo dài đến hiện tại hoặc vừa dừng lại.",
+  },
+  "past-simple": {
+    dots: [95],
+    caption: "Một sự việc nằm trong quá khứ đã kết thúc.",
+  },
+  "past-continuous": {
+    band: [35, 160],
+    dots: [],
+    reference: 110,
+    caption: "Hoạt động đang xảy ra tại thời điểm được nhắc đến trong quá khứ.",
+  },
+  "past-perfect": {
+    dots: [50],
+    reference: 135,
+    caption: "Sự việc hoàn tất trước một mốc hoặc sự việc quá khứ khác.",
+  },
+  "past-perfect-continuous": {
+    band: [30, 140],
+    dots: [],
+    reference: 140,
+    caption: "Nhìn lại một quá trình và thời lượng trước mốc quá khứ.",
+  },
+  "will-going": {
+    dots: [310],
+    caption: "Hướng đến một hành động hoặc dự đoán trong tương lai.",
+  },
+  "future-continuous": {
+    band: [255, 375],
+    dots: [],
+    reference: 315,
+    caption: "Tại mốc tương lai, ta ở giữa một hoạt động.",
+  },
+  "future-perfect": {
+    dots: [270],
+    reference: 355,
+    caption: "Sự việc đã hoàn tất trước hoặc chậm nhất tại mốc tương lai.",
+  },
+  "future-perfect-continuous": {
+    band: [75, 355],
+    dots: [],
+    reference: 355,
+    caption:
+      "Ví dụ một quá trình bắt đầu trong quá khứ và kéo dài đến mốc tương lai. Công thức này cũng dùng được khi hoạt động bắt đầu sau hiện tại.",
+  },
+};
+const d = diagrams[id];
+---
+
+{d && (
+  <figure class="ef-timeline-figure">
+    <svg
+      class="ef-grade-timeline"
+      width="420"
+      height="130"
+      viewBox="0 0 420 130"
+      role="img"
+      aria-label={d.caption}
+    >
+      <path d="M15 80H405m-8-5 8 5-8 5" fill="none" stroke="var(--muted)" />
+      <path d="M200 20V90" stroke="var(--muted)" stroke-dasharray="3 4" />
+      {d.band && (
+        <rect
+          x={d.band[0]}
+          y="58"
+          width={d.band[1] - d.band[0]}
+          height="22"
+          rx="11"
+          fill="var(--accent)"
+          opacity=".3"
+        />
+      )}
+      {d.dots.map((x) => (
+        <circle cx={x} cy="70" r="5" fill="var(--accent)" />
+      ))}
+      {d.reference && (
+        <>
+          <path
+            d={`M${d.reference} 37V88`}
+            stroke="var(--accent)"
+            stroke-width="2"
+          />
+          <text x={d.reference} y="27" text-anchor="middle">
+            mốc
+          </text>
+        </>
+      )}
+      <text x="20" y="112">
+        PAST
+      </text>
+      <text x="200" y="112" text-anchor="middle">
+        NOW
+      </text>
+      <text x="395" y="112" text-anchor="end">
+        FUTURE
+      </text>
+    </svg>
+    <figcaption>{d.caption} Sơ đồ không theo tỉ lệ thời gian.</figcaption>
+  </figure>
+)}

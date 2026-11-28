@@ -1,0 +1,318 @@
+---
+import SpeakButton from "./SpeakButton.astro";
+// Original teaching scenes, composed from vendored MIT Tabler outline icons.
+const { slug } = Astro.props;
+const countBooks = [
+  "singular-and-plural-nouns",
+  "how-many-and-there-is",
+].includes(slug);
+const icons = import.meta.glob("../assets/learning/tabler/*.svg", {
+  query: "?raw",
+  import: "default",
+  eager: true,
+});
+const icon = (name) => icons[`../assets/learning/tabler/${name}.svg`];
+let scene = {
+  names: ["user", "book"],
+  labels: ["Lan", "a book"],
+  sentence: "Lan reads a book.",
+  caption:
+    "Lan là người thực hiện; reads là hành động; a book là vật được đọc.",
+};
+if (/a-and-an/.test(slug))
+  scene = {
+    names: ["book", "apple"],
+    labels: ["a book", "an apple"],
+    sentence: "a + /b/ · an + /æ/",
+    caption:
+      "Nghe âm đầu: /b/ là phụ âm, /æ/ là nguyên âm. Chữ viết chỉ là gợi ý.",
+  };
+else if (/plural|how-many|quantifier/.test(slug))
+  scene = {
+    names: ["book", "book", "book"],
+    labels: ["one book", "two books", "three books"],
+    sentence: "one → more than one",
+    caption:
+      "Một vật dùng số ít; từ hai vật trở lên dùng số nhiều. Danh từ bất quy tắc cần học riêng.",
+  };
+else if (/possessive/.test(slug))
+  scene = {
+    names: ["user", "book"],
+    labels: ["Lan", "her book"],
+    sentence: "Lan’s book = her book",
+    caption:
+      "Sở hữu nối người sở hữu với vật thuộc về họ. Her đứng trước danh từ book.",
+  };
+else if (/this-that/.test(slug))
+  scene = {
+    names: ["user", "book", "school"],
+    labels: ["I am here", "this book", "that school"],
+    sentence: "near: this / these · far: that / those",
+    caption:
+      "Chọn theo hai trục: gần hay xa, một hay nhiều. Hình chỉ minh họa khoảng cách tương đối.",
+  };
+else if (/in-on-at-time/.test(slug))
+  scene = {
+    names: ["calendar", "calendar", "clock"],
+    labels: ["in July", "on Monday", "at seven"],
+    sentence: "month → day → time",
+    caption:
+      "Từ khoảng lớn đến một mốc cụ thể: in → on → at. Các cụm cố định cần nhớ riêng.",
+  };
+else if (/question|what-is-it|wh-/.test(slug))
+  scene = {
+    names: ["user", "message-circle", "user"],
+    labels: ["ask", "?", "answer"],
+    sentence: "Where do you live? → I live in Hanoi.",
+    caption:
+      "Wh-word chọn thông tin cần hỏi; trợ động từ giúp tạo câu hỏi. Không phải mọi câu hỏi đều dùng do.",
+  };
+else if (/comparison|comparative|as-as/.test(slug))
+  scene = {
+    names: ["book", "book", "book"],
+    labels: ["useful", "more useful", "the most useful"],
+    sentence: "compare two → compare a group",
+    caption:
+      "So sánh hơn đặt hai đối tượng cạnh nhau; so sánh nhất chọn một đối tượng trong nhóm.",
+  };
+else if (/conditional|wish|although|linking/.test(slug))
+  scene = {
+    names: ["cloud-rain", "user", "bus"],
+    labels: ["condition", "choice", "result"],
+    sentence: "If it rains, I will take the bus.",
+    caption:
+      "Tách điều kiện và kết quả. Các dạng khác nhau thay đổi mức độ có thật và mốc thời gian.",
+  };
+else if (/passive/.test(slug))
+  scene = {
+    names: ["user", "pencil", "mail"],
+    labels: ["the writer", "writes", "the letter"],
+    sentence: "The letter is written by Lan.",
+    caption:
+      "Câu bị động đưa đối tượng nhận tác động lên làm chủ ngữ; dùng be + V3.",
+  };
+else if (/report/.test(slug))
+  scene = {
+    names: ["user", "message-circle", "user"],
+    labels: ["Lan: “I am tired.”", "report", "She said…"],
+    sentence: "Lan said that she was tired.",
+    caption:
+      "Chuyển từ lời nói trực tiếp sang lời kể; xem lại người nói, thời điểm và ngữ cảnh trước khi đổi từ.",
+  };
+else if (/gerund|infinitive|likes/.test(slug))
+  scene = {
+    names: ["heart", "book"],
+    labels: ["enjoy", "reading"],
+    sentence: "enjoy reading · want to read",
+    caption:
+      "Cùng ý đọc sách nhưng động từ đứng trước quyết định dùng V-ing hay to-V.",
+  };
+else if (/instruction/.test(slug))
+  scene = {
+    names: ["book", "pencil", "check"],
+    labels: ["Read", "Choose", "Check"],
+    sentence: "Read the question. Choose an answer.",
+    caption:
+      "Câu mệnh lệnh thường bắt đầu bằng động từ nguyên mẫu. Không cần viết chủ ngữ you.",
+  };
+else if (/tense|present|past|future|going-to|used-to/.test(slug))
+  scene = {
+    names: ["calendar", "clock", "calendar"],
+    labels: ["before", "now", "later"],
+    sentence: "time + viewpoint",
+    caption:
+      "Mốc thời gian cho biết khi nào; dạng đơn, tiếp diễn, hoàn thành cho biết cách nhìn hành động. Xem trục thời gian chi tiết bên dưới.",
+  };
+else if (/frequency/.test(slug))
+  scene = {
+    names: ["calendar", "clock"],
+    labels: ["a routine", "how often?"],
+    sentence: "always → usually → sometimes → never",
+    caption:
+      "Thang tần suất mang tính tương đối. Không gắn mỗi từ với một tỷ lệ phần trăm cố định.",
+  };
+else if (/modal|have-has-can/.test(slug))
+  scene = {
+    names: ["user", "bike"],
+    labels: ["ability / advice", "ride"],
+    sentence: "I can ride. · You should wear a helmet.",
+    caption:
+      "Động từ khuyết thiếu bổ sung ý nghĩa khả năng, lời khuyên hoặc nghĩa vụ; động từ sau ở dạng nguyên mẫu.",
+  };
+else if (/relative|participle|cleft|inversion|agreement/.test(slug))
+  scene = {
+    names: ["user", "message-circle", "bulb"],
+    labels: ["subject", "structure", "meaning"],
+    sentence:
+      slug === "inversion"
+        ? "I have never… → Never have I…"
+        : slug === "subject-verb-agreement"
+          ? "One student is… · Two students are…"
+          : slug === "cleft-sentences"
+            ? "It was Lan who called."
+            : "The student who is reading → the student reading",
+    caption:
+      "Quan sát thành phần được giữ, đổi vị trí hoặc rút gọn. Mỗi phép đổi cần thỏa điều kiện trong bài, không chỉ xóa hay đảo từ.",
+  };
+const specific = {
+  "am-is-are": {
+    names: ["user", "school"],
+    labels: ["a student", "at school"],
+    sentence: "I am a student. · She is at school.",
+    caption:
+      "Be nối chủ ngữ với tên gọi, đặc điểm hoặc vị trí. Chọn am/is/are theo chủ ngữ.",
+  },
+  "some-any-many-much": {
+    names: ["book", "book"],
+    labels: ["countable", "how many?"],
+    sentence: "many books · much information",
+    caption:
+      "Phân biệt đếm được và không đếm được trước khi chọn lượng từ. Information không có dạng informations trong nghĩa thông thường.",
+  },
+  "what-and-how-exclamations": {
+    names: ["book", "bulb"],
+    labels: ["a useful book", "useful!"],
+    sentence: "What a useful book! · How useful!",
+    caption:
+      "What đi với cụm danh từ; How đi với tính từ hoặc trạng từ. Chọn theo thành phần muốn nhấn mạnh.",
+  },
+  "phrasal-verbs": {
+    names: ["bulb", "user"],
+    labels: ["turn it off", "look after"],
+    sentence: "Turn it off. · Look after the children.",
+    caption:
+      "Học cả cụm và cách đặt tân ngữ: turn it off tách được; look after không tách.",
+  },
+  "perfect-gerunds": {
+    names: ["calendar", "message-circle"],
+    labels: ["earlier action", "later comment"],
+    sentence: "She admitted having made a mistake.",
+    caption:
+      "Having + V3 nhấn mạnh việc xảy ra trước hành động chính. Ở đây, phạm lỗi xảy ra trước việc thừa nhận.",
+  },
+  "perfect-modals": {
+    names: ["bus", "bulb"],
+    labels: ["past event", "deduction"],
+    sentence: "He must have missed the bus.",
+    caption:
+      "Modal + have + V3 nhìn lại quá khứ. Must have ở đây là suy luận chắc hẳn đã, không phải nghĩa vụ.",
+  },
+  "modal-passives": {
+    names: ["book", "check"],
+    labels: ["the homework", "must be finished"],
+    sentence: "The homework must be finished by Monday.",
+    caption:
+      "Modal + be + V3: giữ nguyên be sau modal và chia động từ chính ở dạng quá khứ phân từ.",
+  },
+  "advanced-reporting": {
+    names: ["user", "message-circle"],
+    labels: ["an apology", "report it"],
+    sentence: "She apologised for being late.",
+    caption:
+      "Mỗi động từ tường thuật có cách nối riêng: apologise for + V-ing; promise + to-V; warn someone not to-V.",
+  },
+};
+if (specific[slug]) scene = specific[slug];
+if (slug === "short-adjective-comparisons")
+  scene = {
+    names: ["user", "user", "user"],
+    labels: ["tall", "taller", "the tallest"],
+    sentence: "Mai is taller than Lan. An is the tallest.",
+    caption:
+      "Taller nghĩa là cao hơn; the tallest nghĩa là cao nhất trong nhóm. Với tall, dùng -er cho so sánh hơn và the + -est cho so sánh nhất.",
+  };
+const conditionExamples = {
+  "second-conditional": "If I had time, I would take the bus.",
+  "third-conditional": "If I had left earlier, I would have caught the bus.",
+  "mixed-conditionals": "If I had studied medicine, I would be a doctor now.",
+  "wish-present": "I wish I had more time.",
+  "although-and-despite": "Although it rained, we went out.",
+  "linking-clauses": "We stayed home because it was raining.",
+};
+if (conditionExamples[slug]) {
+  scene.sentence = conditionExamples[slug];
+  scene.labels =
+    slug === "wish-present"
+      ? ["now", "a wish", "a different reality"]
+      : ["situation", "connection", "result"];
+  scene.caption =
+    "Xác định mốc thời gian và quan hệ giữa các ý trước khi chọn cấu trúc. Chú ý sự khác nhau giữa sự thật, giả định và mong ước.";
+}
+---
+
+<figure class="ef-illustration">
+  <svg
+    viewBox="0 0 640 215"
+    width="640"
+    height="215"
+    role="img"
+    aria-label={scene.labels.join(" → ")}
+  >
+    <path
+      d="M90 105H550"
+      stroke="var(--line)"
+      stroke-width="2"
+      stroke-dasharray="4 8"
+    />
+    {scene.names.map((name, i) => {
+      const x = scene.names.length === 2 ? 200 + i * 240 : 100 + i * 220;
+      return (
+        <g transform={`translate(${x} 75)`}>
+          <rect
+            x="-44"
+            y="-40"
+            width="88"
+            height="82"
+            rx="12"
+            fill="var(--bg)"
+            stroke="var(--line)"
+          />
+          {countBooks ? (
+            Array.from({ length: i + 1 }, (_, n) => (
+              <g
+                transform={`translate(${-12 * (i + 1) + n * 24} -12)`}
+                style="color:var(--accent)"
+                set:html={icon(name)}
+              />
+            ))
+          ) : (
+            <g
+              transform={
+                slug === "short-adjective-comparisons"
+                  ? `translate(${-12 * (1.2 + i * 0.5)} ${20 - 24 * (1.2 + i * 0.5)}) scale(${1.2 + i * 0.5})`
+                  : "translate(-26 -26) scale(2.2)"
+              }
+              style="color:var(--accent)"
+              set:html={icon(name)}
+            />
+          )}
+          <text
+            x="0"
+            y="78"
+            text-anchor="middle"
+            fill="currentColor"
+            font-size="22"
+          >
+            {scene.labels[i]}
+          </text>
+        </g>
+      );
+    })}
+  </svg>
+  <p lang="en" class="ef-illustration-sentence">
+    {scene.sentence}{" "}
+    {!scene.sentence.includes("/") && <SpeakButton text={scene.sentence} />}
+  </p>
+  <figcaption>{scene.caption}</figcaption>
+  <details class="ef-art-credit">
+    <summary>Nguồn minh họa</summary>Biên soạn: English Foundations. Biểu tượng:{" "}
+    <a href="https://tabler.io/icons" target="_blank" rel="noopener noreferrer">
+      Tabler Icons
+    </a>{" "}
+    ·{" "}
+    <a href="/assets/learning/TABLER-LICENSE.txt" target="_blank">
+      MIT license
+    </a>
+    .
+  </details>
+</figure>
