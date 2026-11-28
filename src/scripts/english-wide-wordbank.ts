@@ -3,7 +3,13 @@ import {
   registerLocalEntries,
 } from "./local-english-dictionary.js";
 import { contextExample } from "./vocabulary-example.js";
-import { findContext, onContext } from "./vocabulary-context.js";
+import {
+  findContext,
+  onContext,
+  rememberContext,
+} from "./vocabulary-context.js";
+import { fetchDictionary } from "./reader-dictionary-api.js";
+import { WORD_BATCH_SIZE } from "../data/english-vocabulary-settings.js";
 interface Word {
   term: string;
   senses: { pos: string; definition: string; example?: string }[];
@@ -25,7 +31,6 @@ export function mountWideWordBank(bank: HTMLElement) {
   const shuffleButton = bank.querySelector<HTMLButtonElement>(
     "[data-shuffle-words]",
   )!;
-  const more = bank.querySelector<HTMLButtonElement>("[data-more-words]")!;
   const status = bank.querySelector<HTMLElement>("[data-word-status]")!;
   const list = bank.querySelector<HTMLUListElement>(".ef-word-list")!;
   const sourceList = bank.querySelector<HTMLElement>(
@@ -44,9 +49,10 @@ export function mountWideWordBank(bank: HTMLElement) {
   } catch {
     /* Storage may be disabled. Sampling still works. */
   }
-  let limit = 20;
   let setNumber = 0;
   let busy = false;
+  let exampleController: AbortController | undefined;
+  window.addEventListener("pagehide", () => exampleController?.abort());
 
   function render() {
     const query = search.value.trim().toLowerCase();
@@ -55,13 +61,12 @@ export function mountWideWordBank(bank: HTMLElement) {
     rows.forEach((row) => {
       row.hidden = true;
     });
-    matches.slice(0, limit).forEach((row) => {
+    matches.forEach((row) => {
       row.hidden = false;
     });
-    more.hidden = matches.length <= limit;
     const count =
       activeMode === "examples" ? manifest.withExamples : manifest.count;
-    status.textContent = `${Math.min(limit, matches.length)}/${matches.length} từ${query ? " khớp" : ""} · nguồn ${count.toLocaleString("en-US")} từ${activeMode === "examples" ? " có ví dụ" : ""}`;
+    status.textContent = `${matches.length}/${WORD_BATCH_SIZE} từ${query ? " khớp" : ""} · nguồn ${count.toLocaleString("en-US")} từ${activeMode === "examples" ? " có ví dụ" : ""}`;
   }
 
   const speechTemplate = bank
@@ -71,7 +76,7 @@ export function mountWideWordBank(bank: HTMLElement) {
     const examples = findContext(word);
     if (!examples?.length) return;
     li.querySelectorAll(
-      ":scope > .vocabulary-example, :scope > .vocabulary-context-sources",
+      ":scope > .vocabulary-example, :scope > .vocabulary-context-sources, :scope > [data-example-status]",
     ).forEach((element) => element.remove());
     const sources = new Map<string, string>();
     const addSource = (label: string, value: string | undefined) => {
@@ -169,6 +174,51 @@ export function mountWideWordBank(bank: HTMLElement) {
     return li;
   }
 
+  function prefetchExamples(selected: Word[]) {
+    exampleController?.abort();
+    exampleController = new AbortController();
+    const { signal } = exampleController;
+    const queue = selected.filter(
+      (word) =>
+        !word.senses.some((sense) => sense.example) && !findContext(word.term),
+    );
+    const rows = new Map(
+      [...list.querySelectorAll<HTMLElement>("[data-word]")].map((li) => [
+        li.dataset.term!,
+        li,
+      ]),
+    );
+    const hints = new Map<string, HTMLElement>();
+    for (const word of queue) {
+      const hint = document.createElement("p");
+      hint.dataset.exampleStatus = "";
+      hint.className = "ef-wordbank-hint";
+      hint.textContent = "Đang tải ví dụ…";
+      rows.get(word.term)?.append(hint);
+      hints.set(word.term, hint);
+    }
+    let next = 0;
+    async function worker() {
+      while (!signal.aborted && next < queue.length) {
+        const word = queue[next++];
+        const hint = hints.get(word.term)!;
+        try {
+          const entries = await fetchDictionary(word.term, signal);
+          if (signal.aborted) return;
+          rememberContext(word.term, entries);
+          if (!findContext(word.term) && hint.isConnected)
+            hint.textContent = "Chưa có ví dụ từ nguồn tra cứu.";
+        } catch {
+          if (signal.aborted) return;
+          if (hint.isConnected)
+            hint.textContent = "Chưa tải được ví dụ. Tra nghĩa để thử lại.";
+        }
+      }
+    }
+    // Only missing examples, at most three requests at once; no background calls to the translation service.
+    void Promise.all(Array.from({ length: Math.min(3, queue.length) }, worker));
+  }
+
   async function shuffle() {
     if (busy) return;
     busy = true;
@@ -176,7 +226,7 @@ export function mountWideWordBank(bank: HTMLElement) {
     mode.disabled = true;
     const requestedMode = mode.value;
     bank.setAttribute("aria-busy", "true");
-    status.textContent = "Đang chọn 100 từ mới…";
+    status.textContent = `Đang chọn ${WORD_BATCH_SIZE} từ mới…`;
     try {
       // Weight shards by eligible entries in the chosen mode.
       const key = requestedMode === "examples" ? "withExamples" : "count";
@@ -212,15 +262,16 @@ export function mountWideWordBank(bank: HTMLElement) {
             (requestedMode !== "examples" ||
               word.senses.some((sense) => sense.example)),
         );
-        if (pool.length >= 100) break;
+        if (pool.length >= WORD_BATCH_SIZE) break;
       }
-      if (pool.length < 100) throw new Error("Insufficient new words");
-      // Partial Fisher–Yates: 100 distinct words without favoring sorted prefixes.
-      for (let i = 0; i < 100; i++) {
+      if (pool.length < WORD_BATCH_SIZE)
+        throw new Error("Insufficient new words");
+      // Partial Fisher–Yates: distinct words without favoring sorted prefixes.
+      for (let i = 0; i < WORD_BATCH_SIZE; i++) {
         const j = i + Math.floor(Math.random() * (pool.length - i));
         [pool[i], pool[j]] = [pool[j], pool[i]];
       }
-      const selected = pool.slice(0, 100);
+      const selected = pool.slice(0, WORD_BATCH_SIZE);
       registerLocalEntries(selected);
       sourceList.replaceChildren();
       list.replaceChildren(...selected.map(row));
@@ -234,8 +285,8 @@ export function mountWideWordBank(bank: HTMLElement) {
       bank.dataset.wordSet = String(setNumber);
       activeMode = requestedMode;
       search.value = "";
-      limit = 20;
       render();
+      prefetchExamples(selected);
     } catch {
       mode.value = activeMode;
       // Preserve the previous set (or static HTML) if offline or a request fails.
@@ -252,11 +303,6 @@ export function mountWideWordBank(bank: HTMLElement) {
   shuffleButton.addEventListener("click", shuffle);
   mode.addEventListener("change", shuffle);
   search.addEventListener("input", () => {
-    limit = 20;
-    render();
-  });
-  more.addEventListener("click", () => {
-    limit += 20;
     render();
   });
   render();

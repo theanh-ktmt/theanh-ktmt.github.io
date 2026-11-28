@@ -2,6 +2,7 @@
 import SpeakButton from "./SpeakButton.astro";
 import bank from "../data/english-wide-vocabulary.json";
 import { exampleParts } from "../scripts/vocabulary-example.js";
+import { WORD_BATCH_SIZE } from "../data/english-vocabulary-settings.js";
 const oxford = (word: string) =>
   "https://www.oxfordlearnersdictionaries.com/search/english/?q=" +
   encodeURIComponent(word);
@@ -10,7 +11,7 @@ const oxford = (word: string) =>
 <section
   class="ef-wordbank ef-wide-wordbank"
   data-wide-wordbank
-  aria-label="One hundred random words"
+  aria-label="Twenty random words"
 >
   <script
     type="application/json"
@@ -40,16 +41,16 @@ const oxford = (word: string) =>
       </select>
     </label>
     <label>
-      Tìm trong 100 từ này
+      Tìm trong {WORD_BATCH_SIZE} từ này
       <input type="search" placeholder="Nhập từ cần tìm…" data-word-search />
     </label>
     <button type="button" class="ef-more-words" data-shuffle-words>
-      100 từ mới <span aria-hidden="true">↻</span>
+      {WORD_BATCH_SIZE} từ mới <span aria-hidden="true">↻</span>
     </button>
   </div>
   <p class="ef-wordbank-hint">
     Học từ trong ngữ cảnh. Nhấn <strong>Tra nghĩa</strong> để xem thêm nghĩa và
-    bản dịch. Nút loa đọc từ hoặc cả ví dụ.
+    bản dịch. Ví dụ còn thiếu sẽ tự tải.
   </p>
   <details class="ef-word-sources">
     <summary>Nguồn từ vựng</summary>
@@ -82,7 +83,8 @@ const oxford = (word: string) =>
     <div data-word-context-sources></div>
   </details>
   <p class="ef-wordbank-status" data-word-status role="status">
-    100 từ có ví dụ · nguồn {bank.withExamples.toLocaleString("en-US")} từ
+    {WORD_BATCH_SIZE} từ có ví dụ · nguồn{" "}
+    {bank.withExamples.toLocaleString("en-US")} từ
   </p>
   <ul class="ef-word-list">
     {bank.initial.map(({ term: word, senses }) => {
@@ -126,9 +128,6 @@ const oxford = (word: string) =>
       );
     })}
   </ul>
-  <button type="button" class="ef-more-words" data-more-words hidden>
-    Xem thêm 20 từ
-  </button>
 </section>
 <script>
   import { mountWideWordBank } from "../scripts/english-wide-wordbank";

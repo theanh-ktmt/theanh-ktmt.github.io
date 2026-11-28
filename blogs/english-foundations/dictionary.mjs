@@ -1,6 +1,6 @@
 import { stopSpeaking } from "./english-speech.js";
 import { findLocalEntry } from "./local-english-dictionary.js";
-import { lookupDictionary, vietnameseSenses } from "./reader-dictionary-api.js";
+import { fetchDictionary, vietnameseSenses } from "./reader-dictionary-api.js";
 import { contextExample } from "./vocabulary-example.js";
 import { rememberContext } from "./vocabulary-context.js";
 // Reader dictionary template, generated into src/scripts; no API keys or automatic page uploads.
@@ -327,7 +327,7 @@ export function mountDictionary({ vocabulary = [] } = {}) {
     // Loaded WordNet entries remain visible even if both external providers fail.
     const remoteDictionary =
       query.kind === "word"
-        ? lookupDictionary(query.text, json, signal).then(
+        ? fetchDictionary(query.text, signal).then(
             (entries) => {
               rememberContext(query.text, entries);
               return { entries };

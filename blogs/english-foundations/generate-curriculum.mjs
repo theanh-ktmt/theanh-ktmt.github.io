@@ -7,6 +7,7 @@ import { buildPractice } from "./grade-practice.mjs";
 import { articles } from "./legacy-redirects.mjs";
 import { vocabulary } from "./vocabulary.mjs";
 import { irregular } from "./irregular-verbs.mjs";
+import { WORD_BATCH_SIZE } from "../../src/data/english-vocabulary-settings.js";
 import { vietnameseTenses } from "../../src/data/english-tense-vi.ts";
 const out = new URL(
   "../../src/content/blog/english-foundations/",
@@ -193,7 +194,7 @@ for (const [i, lesson] of curriculum.entries()) {
   lines.push(
     "---",
     "",
-    `${i ? `[← ${curriculum[i - 1].title}](${lessonUrl(curriculum[i - 1])}) · ` : ""}[Mục lục](${collection})${i < curriculum.length - 1 ? ` · [${curriculum[i + 1].title} →](${lessonUrl(curriculum[i + 1])})` : ` · [100 từ ngẫu nhiên →](${wordUrl})`}`,
+    `${i ? `[← ${curriculum[i - 1].title}](${lessonUrl(curriculum[i - 1])}) · ` : ""}[Mục lục](${collection})${i < curriculum.length - 1 ? ` · [${curriculum[i + 1].title} →](${lessonUrl(curriculum[i + 1])})` : ` · [${WORD_BATCH_SIZE} từ ngẫu nhiên →](${wordUrl})`}`,
     "",
   );
   await writeFile(
@@ -262,18 +263,18 @@ Mỗi câu dưới đây lấy từ một lớp. Nếu còn lúng túng, quay l�
 
 ## Mở rộng vốn từ
 
-[100 từ ngẫu nhiên từ nguồn mở rộng](${wordUrl}). Nghe cách đọc, tra từ chưa biết và lưu lại những từ hữu ích.
+[${WORD_BATCH_SIZE} từ ngẫu nhiên từ nguồn mở rộng](${wordUrl}). Nghe cách đọc, tra từ chưa biết và lưu lại những từ hữu ích.
 `;
 await writeFile(new URL("00-study-guide.mdx", out), guide, "utf8");
 const vocab =
   header(
-    "English Foundations: 100 từ ngẫu nhiên",
+    `English Foundations: ${WORD_BATCH_SIZE} từ ngẫu nhiên`,
     `Khám phá ${wideVocabulary.count.toLocaleString("vi-VN")} từ có sẵn định nghĩa WordNet, nút nghe và tra cứu bổ sung.`,
     999,
   ) +
   `import EnglishWordBank from "../../../components/EnglishWordBank.astro";
 
-Mặc định, mỗi lượt lấy **100 từ có ví dụ** từ bộ **${wideVocabulary.withExamples.toLocaleString("vi-VN")} từ**. Đọc ngữ cảnh, nghe cách dùng rồi tra thêm khi cần. Chọn **Tất cả từ** để khám phá đủ **${wideVocabulary.count.toLocaleString("vi-VN")} mục từ WordNet**.
+Mỗi lượt lấy **${WORD_BATCH_SIZE} từ**. Chế độ **Có ví dụ** chọn từ bộ **${wideVocabulary.withExamples.toLocaleString("vi-VN")} từ** có ngữ cảnh sẵn. Chọn **Tất cả từ** để khám phá đủ **${wideVocabulary.count.toLocaleString("vi-VN")} mục từ WordNet**; ví dụ còn thiếu sẽ tự tải từ Wiktionary khi có.
 
 ## Khám phá từ mới
 
@@ -283,7 +284,7 @@ Mặc định, mỗi lượt lấy **100 từ có ví dụ** từ bộ **${wideV
 
 - Nghe từ, rồi nhấn **Tra nghĩa** để đọc định nghĩa và ví dụ nếu có. Nguồn Wiktionary bổ sung phiên âm, nghĩa và bản dịch khi tìm được.
 - Dùng **Oxford** để đối chiếu cách dùng. Một số từ hiếm có thể không có trong từ điển dành cho người học.
-- Chọn vài từ phù hợp với nhu cầu của bạn; không cần ghi nhớ cả 100 từ.
+- Chọn vài từ phù hợp với nhu cầu của bạn, rồi ôn lại sau một khoảng nghỉ.
 
 [← Về lộ trình lớp 1–12](${collection})
 `;

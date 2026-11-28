@@ -83,6 +83,71 @@ export async function lookupDictionary(word, json, signal) {
   return entries;
 }
 
+const completed = new Map();
+const pending = new Map();
+async function requestJSON(url, signal) {
+  const response = await fetch(url, {
+    signal,
+    credentials: "omit",
+    referrerPolicy: "no-referrer",
+  });
+  if (!response.ok)
+    throw Error(
+      response.status === 429
+        ? "Too many requests. Try again shortly."
+        : "Dictionary unavailable. Try a source link below.",
+    );
+  return response.json();
+}
+
+// Background examples and an explicit lookup share one request. A caller can
+// cancel without aborting another reader of the same in-flight word.
+export function fetchDictionary(word, signal) {
+  const key = word.trim().toLowerCase();
+  if (signal.aborted) return Promise.reject(signal.reason);
+  if (completed.has(key)) return Promise.resolve(completed.get(key));
+  let job = pending.get(key);
+  if (!job || job.controller.signal.aborted) {
+    const controller = new AbortController();
+    job = { controller, readers: 0, promise: null };
+    const current = job;
+    current.promise = lookupDictionary(key, requestJSON, controller.signal)
+      .then((entries) => {
+        if (!controller.signal.aborted) {
+          if (completed.size >= 50)
+            completed.delete(completed.keys().next().value);
+          completed.set(key, entries);
+        }
+        return entries;
+      })
+      .finally(() => {
+        if (pending.get(key) === current) pending.delete(key);
+      });
+    pending.set(key, current);
+  }
+  const current = job;
+  current.readers++;
+  return new Promise((resolve, reject) => {
+    let settled = false;
+    function settle(callback, value) {
+      if (settled) return;
+      settled = true;
+      signal.removeEventListener("abort", abort);
+      current.readers--;
+      if (!current.readers) current.controller.abort();
+      callback(value);
+    }
+    function abort() {
+      settle(reject, signal.reason);
+    }
+    signal.addEventListener("abort", abort, { once: true });
+    current.promise.then(
+      (entries) => settle(resolve, entries),
+      (error) => settle(reject, error),
+    );
+  });
+}
+
 export function vietnameseSenses(entries) {
   const result = [];
   for (const entry of entries || [])

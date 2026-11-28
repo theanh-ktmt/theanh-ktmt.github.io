@@ -2,6 +2,7 @@ import { mkdir, writeFile, readdir, unlink } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import assert from "node:assert/strict";
 import { vocabulary } from "../blogs/english-foundations/vocabulary.mjs";
+import { WORD_BATCH_SIZE } from "../src/data/english-vocabulary-settings.js";
 
 // Pinned WordNet 3.1 mirror. Normal Astro builds use only generated local files.
 const revision = "9e5cbc56523450c50d6655c8ba47bcb9fabf7935";
@@ -140,8 +141,10 @@ const metadata = {
   shardSize: size,
   files,
   initial: exampleWords
-    .filter((_, i) => i % Math.floor(exampleWords.length / 100) === 0)
-    .slice(0, 100),
+    .filter(
+      (_, i) => i % Math.floor(exampleWords.length / WORD_BATCH_SIZE) === 0,
+    )
+    .slice(0, WORD_BATCH_SIZE),
 };
 await writeFile(
   new URL("../src/data/english-wide-vocabulary.json", import.meta.url),
