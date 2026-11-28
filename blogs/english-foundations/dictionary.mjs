@@ -1,4 +1,6 @@
 import { stopSpeaking } from "./english-speech.js";
+import { findLocalEntry } from "./local-english-dictionary.js";
+import { lookupDictionary, vietnameseSenses } from "./reader-dictionary-api.js";
 // Reader dictionary template, generated into src/scripts; no API keys or automatic page uploads.
 export function lookupKind(text) {
   const normalized = text
@@ -317,15 +319,42 @@ export function mountDictionary({ vocabulary = [] } = {}) {
         );
     };
     const tasks = [];
+    const localEnglish =
+      query.kind === "word" ? findLocalEntry(query.text) : null;
+    // Share one dictionary request between English and Vietnamese rendering.
+    // Loaded WordNet entries remain visible even if both external providers fail.
+    const remoteDictionary =
+      query.kind === "word"
+        ? lookupDictionary(query.text, json, signal).then(
+            (entries) => ({ entries }),
+            (error) => ({ error }),
+          )
+        : null;
+    if (localEnglish) {
+      en.replaceChildren(el("h4", "English"));
+      for (const sense of localEnglish.senses) {
+        en.append(
+          el("p", sense.pos, "dictionary-pos"),
+          el("p", sense.definition),
+        );
+        if (sense.example)
+          en.append(el("p", sense.example, "dictionary-example"));
+      }
+      const attribution = el("p", undefined, "small muted");
+      attribution.append(
+        link("WordNet 3.1", "https://wordnet.princeton.edu/"),
+        " · ",
+        link("License", "/assets/learning/wordlist/LICENSE.txt"),
+      );
+      en.append(attribution);
+    }
     if (query.kind === "word")
       tasks.push(
         (async () => {
           try {
-            const data = await json(
-              "https://api.dictionaryapi.dev/api/v2/entries/en/" +
-                encodeURIComponent(query.text.toLowerCase()),
-              signal,
-            );
+            const response = await remoteDictionary;
+            if (response.error) throw response.error;
+            const data = response.entries;
             if (!isCurrent()) return;
             if (!Array.isArray(data) || !data.length)
               throw Error("Chưa tìm thấy nghĩa phù hợp.");
@@ -362,9 +391,14 @@ export function mountDictionary({ vocabulary = [] } = {}) {
                 );
               }
               en.append(attribution);
+              if (entry.provider) {
+                const provider = el("p", undefined, "small muted");
+                provider.append(link(entry.provider, entry.providerUrl));
+                en.append(provider);
+              }
             }
           } catch (error) {
-            failure(en, error);
+            if (!localEnglish) failure(en, error);
           }
         })(),
       );
@@ -390,6 +424,34 @@ export function mountDictionary({ vocabulary = [] } = {}) {
                 ),
               );
             return;
+          }
+          if (query.kind === "word") {
+            const response = await remoteDictionary;
+            if (!isCurrent()) return;
+            const translations = vietnameseSenses(response.entries);
+            if (translations.length) {
+              vi.replaceChildren(el("h4", "Vietnamese · Wiktionary"));
+              for (const sense of translations) {
+                vi.append(
+                  el("p", sense.meaning),
+                  el("p", sense.definition, "dictionary-example"),
+                );
+              }
+              const attribution = el("p", undefined, "small muted");
+              const source = safeURL(response.entries[0]?.sourceUrls?.[0]);
+              attribution.append(
+                link("FreeDictionaryAPI.com", "https://freedictionaryapi.com/"),
+                " · ",
+                link("Wiktionary", source || "https://en.wiktionary.org/"),
+                " · ",
+                link(
+                  "CC BY-SA 4.0",
+                  "https://creativecommons.org/licenses/by-sa/4.0/",
+                ),
+              );
+              vi.append(attribution);
+              return;
+            }
           }
           const data = await json(
             "https://api.mymemory.translated.net/get?" +

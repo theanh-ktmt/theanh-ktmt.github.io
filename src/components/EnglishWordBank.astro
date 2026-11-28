@@ -20,6 +20,11 @@ const oxford = (word: string) =>
       files: bank.files,
     }).replace(/</g, "\\u003c")}
   />
+  <script
+    type="application/json"
+    data-word-initial
+    set:html={JSON.stringify(bank.initial).replace(/</g, "\\u003c")}
+  />
   <div class="ef-wordbank-controls">
     <label>
       Tìm trong 100 từ này
@@ -30,20 +35,21 @@ const oxford = (word: string) =>
     </button>
   </div>
   <p class="ef-wordbank-hint">
-    {bank.count.toLocaleString("en-US")} từ, gồm cả từ hiếm, chuyên ngành và
-    dạng biến đổi. Nhấn <strong>Tra nghĩa</strong> để xem nghĩa và ví dụ nếu có.
+    {bank.count.toLocaleString("en-US")} từ có sẵn định nghĩa tiếng Anh. Nhấn{" "}
+    <strong>Tra nghĩa</strong> để xem; một số từ có thêm ví dụ.
   </p>
   <details class="ef-word-sources">
     <summary>Nguồn từ vựng</summary>
     <p>
-      Danh sách mở{" "}
+      Từ và định nghĩa từ{" "}
       <a href={bank.source} target="_blank" rel="noopener noreferrer">
-        dwyl/english-words ↗
+        WordNet 3.1 ↗
       </a>
-      , lọc từ dài 4–20 chữ cái và bỏ 315 từ nền tảng đã có. Đây không phải dữ
-      liệu Oxford hay danh sách xếp theo trình độ. Oxford là đường dẫn tra cứu
-      thêm; phần tra nghĩa dùng Free Dictionary API và MyMemory. Giọng đọc dùng
-      thiết bị.
+      , lưu ngay trên website. Chỉ chọn từ dài 4–20 chữ cái có định nghĩa; bỏ
+      các từ nền tảng đã có. Đây không phải dữ liệu Oxford hay danh sách xếp
+      theo trình độ. Nghĩa tiếng Anh không cần API ngoài; bản dịch tiếng Việt ưu
+      tiên Wiktionary qua FreeDictionaryAPI.com, sau đó mới dùng MyMemory.
+      Wiktionary cũng bổ sung phiên âm và ví dụ khi có. Giọng đọc dùng thiết bị.
     </p>
     <a
       href="/assets/learning/wordlist/SOURCE.json"
@@ -58,14 +64,14 @@ const oxford = (word: string) =>
       target="_blank"
       rel="noopener noreferrer"
     >
-      Unlicense ↗
+      Giấy phép WordNet ↗
     </a>
   </details>
   <p class="ef-wordbank-status" data-word-status role="status">
     100 từ · {bank.count.toLocaleString("en-US")} từ trong nguồn
   </p>
   <ul class="ef-word-list">
-    {bank.initial.map((word) => (
+    {bank.initial.map(({ term: word }) => (
       <li data-word data-term={word}>
         <div class="ef-word-heading">
           <strong lang="en">{word}</strong>

@@ -1,361 +1,1288 @@
 {
-  "source": "https://github.com/dwyl/english-words",
-  "revision": "20f5cc9b3f0ccc8ce45d814c532b7c2031bba31c",
-  "sha256": "3ed0c94610d8bcf7c11bbb49c56aa49c7234d32b66824df91f554169e572da48",
-  "license": "Unlicense",
-  "filter": "Lowercase alphabetic words of 4–20 letters, excluding the existing 315-word foundation bank. Includes inflections, rare and specialist words; not CEFR graded.",
-  "count": 366923,
-  "shardSize": 5919,
+  "source": "https://wordnet.princeton.edu/",
+  "mirror": "https://github.com/moos/wordnet-db",
+  "dataset": "WordNet 3.1",
+  "revision": "9e5cbc56523450c50d6655c8ba47bcb9fabf7935",
+  "checksums": {
+    "LICENSE": "7731175a77952e259390b496fab905e57118b8d19ad3a8383c67eee724ff443f",
+    "dict/data.adj": "ca1033bf627eb95f6cbb2864f8990be8e6a01a3c182e7d7c7094ccf8ead242cc",
+    "dict/data.adv": "aea301f39ac1b24be9a880dbc6cc6331bc5391f58c7525a1b298a13c922f2ed3",
+    "dict/data.noun": "2cad22fe43461ee7ae61a564ae6a518c57445c8597e53542caddb5c26a6a5d94",
+    "dict/data.verb": "eb1cf196dab6e1b815a1c86fa20c909fb7413b2f34250d7fe60a0fb35ef59e03",
+    "dict/index.adj": "7d2b4d4037f0571ca309ce2ebadbe860a1607d494a70cd40f9bd61bc25a57016",
+    "dict/index.adv": "0ea0811bb06eeeb973805ab0b066cb724ebc9dc01f07583582b59579a5b4a36c",
+    "dict/index.noun": "799fad7c8084eb0f6f2a32ec737a251c85f51adb8b2603eb02bfebc4ce5ffa3d",
+    "dict/index.verb": "e65b2d67274c8a5f9ba6f696fdc73f4546db2a138b362a3be582e3787c879c7a"
+  },
+  "license": "Princeton WordNet License",
+  "filter": "Lowercase headwords of 4–20 letters with a nonempty dictionary definition; excludes capitalized proper-name senses and the foundation bank. Up to three senses per word. Only examples containing the exact headword are retained. Not CEFR graded.",
+  "count": 62602,
+  "withExamples": 15724,
+  "shardSize": 2408,
   "files": [
     {
-      "url": "/assets/learning/wordlist/0-c2477dfad9ba.json",
-      "count": 5919
+      "url": "/assets/learning/wordlist/0-5a0c412076a7.json",
+      "count": 2408
     },
     {
-      "url": "/assets/learning/wordlist/1-8854e16762b0.json",
-      "count": 5919
+      "url": "/assets/learning/wordlist/1-361e1546ac3e.json",
+      "count": 2408
     },
     {
-      "url": "/assets/learning/wordlist/2-5b409822147d.json",
-      "count": 5919
+      "url": "/assets/learning/wordlist/2-70c3439a0e1b.json",
+      "count": 2408
     },
     {
-      "url": "/assets/learning/wordlist/3-39af6a4e5f3f.json",
-      "count": 5919
+      "url": "/assets/learning/wordlist/3-e3ff9ecdcc2f.json",
+      "count": 2408
     },
     {
-      "url": "/assets/learning/wordlist/4-4e76fc7f2dc8.json",
-      "count": 5919
+      "url": "/assets/learning/wordlist/4-1cf0860da2a4.json",
+      "count": 2408
     },
     {
-      "url": "/assets/learning/wordlist/5-ceb403ee41ef.json",
-      "count": 5919
+      "url": "/assets/learning/wordlist/5-68e1881c7a1e.json",
+      "count": 2408
     },
     {
-      "url": "/assets/learning/wordlist/6-243acb967797.json",
-      "count": 5919
+      "url": "/assets/learning/wordlist/6-ff9d17c8421f.json",
+      "count": 2408
     },
     {
-      "url": "/assets/learning/wordlist/7-52c405ba7cff.json",
-      "count": 5919
+      "url": "/assets/learning/wordlist/7-c0ca4f1f60cb.json",
+      "count": 2408
     },
     {
-      "url": "/assets/learning/wordlist/8-99bb5d810a8f.json",
-      "count": 5919
+      "url": "/assets/learning/wordlist/8-3e10e0431f4c.json",
+      "count": 2408
     },
     {
-      "url": "/assets/learning/wordlist/9-35e7cdd3cce1.json",
-      "count": 5919
+      "url": "/assets/learning/wordlist/9-9ec060bb5f85.json",
+      "count": 2408
     },
     {
-      "url": "/assets/learning/wordlist/10-bd7c291a576d.json",
-      "count": 5919
+      "url": "/assets/learning/wordlist/10-40ff0afb5821.json",
+      "count": 2408
     },
     {
-      "url": "/assets/learning/wordlist/11-a744215a8db4.json",
-      "count": 5919
+      "url": "/assets/learning/wordlist/11-586cbb94664c.json",
+      "count": 2408
     },
     {
-      "url": "/assets/learning/wordlist/12-c191e1c1b10c.json",
-      "count": 5919
+      "url": "/assets/learning/wordlist/12-0c163da3a22d.json",
+      "count": 2408
     },
     {
-      "url": "/assets/learning/wordlist/13-bf0b8762d41a.json",
-      "count": 5919
+      "url": "/assets/learning/wordlist/13-d753f83e19fd.json",
+      "count": 2408
     },
     {
-      "url": "/assets/learning/wordlist/14-83ac40b87763.json",
-      "count": 5919
+      "url": "/assets/learning/wordlist/14-4dfa2ac4aabd.json",
+      "count": 2408
     },
     {
-      "url": "/assets/learning/wordlist/15-69aab9f455ba.json",
-      "count": 5919
+      "url": "/assets/learning/wordlist/15-b993548681a8.json",
+      "count": 2408
     },
     {
-      "url": "/assets/learning/wordlist/16-c534259e5956.json",
-      "count": 5919
+      "url": "/assets/learning/wordlist/16-9c99abe125f2.json",
+      "count": 2408
     },
     {
-      "url": "/assets/learning/wordlist/17-f0450364fa7f.json",
-      "count": 5919
+      "url": "/assets/learning/wordlist/17-f5edd1829c0c.json",
+      "count": 2408
     },
     {
-      "url": "/assets/learning/wordlist/18-cc4816ac33f4.json",
-      "count": 5919
+      "url": "/assets/learning/wordlist/18-527332964ed2.json",
+      "count": 2408
     },
     {
-      "url": "/assets/learning/wordlist/19-bc9a02584f15.json",
-      "count": 5919
+      "url": "/assets/learning/wordlist/19-e6910f34bd8d.json",
+      "count": 2408
     },
     {
-      "url": "/assets/learning/wordlist/20-447918764948.json",
-      "count": 5919
+      "url": "/assets/learning/wordlist/20-e3ee96c943b6.json",
+      "count": 2408
     },
     {
-      "url": "/assets/learning/wordlist/21-7721d2796ebd.json",
-      "count": 5919
+      "url": "/assets/learning/wordlist/21-c101612e4363.json",
+      "count": 2408
     },
     {
-      "url": "/assets/learning/wordlist/22-35033e0fd6ea.json",
-      "count": 5919
+      "url": "/assets/learning/wordlist/22-e1798f1e32a9.json",
+      "count": 2408
     },
     {
-      "url": "/assets/learning/wordlist/23-0b245d35d67a.json",
-      "count": 5919
+      "url": "/assets/learning/wordlist/23-f9d51455f913.json",
+      "count": 2408
     },
     {
-      "url": "/assets/learning/wordlist/24-4509a63952d1.json",
-      "count": 5919
+      "url": "/assets/learning/wordlist/24-440b9f5b30a2.json",
+      "count": 2408
     },
     {
-      "url": "/assets/learning/wordlist/25-90a34104a280.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/26-c5cafe72e9b0.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/27-ea3388733777.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/28-13ee2dca1de9.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/29-23c3ede13119.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/30-707b536f36a5.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/31-1003683bb262.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/32-94371b42a421.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/33-81c4fdf62d7d.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/34-406cb3b17431.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/35-ea014f7b60cb.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/36-37dd73dbd8f2.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/37-52bd9deaac7f.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/38-337f7333137c.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/39-691a27b0f678.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/40-755b7fffc86d.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/41-4a4e7948d134.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/42-9d88d2a2935d.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/43-93ef4b558f53.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/44-a79d82c509c0.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/45-72ffc8363ee9.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/46-5b225e7455ba.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/47-0510d61c8d08.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/48-b715d5a76c5c.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/49-33171e386e42.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/50-3e2d3cb25de4.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/51-eb390c3f49b8.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/52-0a0ee429135d.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/53-0820d9579474.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/54-251add56d40d.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/55-4d7f8da08307.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/56-2684c51c69e7.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/57-1aa31741a4e4.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/58-eaf6a58785cd.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/59-7ddce21546d4.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/60-8ff1e7b1d7d8.json",
-      "count": 5919
-    },
-    {
-      "url": "/assets/learning/wordlist/61-f503e73d5268.json",
-      "count": 5864
+      "url": "/assets/learning/wordlist/25-63c8a3a3cc11.json",
+      "count": 2402
     }
   ],
   "initial": [
-    "goaltenders",
-    "karyoplasmatic",
-    "gasometrical",
-    "fleecily",
-    "lessened",
-    "smartish",
-    "phoenicales",
-    "groundwall",
-    "dorobo",
-    "culpatory",
-    "crisscrossed",
-    "shopwindow",
-    "culla",
-    "pseudozoogloeal",
-    "stellation",
-    "outpass",
-    "thermogeographical",
-    "imprisonable",
-    "cease",
-    "perennialness",
-    "cockbilled",
-    "preconsolidating",
-    "photosensory",
-    "papery",
-    "preliable",
-    "broomiest",
-    "unbeautiful",
-    "maitreya",
-    "flusters",
-    "noodledom",
-    "soberer",
-    "unprinciple",
-    "antiphysical",
-    "homestretch",
-    "brutalism",
-    "tunnellers",
-    "caducecei",
-    "jointer",
-    "fictionalization",
-    "preresolve",
-    "aphonous",
-    "psychodrama",
-    "trug",
-    "ethicals",
-    "waveband",
-    "fells",
-    "subchairman",
-    "bumfeg",
-    "eclectics",
-    "crossword",
-    "flicking",
-    "organum",
-    "livier",
-    "agialid",
-    "bowwows",
-    "technocracy",
-    "chinaphthol",
-    "chronicity",
-    "undergraduatedom",
-    "centring",
-    "handsale",
-    "hisingerite",
-    "nonsynoptic",
-    "leatherwood",
-    "embraced",
-    "mawseed",
-    "resentience",
-    "corybant",
-    "interimistically",
-    "grugru",
-    "beche",
-    "unbrute",
-    "lawsuit",
-    "plethoretical",
-    "went",
-    "commonize",
-    "aramina",
-    "catechol",
-    "gnashes",
-    "sundayfied",
-    "rebetray",
-    "jokester",
-    "quaffing",
-    "inquisitress",
-    "reutilize",
-    "oppositipetalous",
-    "achromatium",
-    "pholadacea",
-    "azothionium",
-    "sternway",
-    "thank",
-    "screwstock",
-    "tine",
-    "pentaphylax",
-    "nostalgia",
-    "undefeatably",
-    "kinetophonograph",
-    "abrocoma",
-    "externation",
-    "unsanctifiedness"
+    {
+      "term": "suavely",
+      "senses": [
+        {
+          "pos": "adverb",
+          "definition": "with suavity; in a suave manner",
+          "example": "he is suavely charming and all the ladies love him"
+        }
+      ]
+    },
+    {
+      "term": "foolishness",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "the trait of acting stupidly or rashly"
+        },
+        {
+          "pos": "noun",
+          "definition": "the quality of being rash and foolish",
+          "example": "adjusting to an insane society is total foolishness"
+        },
+        {
+          "pos": "noun",
+          "definition": "a stupid mistake"
+        }
+      ]
+    },
+    {
+      "term": "housecraft",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "skill in domestic management"
+        }
+      ]
+    },
+    {
+      "term": "dryly",
+      "senses": [
+        {
+          "pos": "adverb",
+          "definition": "in a dry laconic manner",
+          "example": "`I know that', he said dryly"
+        }
+      ]
+    },
+    {
+      "term": "penguin",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "short-legged flightless birds of cold southern especially Antarctic regions having webbed feet and wings modified as flippers"
+        }
+      ]
+    },
+    {
+      "term": "pons",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "a band of nerve fibers linking the medulla oblongata and the cerebellum with the midbrain"
+        }
+      ]
+    },
+    {
+      "term": "evangel",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "the four books in the New Testament (Matthew, Mark, Luke, and John) that tell the story of Christ's life and teachings"
+        }
+      ]
+    },
+    {
+      "term": "vile",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "morally reprehensible",
+          "example": "the vile development of slavery appalled them"
+        },
+        {
+          "pos": "adjective",
+          "definition": "causing or able to cause nausea"
+        }
+      ]
+    },
+    {
+      "term": "mumps",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "an acute contagious viral disease characterized by fever and by swelling of the parotid glands"
+        }
+      ]
+    },
+    {
+      "term": "hawthorn",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "a spring-flowering shrub or small tree of the genus Crataegus"
+        }
+      ]
+    },
+    {
+      "term": "viable",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "capable of being done with means at hand and circumstances as they are"
+        },
+        {
+          "pos": "adjective",
+          "definition": "capable of life or normal growth and development",
+          "example": "viable seeds"
+        }
+      ]
+    },
+    {
+      "term": "tradespeople",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "people engaged in trade"
+        }
+      ]
+    },
+    {
+      "term": "imparting",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "the transmission of information"
+        }
+      ]
+    },
+    {
+      "term": "milled",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "(of grains especially rice) having the husk or outer layers removed"
+        }
+      ]
+    },
+    {
+      "term": "prophase",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "the first stage of meiosis"
+        },
+        {
+          "pos": "noun",
+          "definition": "the first stage of mitosis"
+        }
+      ]
+    },
+    {
+      "term": "carhop",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "a waiter at a drive-in restaurant"
+        }
+      ]
+    },
+    {
+      "term": "synergy",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "the working together of two things (muscles or drugs for example) to produce an effect greater than the sum of their individual effects"
+        }
+      ]
+    },
+    {
+      "term": "towline",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "(nautical) a rope used in towing"
+        }
+      ]
+    },
+    {
+      "term": "computing",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "the branch of engineering science that studies (with the aid of computers) computable processes and structures"
+        },
+        {
+          "pos": "noun",
+          "definition": "the procedure of calculating; determining something by mathematical or logical methods"
+        }
+      ]
+    },
+    {
+      "term": "legged",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "having legs of a specified kind or number",
+          "example": "four-legged animals"
+        }
+      ]
+    },
+    {
+      "term": "spiraea",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "a Japanese shrub that resembles members of the genus Spiraea; widely cultivated in many varieties for its dense panicles of flowers in many colors; often forced by florists for Easter blooming"
+        },
+        {
+          "pos": "noun",
+          "definition": "any rosaceous plant of the genus Spiraea; has sprays of small white or pink flowers"
+        }
+      ]
+    },
+    {
+      "term": "porose",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "forming a continuous series of pores",
+          "example": "a porose hymenium"
+        }
+      ]
+    },
+    {
+      "term": "mastery",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "great skillfulness and knowledge of some subject or activity"
+        },
+        {
+          "pos": "noun",
+          "definition": "power to dominate or defeat",
+          "example": "mastery of the seas"
+        },
+        {
+          "pos": "noun",
+          "definition": "the act of mastering or subordinating someone"
+        }
+      ]
+    },
+    {
+      "term": "implicit",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "implied though not directly expressed; inherent in the nature of something",
+          "example": "an implicit agreement not to raise the subject"
+        },
+        {
+          "pos": "adjective",
+          "definition": "being without doubt or reserve",
+          "example": "implicit trust"
+        }
+      ]
+    },
+    {
+      "term": "politick",
+      "senses": [
+        {
+          "pos": "verb",
+          "definition": "engage in political activities"
+        }
+      ]
+    },
+    {
+      "term": "highschool",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "a public secondary school usually including grades 9 through 12",
+          "example": "he goes to the neighborhood highschool"
+        }
+      ]
+    },
+    {
+      "term": "ministration",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "assistance in time of difficulty"
+        }
+      ]
+    },
+    {
+      "term": "copestone",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "a final touch; a crowning achievement; a culmination"
+        },
+        {
+          "pos": "noun",
+          "definition": "a stone that forms the top of wall or building"
+        }
+      ]
+    },
+    {
+      "term": "inclose",
+      "senses": [
+        {
+          "pos": "verb",
+          "definition": "surround completely"
+        },
+        {
+          "pos": "verb",
+          "definition": "place, fit, or thrust (something) into another thing"
+        }
+      ]
+    },
+    {
+      "term": "fading",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "weakening in force or intensity"
+        }
+      ]
+    },
+    {
+      "term": "innocent",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "a person who lacks knowledge of evil"
+        },
+        {
+          "pos": "adjective",
+          "definition": "free from evil or guilt",
+          "example": "an innocent child"
+        },
+        {
+          "pos": "adjective",
+          "definition": "lacking intent or capacity to injure",
+          "example": "an innocent prank"
+        }
+      ]
+    },
+    {
+      "term": "vicariously",
+      "senses": [
+        {
+          "pos": "adverb",
+          "definition": "indirectly, as, by, or through a substitute",
+          "example": "she enjoyed the wedding vicariously"
+        }
+      ]
+    },
+    {
+      "term": "periphrastic",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "roundabout and unnecessarily wordy",
+          "example": "A periphrastic study in a worn-out poetical fashion,/ Leaving one still with the intolerable wrestle/ With words and meanings."
+        }
+      ]
+    },
+    {
+      "term": "mucus",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "protective secretion of the mucous membranes; in the gut it lubricates the passage of food and protects the epithelial cells; in the nose and throat and lungs it can make it difficult for bacteria to penetrate the body through the epithelium"
+        }
+      ]
+    },
+    {
+      "term": "unobstructed",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "free from impediment or obstruction or hindrance",
+          "example": "an unobstructed view"
+        }
+      ]
+    },
+    {
+      "term": "silverweed",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "any of various twining shrubs of the genus Argyreia having silvery leaves and showy purple flowers"
+        },
+        {
+          "pos": "noun",
+          "definition": "low-growing perennial having leaves silvery beneath; northern United States; Europe; Asia"
+        }
+      ]
+    },
+    {
+      "term": "hunger",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "a physiological need for food; the consequence of food deprivation"
+        },
+        {
+          "pos": "noun",
+          "definition": "strong desire for something (not food or drink)",
+          "example": "hunger for affection"
+        },
+        {
+          "pos": "verb",
+          "definition": "feel the need to eat"
+        }
+      ]
+    },
+    {
+      "term": "phraseology",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "the manner in which something is expressed in words"
+        }
+      ]
+    },
+    {
+      "term": "pose",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "affected manners intended to impress others"
+        },
+        {
+          "pos": "noun",
+          "definition": "a posture assumed by models for photographic or artistic purposes"
+        },
+        {
+          "pos": "noun",
+          "definition": "a deliberate pretense or exaggerated display"
+        }
+      ]
+    },
+    {
+      "term": "parameter",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "a constant in the equation of a curve that can be varied to yield a family of similar curves"
+        },
+        {
+          "pos": "noun",
+          "definition": "any factor that defines a system and determines (or limits) its performance"
+        },
+        {
+          "pos": "noun",
+          "definition": "(computer science) a reference or value that is passed to a function, procedure, subroutine, command, or program"
+        }
+      ]
+    },
+    {
+      "term": "intestate",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "having made no legally valid will before death or not disposed of by a legal will",
+          "example": "he died intestate"
+        }
+      ]
+    },
+    {
+      "term": "attributable",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "capable of being attributed",
+          "example": "the collapse of the movement was attributable to a lack of morale"
+        }
+      ]
+    },
+    {
+      "term": "clearly",
+      "senses": [
+        {
+          "pos": "adverb",
+          "definition": "without doubt or question",
+          "example": "they were clearly lost"
+        },
+        {
+          "pos": "adverb",
+          "definition": "in an intelligible manner"
+        },
+        {
+          "pos": "adverb",
+          "definition": "clear to the mind; with distinct mental discernment",
+          "example": "I could clearly see myself in his situation"
+        }
+      ]
+    },
+    {
+      "term": "coaction",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "act of working jointly"
+        }
+      ]
+    },
+    {
+      "term": "catharsis",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "(psychoanalysis) purging of emotional tensions"
+        },
+        {
+          "pos": "noun",
+          "definition": "purging the body by the use of a cathartic to stimulate evacuation of the bowels"
+        }
+      ]
+    },
+    {
+      "term": "headstock",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "the stationary support in a machine or power tool that supports and drives a revolving part (as a chuck or the spindle on a lathe)"
+        }
+      ]
+    },
+    {
+      "term": "labile",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "(chemistry, physics, biology) readily undergoing change or breakdown"
+        },
+        {
+          "pos": "adjective",
+          "definition": "liable to change",
+          "example": "an emotionally labile person"
+        }
+      ]
+    },
+    {
+      "term": "geographics",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "study of the earth's surface; includes people's responses to topography and climate and soil and vegetation"
+        }
+      ]
+    },
+    {
+      "term": "rhapsodically",
+      "senses": [
+        {
+          "pos": "adverb",
+          "definition": "in an ecstatic manner"
+        }
+      ]
+    },
+    {
+      "term": "awing",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "inspiring awe or admiration or wonder",
+          "example": "Westminster Hall's awing majesty, so vast, so high, so silent"
+        }
+      ]
+    },
+    {
+      "term": "colloquial",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "characteristic of informal spoken language or conversation",
+          "example": "wrote her letters in a colloquial style"
+        }
+      ]
+    },
+    {
+      "term": "mean",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "an average of n numbers computed by adding some function of the numbers and dividing by some function of n"
+        },
+        {
+          "pos": "verb",
+          "definition": "mean or intend to express or convey",
+          "example": "You never understand what I mean!"
+        },
+        {
+          "pos": "verb",
+          "definition": "have as a logical consequence"
+        }
+      ]
+    },
+    {
+      "term": "togetherness",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "affectionate closeness",
+          "example": "togetherness is the new wonder ingredient in marriage"
+        }
+      ]
+    },
+    {
+      "term": "enthusiasm",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "a feeling of excitement"
+        },
+        {
+          "pos": "noun",
+          "definition": "overflowing with eager enjoyment or approval"
+        },
+        {
+          "pos": "noun",
+          "definition": "a lively interest",
+          "example": "enthusiasm for his program is growing"
+        }
+      ]
+    },
+    {
+      "term": "ordinal",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "the number designating place in an ordered sequence"
+        },
+        {
+          "pos": "adjective",
+          "definition": "of or relating to a taxonomic order",
+          "example": "family and ordinal names of animals and plants"
+        },
+        {
+          "pos": "adjective",
+          "definition": "being or denoting a numerical order in a series",
+          "example": "ordinal numbers"
+        }
+      ]
+    },
+    {
+      "term": "gonzo",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "conspicuously or grossly unconventional or unusual"
+        }
+      ]
+    },
+    {
+      "term": "autoloader",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "a firearm that reloads itself"
+        }
+      ]
+    },
+    {
+      "term": "cordoba",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "the basic unit of money in Nicaragua; equal to 100 centavos"
+        }
+      ]
+    },
+    {
+      "term": "aptitudinal",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "of or relating to aptitudes"
+        }
+      ]
+    },
+    {
+      "term": "chirpily",
+      "senses": [
+        {
+          "pos": "adverb",
+          "definition": "in a cheerfully buoyant manner"
+        }
+      ]
+    },
+    {
+      "term": "dusty",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "covered with a layer of dust",
+          "example": "a dusty pile of books"
+        },
+        {
+          "pos": "adjective",
+          "definition": "lacking originality or spontaneity; no longer new"
+        }
+      ]
+    },
+    {
+      "term": "sulfurette",
+      "senses": [
+        {
+          "pos": "verb",
+          "definition": "combine with sulfur"
+        }
+      ]
+    },
+    {
+      "term": "fanion",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "a small flag used by surveyors or soldiers to mark a position"
+        }
+      ]
+    },
+    {
+      "term": "ratability",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "the state of being liable to assessment or taxation"
+        },
+        {
+          "pos": "noun",
+          "definition": "the quality of being capable of being rated or estimated"
+        }
+      ]
+    },
+    {
+      "term": "chignon",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "a roll of hair worn at the nape of the neck"
+        }
+      ]
+    },
+    {
+      "term": "eptatretus",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "a fossil hagfish of the genus Eptatretus"
+        }
+      ]
+    },
+    {
+      "term": "liothyronine",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "thyroid hormone similar to thyroxine but with one less iodine atom per molecule and produced in smaller quantity; exerts the same biological effects as thyroxine but is more potent and briefer"
+        }
+      ]
+    },
+    {
+      "term": "empiric",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "relying on medical quackery",
+          "example": "empiric treatment"
+        },
+        {
+          "pos": "adjective",
+          "definition": "derived from experiment and observation rather than theory"
+        }
+      ]
+    },
+    {
+      "term": "detransitivize",
+      "senses": [
+        {
+          "pos": "verb",
+          "definition": "intransitivize"
+        }
+      ]
+    },
+    {
+      "term": "cupcake",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "small cake baked in a muffin tin"
+        }
+      ]
+    },
+    {
+      "term": "pureness",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "being undiluted or unmixed with extraneous material"
+        },
+        {
+          "pos": "noun",
+          "definition": "the state of being unsullied by sin or moral wrong; lacking a knowledge of evil"
+        },
+        {
+          "pos": "noun",
+          "definition": "a woman's virtue or chastity"
+        }
+      ]
+    },
+    {
+      "term": "nandrolone",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "an androgen (trade names Durabolin or Kabolin) that is used to treat testosterone deficiency or breast cancer or osteoporosis"
+        }
+      ]
+    },
+    {
+      "term": "cleanse",
+      "senses": [
+        {
+          "pos": "verb",
+          "definition": "clean one's body or parts thereof, as by washing"
+        },
+        {
+          "pos": "verb",
+          "definition": "purge of an ideology, bad thoughts, or sins",
+          "example": "Purgatory is supposed to cleanse you from your sins"
+        }
+      ]
+    },
+    {
+      "term": "prism",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "a polyhedron with two congruent and parallel faces (the bases) and whose lateral faces are parallelograms"
+        },
+        {
+          "pos": "noun",
+          "definition": "optical device having a triangular shape and made of glass or quartz; used to deviate a beam or invert an image"
+        }
+      ]
+    },
+    {
+      "term": "yellowhammer",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "large flicker of eastern North America with a red neck and yellow undersurface to wings and tail"
+        },
+        {
+          "pos": "noun",
+          "definition": "European bunting the male being bright yellow"
+        }
+      ]
+    },
+    {
+      "term": "bema",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "area around the altar of a church for the clergy and choir; often enclosed by a lattice or railing"
+        }
+      ]
+    },
+    {
+      "term": "tiddlywinks",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "a game in which players try to flip plastic disks into a cup by pressing them on the side sharply with a larger disk"
+        }
+      ]
+    },
+    {
+      "term": "unsatisfiable",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "not capable of being satisfied",
+          "example": "he knew the trap of unsatisfiable longing"
+        }
+      ]
+    },
+    {
+      "term": "drier",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "a substance that promotes drying (e.g., calcium oxide absorbs water and is used to remove moisture)"
+        },
+        {
+          "pos": "noun",
+          "definition": "an appliance that removes moisture"
+        }
+      ]
+    },
+    {
+      "term": "artfully",
+      "senses": [
+        {
+          "pos": "adverb",
+          "definition": "in an artful manner",
+          "example": "her foot pointed artfully toward tapering toes"
+        },
+        {
+          "pos": "adverb",
+          "definition": "in a disingenuous manner"
+        }
+      ]
+    },
+    {
+      "term": "tiling",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "the application of tiles to cover a surface"
+        }
+      ]
+    },
+    {
+      "term": "marriage",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "the state of being a married couple voluntarily joined for life (or until divorce)",
+          "example": "a long and happy marriage"
+        },
+        {
+          "pos": "noun",
+          "definition": "two people who are married to each other",
+          "example": "his second marriage was happier than the first"
+        },
+        {
+          "pos": "noun",
+          "definition": "the act of marrying; the nuptial ceremony",
+          "example": "their marriage was conducted in the chapel"
+        }
+      ]
+    },
+    {
+      "term": "varying",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "marked by diversity or difference",
+          "example": "the varying angles of roof slope"
+        }
+      ]
+    },
+    {
+      "term": "apposite",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "being of striking appropriateness and pertinence",
+          "example": "the successful copywriter is a master of apposite and evocative verbal images"
+        }
+      ]
+    },
+    {
+      "term": "increasingly",
+      "senses": [
+        {
+          "pos": "adverb",
+          "definition": "advancing in amount or intensity",
+          "example": "she became increasingly depressed"
+        }
+      ]
+    },
+    {
+      "term": "basileus",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "a ruler of the eastern Roman Empire"
+        }
+      ]
+    },
+    {
+      "term": "infancy",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "the early stage of growth or development"
+        },
+        {
+          "pos": "noun",
+          "definition": "the earliest state of immaturity"
+        }
+      ]
+    },
+    {
+      "term": "quahaug",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "Atlantic coast round clams with hard shells; large clams usually used for chowders or other clam dishes"
+        },
+        {
+          "pos": "noun",
+          "definition": "an edible American clam; the heavy shells were used as money by some American Indians"
+        }
+      ]
+    },
+    {
+      "term": "flicker",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "a momentary flash of light"
+        },
+        {
+          "pos": "noun",
+          "definition": "North American woodpecker"
+        },
+        {
+          "pos": "noun",
+          "definition": "the act of moving back and forth"
+        }
+      ]
+    },
+    {
+      "term": "penpusher",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "a clerk who does boring paperwork"
+        }
+      ]
+    },
+    {
+      "term": "caul",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "part of the peritoneum attached to the stomach and to the colon and covering the intestines"
+        },
+        {
+          "pos": "noun",
+          "definition": "the inner membrane of embryos in higher vertebrates (especially when covering the head at birth)"
+        }
+      ]
+    },
+    {
+      "term": "gibbet",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "alternative terms for gallows"
+        },
+        {
+          "pos": "verb",
+          "definition": "hang on an execution instrument"
+        },
+        {
+          "pos": "verb",
+          "definition": "expose to ridicule or public scorn"
+        }
+      ]
+    },
+    {
+      "term": "inertial",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "of or relating to inertia"
+        }
+      ]
+    },
+    {
+      "term": "effeminateness",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "the trait of being effeminate (derogatory of a man)",
+          "example": "Spartans accused Athenians of effeminateness"
+        }
+      ]
+    },
+    {
+      "term": "segmental",
+      "senses": [
+        {
+          "pos": "adjective",
+          "definition": "divided or organized into speech segments or isolable speech sounds"
+        },
+        {
+          "pos": "adjective",
+          "definition": "having the body divided into successive metameres or segments, as in earthworms or lobsters"
+        }
+      ]
+    },
+    {
+      "term": "distiller",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "someone who distills alcoholic liquors"
+        }
+      ]
+    },
+    {
+      "term": "isosorbide",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "drug (trade name Isordil) used to treat angina pectoris and congestive heart failure"
+        }
+      ]
+    },
+    {
+      "term": "weakening",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "becoming weaker"
+        },
+        {
+          "pos": "noun",
+          "definition": "the act of reducing the strength of something"
+        },
+        {
+          "pos": "adjective",
+          "definition": "causing debilitation"
+        }
+      ]
+    },
+    {
+      "term": "syphilitic",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "a person suffering from syphilis"
+        },
+        {
+          "pos": "adjective",
+          "definition": "of or relating to or infected with syphilis",
+          "example": "syphilitic symptoms"
+        }
+      ]
+    },
+    {
+      "term": "percent",
+      "senses": [
+        {
+          "pos": "noun",
+          "definition": "a proportion in relation to a whole (which is usually the amount per hundred)"
+        }
+      ]
+    }
   ]
 }

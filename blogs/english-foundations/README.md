@@ -2,15 +2,19 @@
 
 This folder contains the source data and generator for the published English Foundations collection. Astro reads the generated articles from `src/content/blog/english-foundations/`; moving these sources does not change article URLs.
 
-Explanations and answer rationales are Vietnamese. Examples, exercise instructions and question stems are English. The collection contains 55 lessons, 1,000 questions, a 315-entry foundation vocabulary dataset and a 40-question, 30-minute self-test. The random-word tool uses a separate 366,923-word open list for wider coverage.
+Explanations and answer rationales are Vietnamese. Examples, exercise instructions and question stems are English. The collection contains 55 lessons, 1,000 questions, a 315-entry foundation vocabulary dataset and a 40-question, 30-minute self-test. The random-word tool uses a separate 62,602-headword WordNet dictionary with definitions for every entry.
 
 ## Random vocabulary source
 
-`scripts/prepare-wide-vocabulary.mjs` downloads the pinned `dwyl/english-words` word list and Unlicense text, retaining lowercase alphabetic words of 4–20 letters and excluding the existing foundation vocabulary. The list includes inflections, archaic and specialist terms; it is not a CEFR-graded list or Oxford dictionary content. Exact revision, input checksum, filters and count are recorded in `public/assets/learning/wordlist/SOURCE.json`.
+`scripts/prepare-wide-vocabulary.mjs` extracts entries from a pinned WordNet 3.1 mirror, retaining lowercase headwords of 4–20 letters with actual definitions and excluding capitalized proper-name senses and the foundation bank. It follows index sense order, keeps up to three senses and retains only source examples containing the exact headword. 15,724 headwords have such examples. This is not CEFR grading or Oxford content. Input checksums, revision, filters and counts are recorded in `public/assets/learning/wordlist/SOURCE.json`; the full Princeton WordNet license is redistributed alongside the data.
 
-The script writes 62 self-hosted, content-hashed JSON shards and `src/data/english-wide-vocabulary.json`. Normal builds require no external requests. The browser loads one roughly 80 KB shard per new set, selects 100 distinct words, and avoids the last 2,000 selections in session storage when available. Shard selection is weighted by size. Initial HTML includes 100 words; request failures preserve the current set. Definitions and examples are fetched only when the reader opens the existing dictionary, which retains Oxford links as a fallback.
+The script writes 26 self-hosted, content-hashed JSON shards (under 430 KB each before compression) and `src/data/english-wide-vocabulary.json`. Normal builds require no network requests. The browser loads one shard per set, selects 100 distinct entries and avoids the last 2,000 selections when session storage is available. Initial HTML contains 100 words and embedded definitions; shared module state registers the displayed entries for immediate dictionary lookup. External failures never replace an available WordNet definition with a not-found error. Shards remain larger than the history window; failed loads preserve the current set.
+
+Free-form reader lookup uses FreeDictionaryAPI.com (Wiktionary, CC BY-SA 4.0) first, with visible source/provider/license links, then the previous dictionaryapi.dev service as a fallback. Responses share one request between English meanings and Vietnamese translations. Vietnamese dictionary translations are preferred over MyMemory machine translation. Network enrichment is optional for random-word English definitions; no paid keys are embedded. Each dictionary provider has a four-second timeout and responses are cached in memory.
 
 Run `node scripts/prepare-wide-vocabulary.mjs` only when regenerating this dataset, then regenerate the collection and build as below.
+
+`npm run check:dictionary` validates every extracted entry, example/headword matching, shard sizes, API normalization, Vietnamese sense mapping and fallback behavior. The deployment workflow runs it before building.
 
 ## Editing
 

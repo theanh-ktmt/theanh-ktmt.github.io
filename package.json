@@ -10,6 +10,7 @@
     "astro": "astro",
     "audit:mobile": "node scripts/audit.mjs",
     "check:browser": "node scripts/verify.mjs",
+    "check:dictionary": "node scripts/check-dictionary.mjs",
     "format": "prettier --write src scripts astro.config.mjs package.json .prettierrc.json",
     "format:check": "prettier --check src scripts astro.config.mjs package.json .prettierrc.json"
   },
