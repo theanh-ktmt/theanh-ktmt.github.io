@@ -1,6 +1,7 @@
 ---
 import SpeakButton from "./SpeakButton.astro";
 import bank from "../data/english-wide-vocabulary.json";
+import { exampleParts } from "../scripts/vocabulary-example.js";
 const oxford = (word: string) =>
   "https://www.oxfordlearnersdictionaries.com/search/english/?q=" +
   encodeURIComponent(word);
@@ -16,6 +17,7 @@ const oxford = (word: string) =>
     data-word-manifest
     set:html={JSON.stringify({
       count: bank.count,
+      withExamples: bank.withExamples,
       shardSize: bank.shardSize,
       files: bank.files,
     }).replace(/</g, "\\u003c")}
@@ -27,6 +29,17 @@ const oxford = (word: string) =>
   />
   <div class="ef-wordbank-controls">
     <label>
+      Bộ từ
+      <select data-word-mode>
+        <option value="examples">
+          Có ví dụ ({bank.withExamples.toLocaleString("en-US")})
+        </option>
+        <option value="all">
+          Tất cả từ ({bank.count.toLocaleString("en-US")})
+        </option>
+      </select>
+    </label>
+    <label>
       Tìm trong 100 từ này
       <input type="search" placeholder="Nhập từ cần tìm…" data-word-search />
     </label>
@@ -35,8 +48,8 @@ const oxford = (word: string) =>
     </button>
   </div>
   <p class="ef-wordbank-hint">
-    {bank.count.toLocaleString("en-US")} từ có sẵn định nghĩa tiếng Anh. Nhấn{" "}
-    <strong>Tra nghĩa</strong> để xem; một số từ có thêm ví dụ.
+    Học từ trong ngữ cảnh. Nhấn <strong>Tra nghĩa</strong> để xem thêm nghĩa và
+    bản dịch. Nút loa đọc từ hoặc cả ví dụ.
   </p>
   <details class="ef-word-sources">
     <summary>Nguồn từ vựng</summary>
@@ -68,32 +81,49 @@ const oxford = (word: string) =>
     </a>
   </details>
   <p class="ef-wordbank-status" data-word-status role="status">
-    100 từ · {bank.count.toLocaleString("en-US")} từ trong nguồn
+    100 từ có ví dụ · nguồn {bank.withExamples.toLocaleString("en-US")} từ
   </p>
   <ul class="ef-word-list">
-    {bank.initial.map(({ term: word }) => (
-      <li data-word data-term={word}>
-        <div class="ef-word-heading">
-          <strong lang="en">{word}</strong>
-          <SpeakButton text={word} />
-          <button
-            type="button"
-            class="ef-word-lookup"
-            data-dictionary-word={word}
-          >
-            Tra nghĩa
-          </button>
-          <a
-            href={oxford(word)}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={`Look up ${word} in Oxford`}
-          >
-            Oxford ↗
-          </a>
-        </div>
-      </li>
-    ))}
+    {bank.initial.map(({ term: word, senses }) => {
+      const sense = senses.find((item) => item.example);
+      return (
+        <li data-word data-term={word}>
+          <div class="ef-word-heading">
+            <strong lang="en">{word}</strong>
+            <SpeakButton text={word} />
+            <button
+              type="button"
+              class="ef-word-lookup"
+              data-dictionary-word={word}
+            >
+              Tra nghĩa
+            </button>
+            <a
+              href={oxford(word)}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Look up ${word} in Oxford`}
+            >
+              Oxford ↗
+            </a>
+          </div>
+          {sense?.example && (
+            <figure class="vocabulary-example">
+              <figcaption>Example</figcaption>
+              <blockquote lang="en">
+                {exampleParts(sense.example, word).map((part) =>
+                  part.match ? <mark>{part.text}</mark> : part.text,
+                )}{" "}
+                <SpeakButton text={sense.example} />
+              </blockquote>
+              <p class="vocabulary-example-sense" lang="en">
+                {sense.definition}
+              </p>
+            </figure>
+          )}
+        </li>
+      );
+    })}
   </ul>
   <button type="button" class="ef-more-words" data-more-words hidden>
     Xem thêm 20 từ

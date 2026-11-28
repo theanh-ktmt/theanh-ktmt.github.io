@@ -273,7 +273,7 @@ const vocab =
   ) +
   `import EnglishWordBank from "../../../components/EnglishWordBank.astro";
 
-Mỗi lượt lấy **100 từ không trùng** từ **${wideVocabulary.count.toLocaleString("vi-VN")} mục từ WordNet**. Mỗi từ đều có sẵn định nghĩa tiếng Anh trên website. Chọn **100 từ mới** để đổi bộ; các từ vừa gặp sẽ được tạm bỏ qua trong phiên này.
+Mặc định, mỗi lượt lấy **100 từ có ví dụ** từ bộ **${wideVocabulary.withExamples.toLocaleString("vi-VN")} từ**. Đọc ngữ cảnh, nghe cách dùng rồi tra thêm khi cần. Chọn **Tất cả từ** để khám phá đủ **${wideVocabulary.count.toLocaleString("vi-VN")} mục từ WordNet**.
 
 ## Khám phá từ mới
 
