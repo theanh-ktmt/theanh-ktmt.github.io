@@ -12,6 +12,8 @@ The script writes 26 self-hosted, content-hashed JSON shards (under 430 KB each 
 
 The default mode selects only the 15,724 entries with source examples; the full 62,602-word mode remains available. Static HTML also uses the example-backed subset. Each row shows an example, highlights the headword, offers device speech and pairs it with that sense's definition. Shard selection is weighted by the chosen subset; exhausted example pools advance to another shard without repeating recent words. Dictionary examples use the same presentation. An external response with no examples does not replace an available local meaning/example pair.
 
+Successful dictionary lookups also publish up to three source-backed examples to the vocabulary list. They retain their own definitions, source/license links and API-provided inflected forms for highlighting. Current rows update immediately; a bounded shared cache reapplies examples when a row is recreated. Empty/error responses do not erase previously loaded context, and no API calls are made automatically for the entire word set.
+
 Free-form reader lookup uses FreeDictionaryAPI.com (Wiktionary, CC BY-SA 4.0) first, with visible source/provider/license links, then the previous dictionaryapi.dev service as a fallback. Responses share one request between English meanings and Vietnamese translations. Vietnamese dictionary translations are preferred over MyMemory machine translation. Network enrichment is optional for random-word English definitions; no paid keys are embedded. Each dictionary provider has a four-second timeout and responses are cached in memory.
 
 Run `node scripts/prepare-wide-vocabulary.mjs` only when regenerating this dataset, then regenerate the collection and build as below.

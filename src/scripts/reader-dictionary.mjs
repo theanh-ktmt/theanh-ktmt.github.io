@@ -3,6 +3,7 @@ import { stopSpeaking } from "./english-speech.js";
 import { findLocalEntry } from "./local-english-dictionary.js";
 import { lookupDictionary, vietnameseSenses } from "./reader-dictionary-api.js";
 import { contextExample } from "./vocabulary-example.js";
+import { rememberContext } from "./vocabulary-context.js";
 // Reader dictionary template, generated into src/scripts; no API keys or automatic page uploads.
 export function lookupKind(text) {
   const normalized = text
@@ -328,7 +329,10 @@ export function mountDictionary({ vocabulary = [] } = {}) {
     const remoteDictionary =
       query.kind === "word"
         ? lookupDictionary(query.text, json, signal).then(
-            (entries) => ({ entries }),
+            (entries) => {
+              rememberContext(query.text, entries);
+              return { entries };
+            },
             (error) => ({ error }),
           )
         : null;
@@ -388,7 +392,9 @@ export function mountDictionary({ vocabulary = [] } = {}) {
                 for (const d of (meaning.definitions || []).slice(0, 3)) {
                   const item = el("li", d.definition);
                   if (d.example)
-                    item.append(contextExample(d.example, query.text));
+                    item.append(
+                      contextExample(d.example, query.text, entry.forms),
+                    );
                   list.append(item);
                 }
                 en.append(list);
