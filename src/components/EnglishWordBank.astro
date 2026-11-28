@@ -1,105 +1,91 @@
 ---
 import SpeakButton from "./SpeakButton.astro";
-import pronunciation from "../data/english-pronunciation.json";
-interface Word {
-  term: string;
-  pos: string;
-  topic: string;
-  definition: string;
-  meaning?: string;
-  example: string;
-}
-interface Props {
-  words: Word[];
-}
-const words = Astro.props.words.map((word) => ({
-  ...word,
-  ...(pronunciation[word.term] || {}),
-}));
-const sample = [...words];
-for (let i = sample.length - 1; i > 0; i--) {
-  const j = Math.floor(Math.random() * (i + 1));
-  [sample[i], sample[j]] = [sample[j], sample[i]];
-}
-const initial = sample.slice(0, 100);
-const oxford = (term: string) =>
+import bank from "../data/english-wide-vocabulary.json";
+const oxford = (word: string) =>
   "https://www.oxfordlearnersdictionaries.com/search/english/?q=" +
-  encodeURIComponent(term);
+  encodeURIComponent(word);
 ---
 
 <section
-  class="ef-wordbank"
-  data-wordbank
+  class="ef-wordbank ef-wide-wordbank"
+  data-wide-wordbank
   aria-label="One hundred random words"
 >
   <script
     type="application/json"
-    data-word-bank
-    set:html={JSON.stringify(words).replace(/</g, "\\u003c")}
+    data-word-manifest
+    set:html={JSON.stringify({
+      count: bank.count,
+      shardSize: bank.shardSize,
+      files: bank.files,
+    }).replace(/</g, "\\u003c")}
   />
   <div class="ef-wordbank-controls">
     <label>
-      Tìm trong bộ từ
+      Tìm trong 100 từ này
       <input type="search" placeholder="Nhập từ cần tìm…" data-word-search />
     </label>
     <button type="button" class="ef-more-words" data-shuffle-words>
       100 từ mới <span aria-hidden="true">↻</span>
     </button>
-    <label class="ef-recall-toggle">
-      <input type="checkbox" data-word-recall />
-      Ẩn nghĩa để tự ôn
-    </label>
   </div>
   <p class="ef-wordbank-hint">
-    Nghĩa và ví dụ do English Foundations biên soạn; link Oxford để đối chiếu.
+    {bank.count.toLocaleString("en-US")} từ, gồm cả từ hiếm, chuyên ngành và
+    dạng biến đổi. Nhấn <strong>Tra nghĩa</strong> để xem nghĩa và ví dụ nếu có.
   </p>
   <details class="ef-word-sources">
-    <summary>Phiên âm & giọng đọc</summary>
+    <summary>Nguồn từ vựng</summary>
     <p>
-      IPA từ Free Dictionary API / Wiktionary; các mục không có dữ liệu được
-      English Foundations biên soạn. Giọng đọc tiếng Anh của thiết bị có thể
-      khác vùng với phiên âm. Dấu ˈ chỉ trọng âm chính, ˌ chỉ trọng âm phụ; / /
-      bao phiên âm.
+      Danh sách mở{" "}
+      <a href={bank.source} target="_blank" rel="noopener noreferrer">
+        dwyl/english-words ↗
+      </a>
+      , lọc từ dài 4–20 chữ cái và bỏ 315 từ nền tảng đã có. Đây không phải dữ
+      liệu Oxford hay danh sách xếp theo trình độ. Oxford là đường dẫn tra cứu
+      thêm; phần tra nghĩa dùng Free Dictionary API và MyMemory. Giọng đọc dùng
+      thiết bị.
     </p>
     <a
-      href="/assets/learning/pronunciation-sources.json"
+      href="/assets/learning/wordlist/SOURCE.json"
       target="_blank"
       rel="noopener noreferrer"
     >
-      Nguồn & giấy phép từng mục ↗
+      Thông tin dữ liệu ↗
+    </a>
+    {" · "}
+    <a
+      href="/assets/learning/wordlist/LICENSE.txt"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Unlicense ↗
     </a>
   </details>
   <p class="ef-wordbank-status" data-word-status role="status">
-    100 từ từ ngân hàng {words.length} từ
+    100 từ · {bank.count.toLocaleString("en-US")} từ trong nguồn
   </p>
   <ul class="ef-word-list">
-    {initial.map((word) => (
-      <li data-word data-term={word.term.toLowerCase()}>
+    {bank.initial.map((word) => (
+      <li data-word data-term={word}>
         <div class="ef-word-heading">
-          <strong lang="en">{word.term}</strong>{" "}
-          <SpeakButton text={word.term} />
-          <span class="ef-word-ipa" lang="en">
-            {word.ipa}
-          </span>
-          <span>
-            {word.pos} · {word.topic}
-          </span>
+          <strong lang="en">{word}</strong>
+          <SpeakButton text={word} />
+          <button
+            type="button"
+            class="ef-word-lookup"
+            data-dictionary-word={word}
+          >
+            Tra nghĩa
+          </button>
           <a
-            href={oxford(word.term)}
+            href={oxford(word)}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label={`Look up ${word.term} in Oxford`}
+            aria-label={`Look up ${word} in Oxford`}
           >
             Oxford ↗
           </a>
         </div>
-        <p class="ef-word-example" lang="en">
-          {word.example} <SpeakButton text={word.example} />
-        </p>
-        <details open data-definition>
-          <summary>Giải nghĩa</summary>
-          <p>{word.meaning || word.definition}.</p>
-        </details>
       </li>
     ))}
   </ul>
@@ -108,115 +94,8 @@ const oxford = (term: string) =>
   </button>
 </section>
 <script>
-  document.querySelectorAll<HTMLElement>("[data-wordbank]").forEach((bank) => {
-    const words = JSON.parse(
-      bank.querySelector("[data-word-bank]")!.textContent!,
-    );
-    const search = bank.querySelector<HTMLInputElement>("[data-word-search]")!;
-    const recall = bank.querySelector<HTMLInputElement>("[data-word-recall]")!;
-    const more = bank.querySelector<HTMLButtonElement>("[data-more-words]")!;
-    const status = bank.querySelector<HTMLElement>("[data-word-status]")!;
-    const list = bank.querySelector<HTMLUListElement>(".ef-word-list")!;
-    let limit = 20,
-      setNumber = 0;
-    function voice(text: string) {
-      const button = document.createElement("button");
-      button.type = "button";
-      button.lang = "en";
-      button.className = "ef-speak";
-      button.dataset.speak = text;
-      button.setAttribute("aria-label", "Listen: " + text);
-      button.setAttribute("aria-pressed", "false");
-      button.title = "Listen · device voice";
-      button.innerHTML =
-        '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg>';
-      return button;
-    }
-    function render() {
-      const query = search.value.trim().toLowerCase();
-      const rows = [...list.querySelectorAll<HTMLElement>("[data-word]")];
-      const matches = rows.filter((word) => word.dataset.term!.includes(query));
-      rows.forEach((word) => {
-        word.hidden = true;
-      });
-      matches.slice(0, limit).forEach((word) => {
-        word.hidden = false;
-      });
-      more.hidden = matches.length <= limit;
-      status.textContent = matches.length
-        ? `Bộ ${setNumber} · ${Math.min(limit, matches.length)}/${matches.length} từ${query ? " khớp tìm kiếm" : ""}`
-        : "Không có từ khớp trong bộ này. Thử 100 từ mới.";
-    }
-    function shuffle() {
-      setNumber++;
-      const pool = [...words];
-      for (let i = pool.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [pool[i], pool[j]] = [pool[j], pool[i]];
-      }
-      list.replaceChildren();
-      for (const word of pool.slice(0, 100)) {
-        const li = document.createElement("li");
-        li.dataset.word = "";
-        li.dataset.term = word.term.toLowerCase();
-        const heading = document.createElement("div");
-        heading.className = "ef-word-heading";
-        const title = document.createElement("strong");
-        title.textContent = word.term;
-        const meta = document.createElement("span");
-        meta.textContent = word.pos + " · " + word.topic;
-        const link = document.createElement("a");
-        link.href =
-          "https://www.oxfordlearnersdictionaries.com/search/english/?q=" +
-          encodeURIComponent(word.term);
-        link.target = "_blank";
-        link.rel = "noopener noreferrer";
-        link.textContent = "Oxford ↗";
-        link.setAttribute("aria-label", "Look up " + word.term + " in Oxford");
-        const ipa = document.createElement("span");
-        ipa.className = "ef-word-ipa";
-        ipa.lang = "en";
-        ipa.textContent = word.ipa || "";
-        title.lang = "en";
-        heading.append(title, voice(word.term), ipa, meta, link);
-        const example = document.createElement("p");
-        example.className = "ef-word-example";
-        example.lang = "en";
-        example.textContent = word.example;
-        example.append(voice(word.example));
-        const details = document.createElement("details");
-        details.dataset.definition = "";
-        details.open = !recall.checked;
-        const summary = document.createElement("summary");
-        summary.textContent = "Giải nghĩa";
-        const meaning = document.createElement("p");
-        meaning.textContent = (word.meaning || word.definition) + ".";
-        details.append(summary, meaning);
-        li.append(heading, example, details);
-        list.append(li);
-      }
-      search.value = "";
-      limit = 20;
-      render();
-    }
-    bank
-      .querySelector("[data-shuffle-words]")!
-      .addEventListener("click", shuffle);
-    search.addEventListener("input", () => {
-      limit = 20;
-      render();
-    });
-    recall.addEventListener("change", () => {
-      list
-        .querySelectorAll<HTMLDetailsElement>("[data-definition]")
-        .forEach((def) => {
-          def.open = !recall.checked;
-        });
-    });
-    more.addEventListener("click", () => {
-      limit += 20;
-      render();
-    });
-    shuffle();
-  });
+  import { mountWideWordBank } from "../scripts/english-wide-wordbank";
+  document
+    .querySelectorAll<HTMLElement>("[data-wide-wordbank]")
+    .forEach(mountWideWordBank);
 </script>

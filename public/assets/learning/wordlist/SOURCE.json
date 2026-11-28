@@ -1,0 +1,9 @@
+{
+  "source": "https://github.com/dwyl/english-words",
+  "revision": "20f5cc9b3f0ccc8ce45d814c532b7c2031bba31c",
+  "sha256": "3ed0c94610d8bcf7c11bbb49c56aa49c7234d32b66824df91f554169e572da48",
+  "license": "Unlicense",
+  "filter": "Lowercase alphabetic words of 4–20 letters, excluding the existing 315-word foundation bank. Includes inflections, rare and specialist words; not CEFR graded.",
+  "count": 366923,
+  "shardSize": 5919
+}

@@ -3504,6 +3504,38 @@ select {
 .ef-wordbank-controls > button {
   flex: 0 0 auto;
 }
+.ef-wide-wordbank .ef-word-heading {
+  align-items: center;
+  gap: 0.5rem;
+}
+.ef-wide-wordbank .ef-word-heading strong {
+  flex: 1 1 100%;
+  overflow-wrap: anywhere;
+}
+.ef-word-lookup {
+  min-height: 44px;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--bg);
+  color: var(--accent);
+  font: 0.85rem var(--sans);
+  cursor: pointer;
+}
+.ef-word-lookup:hover {
+  border-color: var(--accent);
+}
+.ef-wide-wordbank .ef-word-heading > a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+@media (min-width: 701px) {
+  .ef-wide-wordbank .ef-word-heading strong {
+    flex: 0 1 auto;
+    margin-right: 0.5rem;
+  }
+}
 
 /* Grade-by-grade textbook lessons. */
 .ef-grade-jump {
