@@ -345,7 +345,7 @@ export function mountDictionary({ vocabulary = [] } = {}) {
         );
         if (sense.example) en.append(contextExample(sense.example, query.text));
       }
-      const attribution = el("p", undefined, "small muted");
+      const attribution = el("p", undefined, "dictionary-source small muted");
       attribution.append(
         link("WordNet 3.1", "https://wordnet.princeton.edu/"),
         " · ",
@@ -382,6 +382,7 @@ export function mountDictionary({ vocabulary = [] } = {}) {
             )
               return;
             en.replaceChildren(el("h4", "English"));
+            const cited = new Set();
             for (const entry of data.slice(0, 2)) {
               const phonetic =
                 entry.phonetic || entry.phonetics?.find((p) => p.text)?.text;
@@ -399,8 +400,19 @@ export function mountDictionary({ vocabulary = [] } = {}) {
                 }
                 en.append(list);
               }
-              const attribution = el("p", undefined, "small muted");
               const url = entry.sourceUrls?.map(safeURL).find(Boolean);
+              const citationKey = [
+                url,
+                entry.license?.name,
+                entry.provider,
+              ].join("|");
+              if (cited.has(citationKey)) continue;
+              cited.add(citationKey);
+              const attribution = el(
+                "p",
+                undefined,
+                "dictionary-source small muted",
+              );
               attribution.append(
                 url
                   ? link("Source", url)
@@ -415,12 +427,13 @@ export function mountDictionary({ vocabulary = [] } = {}) {
                     : document.createTextNode(entry.license.name),
                 );
               }
-              en.append(attribution);
               if (entry.provider) {
-                const provider = el("p", undefined, "small muted");
-                provider.append(link(entry.provider, entry.providerUrl));
-                en.append(provider);
+                attribution.append(
+                  " · ",
+                  link(entry.provider, entry.providerUrl),
+                );
               }
+              en.append(attribution);
             }
           } catch (error) {
             if (!localEnglish) failure(en, error);
@@ -445,7 +458,7 @@ export function mountDictionary({ vocabulary = [] } = {}) {
                 el(
                   "p",
                   "English Foundations",
-                  "small muted",
+                  "dictionary-source small muted",
                 ),
               );
             return;
@@ -462,7 +475,11 @@ export function mountDictionary({ vocabulary = [] } = {}) {
                   el("p", sense.definition, "dictionary-example"),
                 );
               }
-              const attribution = el("p", undefined, "small muted");
+              const attribution = el(
+                "p",
+                undefined,
+                "dictionary-source small muted",
+              );
               const source = safeURL(response.entries[0]?.sourceUrls?.[0]);
               attribution.append(
                 link("FreeDictionaryAPI.com", "https://freedictionaryapi.com/"),
@@ -498,7 +515,7 @@ export function mountDictionary({ vocabulary = [] } = {}) {
             el(
               "p",
               "MyMemory · machine translation",
-              "small muted",
+              "dictionary-source small muted",
             ),
           );
         } catch (error) {
