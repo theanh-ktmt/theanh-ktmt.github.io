@@ -11,6 +11,10 @@ export function normalizeWiktionary(data) {
     .filter((entry) => entry.language?.code === "en")
     .slice(0, 3)
     .map((entry) => ({
+      forms: (entry.forms || [])
+        .map((form) => form.word)
+        .filter((word) => typeof word === "string" && word.length <= 80)
+        .slice(0, 20),
       phonetic: entry.pronunciations?.find((item) => item.type === "ipa")?.text,
       meanings: [
         {

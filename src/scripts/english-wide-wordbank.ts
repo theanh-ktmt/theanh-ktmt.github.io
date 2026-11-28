@@ -3,6 +3,7 @@ import {
   registerLocalEntries,
 } from "./local-english-dictionary.js";
 import { contextExample } from "./vocabulary-example.js";
+import { findContext, onContext } from "./vocabulary-context.js";
 interface Word {
   term: string;
   senses: { pos: string; definition: string; example?: string }[];
@@ -63,6 +64,56 @@ export function mountWideWordBank(bank: HTMLElement) {
   const speechTemplate = bank
     .querySelector<HTMLButtonElement>("[data-speak]")!
     .cloneNode(true) as HTMLButtonElement;
+  function updateContext(li: HTMLElement, word: string) {
+    const examples = findContext(word);
+    if (!examples?.length) return;
+    li.querySelectorAll(
+      ":scope > .vocabulary-example, :scope > .vocabulary-context-sources",
+    ).forEach((element) => element.remove());
+    const sources = new Map<string, string>();
+    const addSource = (label: string, value: string | undefined) => {
+      try {
+        const url = new URL(value || "");
+        if (url.protocol === "https:") sources.set(url.href, label);
+      } catch {
+        /* Optional source. */
+      }
+    };
+    for (const sense of examples) {
+      const example = contextExample(sense.example, word, sense.forms);
+      example.dataset.contextSource = "remote";
+      const definition = document.createElement("p");
+      definition.className = "vocabulary-example-sense";
+      definition.lang = "en";
+      definition.textContent = sense.definition;
+      example.append(definition);
+      li.append(example);
+      addSource("Source", sense.source);
+      addSource(sense.provider || "", sense.providerUrl);
+      addSource(sense.license?.name || "License", sense.license?.url);
+    }
+    if (sources.size) {
+      const attribution = document.createElement("p");
+      attribution.className = "small muted vocabulary-context-sources";
+      for (const [url, label] of sources) {
+        if (attribution.childNodes.length) attribution.append(" · ");
+        const link = document.createElement("a");
+        link.href = url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = label;
+        attribution.append(link);
+      }
+      li.append(attribution);
+    }
+  }
+  onContext((word: string) => {
+    for (const li of list.querySelectorAll<HTMLElement>("[data-word]")) {
+      if (li.dataset.term === word) updateContext(li, word);
+    }
+  });
+  for (const li of list.querySelectorAll<HTMLElement>("[data-word]"))
+    updateContext(li, li.dataset.term!);
   function row(entry: Word) {
     const word = entry.term;
     const li = document.createElement("li");
@@ -103,6 +154,7 @@ export function mountWideWordBank(bank: HTMLElement) {
       example.append(definition);
       li.append(example);
     }
+    updateContext(li, word);
     return li;
   }
 

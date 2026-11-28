@@ -1,26 +1,37 @@
-export function exampleParts(text, term) {
+export function exampleParts(text, term, forms = []) {
   if (!term) return [{ text, match: false }];
-  const escaped = term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const candidates = [
+    ...new Set(
+      [term, ...forms].filter(
+        (word) => typeof word === "string" && word.trim(),
+      ),
+    ),
+  ].sort((a, b) => b.length - a.length);
+  const escaped = candidates
+    .map((word) => word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))
+    .join("|");
   const pattern = new RegExp(`\\b(${escaped})\\b`, "gi");
   return text
     .split(pattern)
     .filter(Boolean)
     .map((part) => ({
       text: part,
-      match: part.toLowerCase() === term.toLowerCase(),
+      match: candidates.some(
+        (word) => part.toLowerCase() === word.toLowerCase(),
+      ),
     }));
 }
 
 // Shared by the reader dictionary and dynamic vocabulary rows. Source text is
 // always inserted as text nodes, including highlighted words.
-export function contextExample(text, term) {
+export function contextExample(text, term, forms = []) {
   const figure = document.createElement("figure");
   figure.className = "vocabulary-example";
   const label = document.createElement("figcaption");
   label.textContent = "Example";
   const quote = document.createElement("blockquote");
   quote.lang = "en";
-  for (const part of exampleParts(text, term)) {
+  for (const part of exampleParts(text, term, forms)) {
     if (part.match) {
       const mark = document.createElement("mark");
       mark.textContent = part.text;

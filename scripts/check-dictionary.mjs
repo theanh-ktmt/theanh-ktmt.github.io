@@ -2,6 +2,11 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { exampleParts } from "../src/scripts/vocabulary-example.js";
 import {
+  rememberContext,
+  findContext,
+  onContext,
+} from "../src/scripts/vocabulary-context.js";
+import {
   normalizeWiktionary,
   lookupDictionary,
   vietnameseSenses,
@@ -76,6 +81,46 @@ assert.deepEqual(exampleParts("A bright light in daylight.", "light"), [
   { text: " in daylight.", match: false },
 ]);
 assert.equal(exampleParts("TEST and testing", "test")[0].match, true);
+assert.equal(
+  exampleParts("The car was impounded.", "impound", ["impounded"])[1].match,
+  true,
+);
+let contextUpdates = 0;
+const unsubscribe = onContext((word) => {
+  if (word === "impound") contextUpdates++;
+});
+const impound = [
+  {
+    forms: ["impounded"],
+    meanings: [
+      {
+        definitions: [
+          {
+            definition: "To put in a pound.",
+            example: "His car was impounded.",
+          },
+          { definition: "To hold back.", example: "Water impounded by a dam." },
+          {
+            definition: "To retain in custody.",
+            example: "They impound stray cattle.",
+          },
+        ],
+      },
+    ],
+    sourceUrls: ["https://en.wiktionary.org/wiki/impound"],
+  },
+];
+rememberContext("IMPOUND", impound);
+assert.equal(findContext("impound").length, 3);
+assert.equal(findContext("impound")[1].definition, "To hold back.");
+rememberContext("impound", []);
+assert.equal(
+  findContext("impound").length,
+  3,
+  "Empty lookups must retain previously loaded examples",
+);
+assert.equal(contextUpdates, 1);
+unsubscribe();
 assert.ok(seen.size > 50000, "Retain broad coverage");
 registerLocalEntries(manifest.initial);
 assert.ok(
