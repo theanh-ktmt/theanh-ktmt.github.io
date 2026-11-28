@@ -1,0 +1,361 @@
+{
+  "source": "https://github.com/dwyl/english-words",
+  "revision": "20f5cc9b3f0ccc8ce45d814c532b7c2031bba31c",
+  "sha256": "3ed0c94610d8bcf7c11bbb49c56aa49c7234d32b66824df91f554169e572da48",
+  "license": "Unlicense",
+  "filter": "Lowercase alphabetic words of 4–20 letters, excluding the existing 315-word foundation bank. Includes inflections, rare and specialist words; not CEFR graded.",
+  "count": 366923,
+  "shardSize": 5919,
+  "files": [
+    {
+      "url": "/assets/learning/wordlist/0-c2477dfad9ba.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/1-8854e16762b0.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/2-5b409822147d.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/3-39af6a4e5f3f.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/4-4e76fc7f2dc8.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/5-ceb403ee41ef.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/6-243acb967797.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/7-52c405ba7cff.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/8-99bb5d810a8f.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/9-35e7cdd3cce1.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/10-bd7c291a576d.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/11-a744215a8db4.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/12-c191e1c1b10c.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/13-bf0b8762d41a.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/14-83ac40b87763.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/15-69aab9f455ba.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/16-c534259e5956.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/17-f0450364fa7f.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/18-cc4816ac33f4.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/19-bc9a02584f15.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/20-447918764948.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/21-7721d2796ebd.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/22-35033e0fd6ea.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/23-0b245d35d67a.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/24-4509a63952d1.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/25-90a34104a280.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/26-c5cafe72e9b0.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/27-ea3388733777.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/28-13ee2dca1de9.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/29-23c3ede13119.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/30-707b536f36a5.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/31-1003683bb262.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/32-94371b42a421.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/33-81c4fdf62d7d.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/34-406cb3b17431.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/35-ea014f7b60cb.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/36-37dd73dbd8f2.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/37-52bd9deaac7f.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/38-337f7333137c.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/39-691a27b0f678.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/40-755b7fffc86d.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/41-4a4e7948d134.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/42-9d88d2a2935d.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/43-93ef4b558f53.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/44-a79d82c509c0.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/45-72ffc8363ee9.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/46-5b225e7455ba.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/47-0510d61c8d08.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/48-b715d5a76c5c.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/49-33171e386e42.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/50-3e2d3cb25de4.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/51-eb390c3f49b8.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/52-0a0ee429135d.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/53-0820d9579474.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/54-251add56d40d.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/55-4d7f8da08307.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/56-2684c51c69e7.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/57-1aa31741a4e4.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/58-eaf6a58785cd.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/59-7ddce21546d4.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/60-8ff1e7b1d7d8.json",
+      "count": 5919
+    },
+    {
+      "url": "/assets/learning/wordlist/61-f503e73d5268.json",
+      "count": 5864
+    }
+  ],
+  "initial": [
+    "goaltenders",
+    "karyoplasmatic",
+    "gasometrical",
+    "fleecily",
+    "lessened",
+    "smartish",
+    "phoenicales",
+    "groundwall",
+    "dorobo",
+    "culpatory",
+    "crisscrossed",
+    "shopwindow",
+    "culla",
+    "pseudozoogloeal",
+    "stellation",
+    "outpass",
+    "thermogeographical",
+    "imprisonable",
+    "cease",
+    "perennialness",
+    "cockbilled",
+    "preconsolidating",
+    "photosensory",
+    "papery",
+    "preliable",
+    "broomiest",
+    "unbeautiful",
+    "maitreya",
+    "flusters",
+    "noodledom",
+    "soberer",
+    "unprinciple",
+    "antiphysical",
+    "homestretch",
+    "brutalism",
+    "tunnellers",
+    "caducecei",
+    "jointer",
+    "fictionalization",
+    "preresolve",
+    "aphonous",
+    "psychodrama",
+    "trug",
+    "ethicals",
+    "waveband",
+    "fells",
+    "subchairman",
+    "bumfeg",
+    "eclectics",
+    "crossword",
+    "flicking",
+    "organum",
+    "livier",
+    "agialid",
+    "bowwows",
+    "technocracy",
+    "chinaphthol",
+    "chronicity",
+    "undergraduatedom",
+    "centring",
+    "handsale",
+    "hisingerite",
+    "nonsynoptic",
+    "leatherwood",
+    "embraced",
+    "mawseed",
+    "resentience",
+    "corybant",
+    "interimistically",
+    "grugru",
+    "beche",
+    "unbrute",
+    "lawsuit",
+    "plethoretical",
+    "went",
+    "commonize",
+    "aramina",
+    "catechol",
+    "gnashes",
+    "sundayfied",
+    "rebetray",
+    "jokester",
+    "quaffing",
+    "inquisitress",
+    "reutilize",
+    "oppositipetalous",
+    "achromatium",
+    "pholadacea",
+    "azothionium",
+    "sternway",
+    "thank",
+    "screwstock",
+    "tine",
+    "pentaphylax",
+    "nostalgia",
+    "undefeatably",
+    "kinetophonograph",
+    "abrocoma",
+    "externation",
+    "unsanctifiedness"
+  ]
+}

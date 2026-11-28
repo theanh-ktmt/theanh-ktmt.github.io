@@ -256,29 +256,28 @@ Mỗi câu dưới đây lấy từ một lớp. Nếu còn lúng túng, quay l�
 
 ## Mở rộng vốn từ
 
-[100 từ ngẫu nhiên: nghĩa, ngữ cảnh và link Oxford](${wordUrl}). Dùng bộ từ như phần ôn bổ sung, không cần học cả 100 từ trong một lần.
+[100 từ ngẫu nhiên từ nguồn mở rộng](${wordUrl}). Nghe cách đọc, tra từ chưa biết và lưu lại những từ hữu ích.
 `;
 await writeFile(new URL("00-study-guide.mdx", out), guide, "utf8");
 const vocab =
   header(
     "English Foundations: 100 từ ngẫu nhiên",
-    "Ôn từ vựng qua nghĩa tiếng Việt, ví dụ tiếng Anh và đường dẫn tra cứu Oxford.",
+    "Khám phá từ vựng từ danh sách mở hơn 366.000 từ, có nút nghe, tra nghĩa và link Oxford.",
     999,
   ) +
   `import EnglishWordBank from "../../../components/EnglishWordBank.astro";
-import { vocabulary } from "../../../../blogs/english-foundations/vocabulary.mjs";
 
-Mỗi lượt lấy **100 từ không trùng** từ ngân hàng ${vocabulary.length} từ. Đọc câu ví dụ trước, đoán nghĩa rồi mở lời giải. Chọn **100 từ mới** để đổi bộ.
+Mỗi lượt lấy **100 từ không trùng** từ nguồn mở **hơn 366.000 từ**, gồm cả từ hiếm và chuyên ngành. Chọn **100 từ mới** để đổi bộ; các từ vừa gặp sẽ được tạm bỏ qua trong phiên này.
 
-## 100 từ trong ngữ cảnh
+## Khám phá từ mới
 
-<EnglishWordBank words={vocabulary.map(({term,pos,topic,definition,meaning,example})=>({term,pos,topic,definition,meaning,example}))} />
+<EnglishWordBank />
 
 ## Cách ôn từ
 
-- Học cả cụm trong ví dụ, không chỉ một bản dịch rời.
-- Với từ nhiều nghĩa, đối chiếu đúng nghĩa trong câu.
-- Thay một chi tiết để tạo ví dụ của bạn, rồi xem lại sau một khoảng nghỉ.
+- Nghe từ, rồi nhấn **Tra nghĩa** để đọc giải thích và ví dụ nếu có.
+- Dùng **Oxford** để đối chiếu cách dùng. Một số từ hiếm có thể không có trong từ điển dành cho người học.
+- Chọn vài từ phù hợp với nhu cầu của bạn; không cần ghi nhớ cả 100 từ.
 
 [← Về lộ trình lớp 1–12](${collection})
 `;

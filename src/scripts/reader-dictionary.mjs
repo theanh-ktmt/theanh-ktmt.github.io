@@ -1,5 +1,5 @@
 // Generated dictionary UI; edit blogs/english-foundations/dictionary.mjs.
-import { stopSpeaking } from './english-speech.js';
+import { stopSpeaking } from "./english-speech.js";
 // Reader dictionary template, generated into src/scripts; no API keys or automatic page uploads.
 export function lookupKind(text) {
   const normalized = text
@@ -69,13 +69,13 @@ function decode(text) {
 }
 // Listen shares the same device voice as lesson examples.
 function pronunciation(text) {
-  const root = el('div', undefined, 'dictionary-pronunciation');
-  const listen = el('button', 'Listen');
-  listen.type = 'button';
+  const root = el("div", undefined, "dictionary-pronunciation");
+  const listen = el("button", "Listen");
+  listen.type = "button";
   listen.dataset.speak = text;
-  listen.setAttribute('aria-label', 'Listen: ' + text);
-  listen.setAttribute('aria-pressed', 'false');
-  listen.title = 'Device voice';
+  listen.setAttribute("aria-label", "Listen: " + text);
+  listen.setAttribute("aria-pressed", "false");
+  listen.title = "Device voice";
   root.append(listen);
   return { element: root, stop: stopSpeaking };
 }
@@ -108,8 +108,18 @@ export function mountDictionary({ vocabulary = [] } = {}) {
     }
   }
   launch.addEventListener("click", () => open(selected));
+  document.addEventListener("click", (event) => {
+    const button =
+      event.target instanceof Element
+        ? event.target.closest("[data-dictionary-word]")
+        : null;
+    const word = button?.getAttribute("data-dictionary-word");
+    if (word) open(word);
+  });
   action.addEventListener("pointerdown", (e) => e.preventDefault());
-  launch.addEventListener("pointerdown", (e) => { if (selected) e.preventDefault(); });
+  launch.addEventListener("pointerdown", (e) => {
+    if (selected) e.preventDefault();
+  });
   action.addEventListener("click", () => open(selected));
   document
     .querySelector("#dictionary-close")
@@ -166,7 +176,12 @@ export function mountDictionary({ vocabulary = [] } = {}) {
     timer = setTimeout(() => {
       const selection = getSelection();
       if (!selection || selection.isCollapsed) {
-        if (action.matches(":active") || launch.matches(":active") || dialog.open) return;
+        if (
+          action.matches(":active") ||
+          launch.matches(":active") ||
+          dialog.open
+        )
+          return;
         selected = "";
         action.hidden = true;
         launch.textContent = "Look up";

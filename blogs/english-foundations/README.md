@@ -2,7 +2,15 @@
 
 This folder contains the source data and generator for the published English Foundations collection. Astro reads the generated articles from `src/content/blog/english-foundations/`; moving these sources does not change article URLs.
 
-Explanations and answer rationales are Vietnamese. Examples, exercise instructions and question stems are English. The collection contains 55 lessons, 1,000 questions, a 315-entry vocabulary bank and a 40-question, 30-minute self-test.
+Explanations and answer rationales are Vietnamese. Examples, exercise instructions and question stems are English. The collection contains 55 lessons, 1,000 questions, a 315-entry foundation vocabulary dataset and a 40-question, 30-minute self-test. The random-word tool uses a separate 366,923-word open list for wider coverage.
+
+## Random vocabulary source
+
+`scripts/prepare-wide-vocabulary.mjs` downloads the pinned `dwyl/english-words` word list and Unlicense text, retaining lowercase alphabetic words of 4–20 letters and excluding the existing foundation vocabulary. The list includes inflections, archaic and specialist terms; it is not a CEFR-graded list or Oxford dictionary content. Exact revision, input checksum, filters and count are recorded in `public/assets/learning/wordlist/SOURCE.json`.
+
+The script writes 62 self-hosted, content-hashed JSON shards and `src/data/english-wide-vocabulary.json`. Normal builds require no external requests. The browser loads one roughly 80 KB shard per new set, selects 100 distinct words, and avoids the last 2,000 selections in session storage when available. Shard selection is weighted by size. Initial HTML includes 100 words; request failures preserve the current set. Definitions and examples are fetched only when the reader opens the existing dictionary, which retains Oxford links as a fallback.
+
+Run `node scripts/prepare-wide-vocabulary.mjs` only when regenerating this dataset, then regenerate the collection and build as below.
 
 ## Editing
 
