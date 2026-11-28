@@ -1,0 +1,172 @@
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+import {
+  normalizeWiktionary,
+  lookupDictionary,
+  vietnameseSenses,
+} from "../src/scripts/reader-dictionary-api.js";
+import {
+  isDictionaryEntry,
+  registerLocalEntries,
+  findLocalEntry,
+} from "../src/scripts/local-english-dictionary.js";
+
+const manifest = JSON.parse(
+  await readFile(
+    new URL("../src/data/english-wide-vocabulary.json", import.meta.url),
+    "utf8",
+  ),
+);
+const seen = new Set();
+for (const file of manifest.files) {
+  const raw = await readFile(
+    new URL("../public" + file.url, import.meta.url),
+    "utf8",
+  );
+  assert.ok(
+    Buffer.byteLength(raw) < 430000,
+    "Keep individual dictionary loads bounded",
+  );
+  const entries = JSON.parse(raw);
+  assert.equal(entries.length, file.count);
+  assert.ok(
+    entries.length > 2100,
+    "Each shard must exceed recent history plus a new set",
+  );
+  for (const entry of entries) {
+    assert.ok(
+      isDictionaryEntry(entry),
+      "Every sampled term must have dictionary meanings",
+    );
+    assert.ok(!seen.has(entry.term), "No duplicate headwords");
+    seen.add(entry.term);
+    for (const sense of entry.senses)
+      if (sense.example) {
+        assert.match(
+          sense.example,
+          new RegExp(`\\b${entry.term}\\b`, "i"),
+          "Examples must contain their headword",
+        );
+      }
+  }
+}
+assert.equal(seen.size, manifest.count);
+assert.ok(seen.size > 50000, "Retain broad coverage");
+registerLocalEntries(manifest.initial);
+assert.ok(
+  findLocalEntry(manifest.initial[0].term.toUpperCase()).senses[0].definition,
+);
+
+const fixture = {
+  entries: [
+    {
+      language: { code: "en" },
+      partOfSpeech: "noun",
+      pronunciations: [{ type: "ipa", text: "/test/" }],
+      senses: [
+        {
+          definition: "A network path.",
+          translations: [{ language: { code: "vi" }, word: "định tuyến" }],
+          examples: ["The routing is correct."],
+          subsenses: [],
+        },
+      ],
+    },
+  ],
+  source: {
+    url: "https://en.wiktionary.org/wiki/routing",
+    license: {
+      name: "CC BY-SA 4.0",
+      url: "https://creativecommons.org/licenses/by-sa/4.0/",
+    },
+  },
+};
+const normalized = normalizeWiktionary(fixture);
+assert.equal(
+  normalized[0].meanings[0].definitions[0].example,
+  "The routing is correct.",
+);
+assert.equal(normalized[0].provider, "FreeDictionaryAPI.com");
+assert.equal(vietnameseSenses(normalized)[0].meaning, "định tuyến");
+assert.deepEqual(
+  normalizeWiktionary({ entries: [{ language: { code: "fr" }, senses: [] }] }),
+  [],
+);
+assert.deepEqual(
+  normalizeWiktionary({
+    entries: [{ language: { code: "en" }, senses: [{ definition: "" }] }],
+  }),
+  [],
+);
+const signal = new AbortController().signal;
+const calls = [];
+assert.deepEqual(
+  await lookupDictionary(
+    "routing",
+    async (url) => {
+      calls.push(url);
+      return fixture;
+    },
+    signal,
+  ),
+  normalized,
+);
+assert.equal(
+  calls.length,
+  1,
+  "Successful primary lookup must not call fallback",
+);
+const fallback = [
+  { meanings: [{ definitions: [{ definition: "A fallback meaning." }] }] },
+];
+let requests = 0;
+assert.deepEqual(
+  await lookupDictionary(
+    "routing",
+    async () => {
+      if (++requests === 1) throw Error("404");
+      return fallback;
+    },
+    signal,
+  ),
+  fallback,
+);
+assert.equal(requests, 2);
+let emptyRequests = 0;
+assert.deepEqual(
+  await lookupDictionary(
+    "routing",
+    async () => (++emptyRequests === 1 ? { entries: [] } : fallback),
+    signal,
+  ),
+  fallback,
+);
+assert.equal(
+  emptyRequests,
+  2,
+  "An empty primary response should also use fallback",
+);
+const cancelled = new AbortController();
+cancelled.abort();
+let cancelledRequests = 0;
+await assert.rejects(
+  lookupDictionary(
+    "routing",
+    async () => {
+      cancelledRequests++;
+      throw Error("Aborted");
+    },
+    cancelled.signal,
+  ),
+);
+assert.equal(
+  cancelledRequests,
+  1,
+  "Cancelled requests should not start a fallback",
+);
+await assert.rejects(
+  lookupDictionary("missing", async () => ({ entries: [] }), signal),
+);
+console.log(
+  `PASS ${manifest.count.toLocaleString("en-US")} defined headwords, valid examples, bounded shards, dictionary registration, primary/fallback providers and Vietnamese sense mapping.`,
+);

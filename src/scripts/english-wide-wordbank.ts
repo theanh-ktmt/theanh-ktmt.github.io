@@ -1,3 +1,11 @@
+import {
+  isDictionaryEntry,
+  registerLocalEntries,
+} from "./local-english-dictionary.js";
+interface Word {
+  term: string;
+  senses: { pos: string; definition: string; example?: string }[];
+}
 interface Manifest {
   count: number;
   shardSize: number;
@@ -15,8 +23,11 @@ export function mountWideWordBank(bank: HTMLElement) {
   const more = bank.querySelector<HTMLButtonElement>("[data-more-words]")!;
   const status = bank.querySelector<HTMLElement>("[data-word-status]")!;
   const list = bank.querySelector<HTMLUListElement>(".ef-word-list")!;
-  const storageKey = "english-wide-words-v1";
-  const cache = new Map<string, string[]>();
+  registerLocalEntries(
+    JSON.parse(bank.querySelector("[data-word-initial]")!.textContent!),
+  );
+  const storageKey = "english-wide-words-v2";
+  const cache = new Map<string, Word[]>();
   let recent: string[] = [];
   try {
     const stored = JSON.parse(sessionStorage.getItem(storageKey) || "[]");
@@ -98,7 +109,7 @@ export function mountWideWordBank(bank: HTMLElement) {
         if (
           !Array.isArray(data) ||
           data.length !== file.count ||
-          !data.every((w) => typeof w === "string" && /^[a-z]{4,20}$/.test(w))
+          !data.every(isDictionaryEntry)
         )
           throw new Error("Invalid word list");
         words = data;
@@ -106,7 +117,7 @@ export function mountWideWordBank(bank: HTMLElement) {
         cache.set(file.url, words!);
       }
       const seen = new Set(recent);
-      const pool = words!.filter((word) => !seen.has(word));
+      const pool = words!.filter((word) => !seen.has(word.term));
       if (pool.length < 100) throw new Error("Insufficient new words");
       // Partial Fisher–Yates: 100 distinct words without favoring sorted prefixes.
       for (let i = 0; i < 100; i++) {
@@ -114,8 +125,9 @@ export function mountWideWordBank(bank: HTMLElement) {
         [pool[i], pool[j]] = [pool[j], pool[i]];
       }
       const selected = pool.slice(0, 100);
-      list.replaceChildren(...selected.map(row));
-      recent = [...recent, ...selected].slice(-2000);
+      registerLocalEntries(selected);
+      list.replaceChildren(...selected.map((word) => row(word.term)));
+      recent = [...recent, ...selected.map((word) => word.term)].slice(-2000);
       try {
         sessionStorage.setItem(storageKey, JSON.stringify(recent));
       } catch {

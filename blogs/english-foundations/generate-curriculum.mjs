@@ -15,6 +15,12 @@ const out = new URL(
 await mkdir(out, { recursive: true });
 const collection = "/blogs/collections/english-foundations.html";
 const wordUrl = "/blogs/english-foundations/99-random-vocabulary.html";
+const wideVocabulary = JSON.parse(
+  await readFile(
+    new URL("../../src/data/english-wide-vocabulary.json", import.meta.url),
+    "utf8",
+  ),
+);
 const grades = Array.from({ length: 12 }, (_, i) => i + 1);
 function header(title, description, order, extra = {}) {
   const data = {
@@ -262,12 +268,12 @@ await writeFile(new URL("00-study-guide.mdx", out), guide, "utf8");
 const vocab =
   header(
     "English Foundations: 100 từ ngẫu nhiên",
-    "Khám phá từ vựng từ danh sách mở hơn 366.000 từ, có nút nghe, tra nghĩa và link Oxford.",
+    `Khám phá ${wideVocabulary.count.toLocaleString("vi-VN")} từ có sẵn định nghĩa WordNet, nút nghe và tra cứu bổ sung.`,
     999,
   ) +
   `import EnglishWordBank from "../../../components/EnglishWordBank.astro";
 
-Mỗi lượt lấy **100 từ không trùng** từ nguồn mở **hơn 366.000 từ**, gồm cả từ hiếm và chuyên ngành. Chọn **100 từ mới** để đổi bộ; các từ vừa gặp sẽ được tạm bỏ qua trong phiên này.
+Mỗi lượt lấy **100 từ không trùng** từ **${wideVocabulary.count.toLocaleString("vi-VN")} mục từ WordNet**. Mỗi từ đều có sẵn định nghĩa tiếng Anh trên website. Chọn **100 từ mới** để đổi bộ; các từ vừa gặp sẽ được tạm bỏ qua trong phiên này.
 
 ## Khám phá từ mới
 
@@ -275,7 +281,7 @@ Mỗi lượt lấy **100 từ không trùng** từ nguồn mở **hơn 366.000 
 
 ## Cách ôn từ
 
-- Nghe từ, rồi nhấn **Tra nghĩa** để đọc giải thích và ví dụ nếu có.
+- Nghe từ, rồi nhấn **Tra nghĩa** để đọc định nghĩa và ví dụ nếu có. Nguồn Wiktionary bổ sung phiên âm, nghĩa và bản dịch khi tìm được.
 - Dùng **Oxford** để đối chiếu cách dùng. Một số từ hiếm có thể không có trong từ điển dành cho người học.
 - Chọn vài từ phù hợp với nhu cầu của bạn; không cần ghi nhớ cả 100 từ.
 
