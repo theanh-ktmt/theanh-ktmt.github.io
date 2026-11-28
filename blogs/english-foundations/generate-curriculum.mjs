@@ -4,8 +4,9 @@ import { gradeTeaching } from "./grade-teaching-vi.mjs";
 import { gradeIntros } from "./grade-intros.mjs";
 import { topicReference } from "./topic-reference.mjs";
 import { buildPractice } from "./grade-practice.mjs";
-import { articles, vocabulary } from "./english-content.mjs";
-import { irregular } from "./content.mjs";
+import { articles } from "./legacy-redirects.mjs";
+import { vocabulary } from "./vocabulary.mjs";
+import { irregular } from "./irregular-verbs.mjs";
 import { vietnameseTenses } from "../../src/data/english-tense-vi.ts";
 const out = new URL(
   "../../src/content/blog/english-foundations/",
@@ -265,7 +266,7 @@ const vocab =
     999,
   ) +
   `import EnglishWordBank from "../../../components/EnglishWordBank.astro";
-import { vocabulary } from "../../../../drafts/english-foundations/english-content.mjs";
+import { vocabulary } from "../../../../blogs/english-foundations/vocabulary.mjs";
 
 Mỗi lượt lấy **100 từ không trùng** từ ngân hàng ${vocabulary.length} từ. Đọc câu ví dụ trước, đoán nghĩa rồi mở lời giải. Chọn **100 từ mới** để đổi bộ.
 
@@ -338,8 +339,19 @@ for (const [from, to] of Object.entries(translations).sort(
   dictionary = dictionary.split(from).join(to);
 await writeFile(
   new URL("../../src/scripts/reader-dictionary.mjs", import.meta.url),
-  "// Generated dictionary UI; edit drafts/english-foundations/dictionary.mjs.\n" +
+  "// Generated dictionary UI; edit blogs/english-foundations/dictionary.mjs.\n" +
     dictionary,
+  "utf8",
+);
+await writeFile(
+  new URL("../../src/data/reader-vocabulary.json", import.meta.url),
+  JSON.stringify(
+    vocabulary
+      .slice(0, 160)
+      .map(({ term, meaning, example }) => ({ term, meaning, example })),
+    null,
+    2,
+  ) + "\n",
   "utf8",
 );
 console.log(

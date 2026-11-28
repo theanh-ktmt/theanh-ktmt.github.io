@@ -1,5 +1,5 @@
 import{readFile,writeFile,mkdir}from'node:fs/promises';
-import{vocabulary}from'../drafts/english-foundations/english-content.mjs';
+import{vocabulary}from'../blogs/english-foundations/vocabulary.mjs';
 const file=new URL('../src/data/english-pronunciation.json',import.meta.url);await mkdir(new URL('../src/data/',import.meta.url),{recursive:true});
 let cache={};try{cache=JSON.parse(await readFile(file,'utf8'));}catch{}
 const queue=vocabulary.filter(w=>!cache[w.term]?.ipa);let cursor=0,found=0;
