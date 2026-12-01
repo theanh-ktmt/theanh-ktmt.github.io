@@ -1274,6 +1274,54 @@ gradeTeaching["a-and-an"] = [
   ),
 ];
 
+gradeTeaching["am-is-are"] = [
+  s(
+    "Giới thiệu hoặc miêu tả",
+    "Dùng be để nói ai là ai, có đặc điểm gì hoặc đang ở đâu. Từ chỉ người hoặc vật đứng đầu câu gọi là chủ ngữ.",
+    ["I + am", "he / she / it + is", "you / we / they + are"],
+    ["I am a student.", "It is a blue bag.", "You are kind."],
+    "You luôn đi với are dù đang nói với một người hay nhiều người.",
+  ),
+  s(
+    "Nói điều không đúng",
+    "Đặt not sau am, is hoặc are để phủ định.",
+    ["subject + am / is / are + not"],
+    ["I am not tired.", "It is not a cat.", "You are not late."],
+    "Chọn am, is hoặc are theo chủ ngữ như ở câu khẳng định.",
+  ),
+  s(
+    "Hỏi và trả lời ngắn",
+    "Đưa am, is hoặc are lên đầu câu hỏi. Khi trả lời, đổi đại từ nếu cần.",
+    ["Am / Is / Are + subject + …?", "Yes, subject + be.", "No, subject + be + not."],
+    ["Are you ready?", "Yes, I am.", "No, I am not."],
+    "Khi ai đó hỏi Are you ready?, bạn trả lời về mình bằng I.",
+  ),
+];
+
+gradeTeaching["what-is-it"] = [
+  s(
+    "Hỏi tên vật đang nói đến",
+    "Dùng it để hỏi về một vật mà hai người đang nhìn hoặc đang nói tới.",
+    ["What is it?", "It is + a/an + singular noun"],
+    ["What is it?", "It is a pencil."],
+    "Mẫu này hỏi đó là vật gì. Chọn a hay an theo âm đầu như bài đầu tiên.",
+  ),
+  s(
+    "Hỏi về vật ở gần hoặc xa",
+    "Dùng this khi chỉ vật ở gần và that khi chỉ vật ở xa hơn.",
+    ["What is this?", "What is that?"],
+    ["What is this? It’s a ruler.", "What is that? It’s a kite."],
+    "This và that đều chỉ một vật trong mẫu này, vì vậy dùng is.",
+  ),
+  s(
+    "Kiểm tra tên mình đoán",
+    "Khi đã đoán được tên, dùng mẫu câu hỏi với is ở bài trước để xác nhận.",
+    ["Is it + a/an + singular noun?", "Yes, it is.", "No, it isn’t."],
+    ["Is it a kite?", "Yes, it is.", "No, it isn’t. It’s a ball."],
+    "Trả lời Yes khi đoán đúng. Nếu đoán sai, có thể nói thêm tên thật của vật.",
+  ),
+];
+
 gradeTeaching.instructions[0].remember =
   "Mẹo: bắt đầu bằng hành động cần làm. Câu phủ định dùng Don’t + V nguyên mẫu: Don’t run. Please giúp lời yêu cầu lịch sự hơn nhưng ngữ điệu và ngữ cảnh vẫn quan trọng.";
 gradeTeaching["used-to"][0].remember =

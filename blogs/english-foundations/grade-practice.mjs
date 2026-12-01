@@ -20,13 +20,13 @@ G:Use am, is or are. Use be: ___ it a cat?|Is|Are~Am|Câu hỏi với it đưa i
 Use be: Are you ready? Yes, I ___.|am|is~are|Trả lời về bản thân bằng I am, không lặp you are.
 G:Use am, is or are. Use be: They ___ not late.|are|is~am|They đi với are trong cả khẳng định và phủ định.`,
   "what-is-it": `What ___ it? It is a pen.|is|are~am|Hỏi một vật bằng What is it?
-Complete: It ___ a pencil.|is|are~am|Chủ ngữ it cần động từ is.
+Use am, is or are: It ___ a pencil.|is|are~am|Chủ ngữ it cần động từ is.
 Use a or an: It is ___ orange.|an|a~are|Orange bắt đầu bằng âm nguyên âm.
-Complete: Is it a cat? Yes, it ___.|is|are~am|Trả lời ngắn giữ đúng is.
+Use am, is or are: Is it a cat? Yes, it ___.|is|are~am|Trả lời ngắn giữ đúng is.
 What ___ this? It is a ruler.|is|are~am|This chỉ một vật nên dùng is.
-Complete with a pronoun: What is it? ___ is a ball.|It|They~We|Câu trả lời nói về một vật dùng it.
+Complete with It or They: What is it? ___ is a ball.|It|They~We|Câu trả lời nói về một vật dùng it.
 Use a or an: It is ___ toy.|a|an~are|Toy bắt đầu bằng phụ âm /t/.
-Complete with is or are: ___ it your book?|Is|Are~Am|Đặt is trước it để tạo câu hỏi.`,
+Complete with is or are: ___ it a book?|Is|Are~Am|Đặt is trước it để tạo câu hỏi.`,
   "singular-and-plural-nouns": `Use the plural of cat: There are two ___.|cats|cat~cates|Cat là danh từ số nhiều thường, thêm s.
 Use the plural of box: I have three ___.|boxes|boxs~box|Sau x thường thêm es.
 Use the plural of child: The ___ are outside.|children|childs~childes|Child có số nhiều bất quy tắc là children.

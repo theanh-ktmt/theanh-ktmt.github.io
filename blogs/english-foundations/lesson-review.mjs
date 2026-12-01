@@ -17,4 +17,33 @@ export const lessonReview = {
       ["old (adjective)", "cũ", "an old book"],
     ],
   },
+  "am-is-are": {
+    appendix: [
+      "I là tôi, you là bạn hoặc các bạn, he là anh ấy, she là cô ấy, it thay cho một vật, we là chúng tôi, they là họ hoặc những vật đã nhắc đến.",
+      "Khi nói, I am thường rút thành I’m, you are thành you’re, it is thành it’s. Is not và are not có thể viết isn’t và aren’t. Trong câu trả lời ngắn khẳng định, dùng Yes, I am hoặc Yes, it is.",
+    ],
+    vocabulary: [
+      ["student (noun)", "học sinh", "I am a student."],
+      ["kind (adjective)", "tốt bụng", "You are kind."],
+      ["blue (adjective)", "màu xanh dương", "It is a blue bag."],
+      ["tired (adjective)", "mệt", "I am not tired."],
+      ["ready (adjective)", "sẵn sàng", "Are you ready?"],
+      ["at home (phrase)", "ở nhà", "We are at home."],
+    ],
+  },
+  "what-is-it": {
+    appendix: [
+      "What hỏi tên hoặc loại của vật. This và that dùng để chỉ một vật. It thay cho vật đang được nói đến, nên bạn có thể đáp It’s a ruler sau cả What is this? và What is that?",
+      "It’s là dạng nói gọn của It is. Khi trả lời bằng tên một vật, nhớ dùng a/an như ở bài đầu tiên.",
+    ],
+    vocabulary: [
+      ["what (question word)", "cái gì", "What is it?"],
+      ["this (demonstrative pronoun)", "cái này", "What is this?"],
+      ["that (demonstrative pronoun)", "cái kia", "What is that?"],
+      ["pencil (noun)", "bút chì", "It is a pencil."],
+      ["ruler (noun)", "thước kẻ", "It is a ruler."],
+      ["kite (noun)", "con diều", "Is it a kite?"],
+      ["ball (noun)", "quả bóng", "It is a ball."],
+    ],
+  },
 };
