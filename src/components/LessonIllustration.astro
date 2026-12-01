@@ -155,12 +155,48 @@ else if (/relative|participle|cleft|inversion|agreement/.test(slug))
       "Quan sát thành phần được giữ, đổi vị trí hoặc rút gọn. Mỗi phép đổi cần thỏa điều kiện trong bài, không chỉ xóa hay đảo từ.",
   };
 const specific = {
+  "have-has-can": {
+    names: ["user", "bike"],
+    labels: ["có xe", "biết đi xe"],
+    sentence: "I have a bike. · I can ride a bike.",
+    caption: "Have nói thứ người đó có. Can nói việc người đó làm được.",
+  },
+  "possessive-adjectives": {
+    names: ["user", "book"],
+    labels: ["Lan", "her book"],
+    sentence: "Lan has a book. → Her book",
+    caption: "Chọn her vì người có quyển sách là Lan.",
+  },
+  instructions: {
+    names: ["book", "user", "check"],
+    labels: ["yêu cầu làm", "yêu cầu không làm", "rủ cùng làm"],
+    sentence: "Open your book. · Don’t run. · Let’s check.",
+    caption: "Ba cách nói tương ứng với ba mục đích khác nhau.",
+  },
+  "likes-and-would-like": {
+    names: ["heart", "book"],
+    labels: ["sở thích", "điều muốn làm"],
+    sentence: "I like reading. · I would like to read this book.",
+    caption: "Câu đầu nói về sở thích. Câu sau nói điều muốn làm lúc này.",
+  },
+  "question-tags": {
+    names: ["user", "message-circle"],
+    labels: ["câu kể", "đuôi xác nhận"],
+    sentence: "She is ready, isn’t she?",
+    caption: "Câu kể dùng is ở dạng khẳng định. Đuôi xác nhận dùng isn’t.",
+  },
   "am-is-are": {
     names: ["user", "school"],
     labels: ["a student", "at school"],
     sentence: "I am a student. · She is at school.",
     caption:
       "Be nối chủ ngữ với tên gọi, đặc điểm hoặc vị trí. Chọn am/is/are theo chủ ngữ.",
+  },
+  "what-is-it": {
+    names: ["user", "book"],
+    labels: ["What is it?", "It is a book."],
+    sentence: "What is it? → It is a book.",
+    caption: "Nhìn một vật, hỏi tên rồi trả lời bằng It is và tên vật.",
   },
   "some-any-many-much": {
     names: ["book", "book"],

@@ -626,7 +626,7 @@ export const teaching = {
       [
         "She is ready, isn’t she?",
         "They can’t swim, can they?",
-        "You have finished, haven’t you?",
+        "You will come, won’t you?",
       ],
     ),
     s(

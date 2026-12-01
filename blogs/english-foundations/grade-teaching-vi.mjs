@@ -510,13 +510,14 @@ Object.assign(gradeTeaching, {
     ),
     s(
       "Lùi thì khi nhìn từ một thời điểm sau",
-      "Các đổi thì thường gặp: present → past, present continuous → past continuous, present perfect/past simple → past perfect, will → would, can → could.",
-      ["am → was", "have done → had done", "will → would"],
+      "Khi kể lại lời nói ở một thời điểm sau, có thể đổi hiện tại đơn thành quá khứ đơn và hiện tại tiếp diễn thành quá khứ tiếp diễn.",
+      ["am / is → was", "am / is + V-ing → was + V-ing", "will → would"],
       [
         "“I am studying.” → She said she was studying.",
-        "“I have finished.” → He said he had finished.",
+        "“I am ready.” → He said he was ready.",
+        "“I will call.” → She said she would call.",
       ],
-      "Không lùi thì máy móc khi thông tin vẫn đúng. Past perfect thường giữ nguyên.",
+      "Có thể giữ thì khi thông tin vẫn còn đúng. Lùi về quá khứ hoàn thành sẽ học sau bài Past perfect.",
     ),
     s(
       "Thời gian và nơi chốn phụ thuộc ngữ cảnh",
@@ -1250,8 +1251,263 @@ Object.assign(gradeTeaching, {
   ],
 });
 
-gradeTeaching.instructions[0].remember =
-  "Mẹo: bắt đầu bằng hành động cần làm. Câu phủ định dùng Don’t + V nguyên mẫu: Don’t run. Please giúp lời yêu cầu lịch sự hơn nhưng ngữ điệu và ngữ cảnh vẫn quan trọng.";
+gradeTeaching["a-and-an"] = [
+  s(
+    "Dùng a trước âm phụ âm",
+    "Dùng a để gọi tên một người hoặc một vật khi từ ngay sau a bắt đầu bằng âm phụ âm.",
+    ["a + singular noun"],
+    ["a book", "a bag"],
+    "Danh từ số ít gọi tên một người hoặc một vật. A không đứng trước dạng số nhiều như books.",
+  ),
+  s(
+    "Dùng an trước âm nguyên âm",
+    "Dùng an khi âm đầu của từ kế tiếp là âm nguyên âm.",
+    ["an + singular noun"],
+    ["an apple", "an orange"],
+    "Đọc từ lên trước khi chọn. Chữ cái đầu chỉ là gợi ý về cách phát âm.",
+  ),
+  s(
+    "Khi có từ miêu tả",
+    "Từ chỉ màu sắc hoặc đặc điểm có thể đứng giữa mạo từ và danh từ. Hãy nghe âm đầu của từ miêu tả đó.",
+    ["a + adjective + singular noun", "an + adjective + singular noun"],
+    ["a red bag", "an old book"],
+    "Từ miêu tả còn gọi là tính từ. Trong an old book, hãy nghe old trước.",
+  ),
+];
+
+gradeTeaching["am-is-are"] = [
+  s(
+    "Giới thiệu hoặc miêu tả",
+    "Dùng be để nói ai là ai, có đặc điểm gì hoặc đang ở đâu. Từ chỉ người hoặc vật đứng đầu câu gọi là chủ ngữ.",
+    ["I + am", "he / she / it + is", "you / we / they + are"],
+    ["I am a student.", "It is a blue bag.", "You are kind."],
+    "You luôn đi với are dù đang nói với một người hay nhiều người.",
+  ),
+  s(
+    "Nói điều không đúng",
+    "Đặt not sau am, is hoặc are để phủ định.",
+    ["subject + am / is / are + not"],
+    ["I am not tired.", "It is not a cat.", "You are not late."],
+    "Chọn am, is hoặc are theo chủ ngữ như ở câu khẳng định.",
+  ),
+  s(
+    "Hỏi và trả lời ngắn",
+    "Đưa am, is hoặc are lên đầu câu hỏi. Khi trả lời, đổi đại từ nếu cần.",
+    [
+      "Am / Is / Are + subject + …?",
+      "Yes, subject + be.",
+      "No, subject + be + not.",
+    ],
+    ["Are you ready?", "Yes, I am.", "No, I am not."],
+    "Khi ai đó hỏi Are you ready?, bạn trả lời về mình bằng I.",
+  ),
+];
+
+gradeTeaching["what-is-it"] = [
+  s(
+    "Hỏi tên vật đang nói đến",
+    "Dùng it để hỏi về một vật mà hai người đang nhìn hoặc đang nói tới.",
+    ["What is it?", "It is + a/an + singular noun"],
+    ["What is it?", "It is a pencil."],
+    "Mẫu này hỏi đó là vật gì. Chọn a hay an theo âm đầu như bài đầu tiên.",
+  ),
+  s(
+    "Hỏi về vật ở gần hoặc xa",
+    "Dùng this khi chỉ vật ở gần và that khi chỉ vật ở xa hơn.",
+    ["What is this?", "What is that?"],
+    ["What is this? It’s a ruler.", "What is that? It’s a kite."],
+    "This và that đều chỉ một vật trong mẫu này, vì vậy dùng is.",
+  ),
+  s(
+    "Kiểm tra tên mình đoán",
+    "Khi đã đoán được tên, dùng mẫu câu hỏi với is ở bài trước để xác nhận.",
+    ["Is it + a/an + singular noun?", "Yes, it is.", "No, it isn’t."],
+    ["Is it a kite?", "Yes, it is.", "No, it isn’t. It’s a ball."],
+    "Trả lời Yes khi đoán đúng. Nếu đoán sai, có thể nói thêm tên thật của vật.",
+  ),
+];
+
+gradeTeaching["singular-and-plural-nouns"] = [
+  s(
+    "Thêm -s hoặc -es",
+    "Dùng số nhiều với hai người hoặc vật trở lên. Phần lớn từ thêm -s. Tra các đuôi cần -es bên dưới.",
+    ["noun + -s", "noun + -es"],
+    ["one book → two books", "one box → two boxes"],
+    "Đếm bằng one, two hoặc three để biết mình cần dạng nào.",
+  ),
+  s(
+    "Từ kết thúc bằng y",
+    "Xem chữ cái ngay trước y để chọn cách viết.",
+    ["consonant + y → -ies", "vowel letter + y → -ys"],
+    ["one city → two cities", "one toy → two toys"],
+    "Phần này xét chữ viết. Bài a/an xét âm khi đọc.",
+  ),
+  s(
+    "Số nhiều bất quy tắc",
+    "Một số danh từ đổi dạng riêng hoặc giữ nguyên.",
+    ["child → children", "sheep → sheep"],
+    ["one child → two children", "one sheep → two sheep"],
+    "Khi làm chủ ngữ, children vẫn đi với are. Tra thêm các cặp trong bảng bên dưới.",
+  ),
+];
+gradeTeaching["how-many-and-there-is"][0].remember =
+  "Dùng danh từ số nhiều, kể cả khi người trả lời có thể nói one.";
+gradeTeaching["how-many-and-there-is"][1].examples = [
+  "There is a cat.",
+  "There are three cats.",
+];
+gradeTeaching["how-many-and-there-is"][2].remember =
+  "Chọn Is there cho một vật và Are there cho nhiều vật.";
+gradeTeaching["in-on-under"][2] = s(
+  "Chỉ vật cụ thể bằng the",
+  "Dùng the trước tên vật mà người nghe có thể nhận ra, ví dụ cái bàn hai người đang nhìn.",
+  ["in / on / under + the + noun"],
+  ["The cat is under the chair."],
+  "Trong câu này, the chair chỉ một cái ghế cụ thể.",
+);
+gradeTeaching["have-has-can"][2] = s(
+  "Hỏi ai đó có thể làm gì",
+  "Đưa can lên trước chủ ngữ để hỏi khả năng.",
+  ["Can + S + V?", "Yes, S + can.", "No, S + can’t."],
+  ["Can you dance?", "Yes, I can.", "No, I can’t."],
+  "V là động từ nguyên mẫu. Khi trả lời về mình, đổi you thành I.",
+);
+gradeTeaching["in-on-at-time"][0].pattern = [
+  "in + month / year / part of day",
+  "on + day / date",
+  "at + time",
+];
+gradeTeaching["in-on-at-time"][0].examples = [
+  "My birthday is in July.",
+  "We meet on Monday.",
+  "The lesson starts at seven.",
+];
+gradeTeaching["in-on-at-time"][1].examples = [
+  "I read at night.",
+  "We play football at the weekend.",
+  "We play football on the weekend.",
+];
+gradeTeaching["in-on-at-time"][2].pattern = ["next + time", "every + time"];
+gradeTeaching["in-on-at-time"][2].examples = [
+  "Our class is next week.",
+  "She walks every morning.",
+];
+gradeTeaching["wh-questions"][0].examples = [
+  "What do you study?",
+  "Where do you live?",
+  "What time does school start?",
+  "Why is she upset?",
+  "Who is your teacher?",
+];
+gradeTeaching["wh-questions"][1].rule =
+  "Với động từ thường ở hiện tại đơn, dùng do hoặc does trước chủ ngữ. Với be, đưa am, is hoặc are lên trước chủ ngữ.";
+gradeTeaching["wh-questions"][1].pattern = [
+  "Wh + do/does + S + V?",
+  "Wh + am/is/are + S?",
+];
+gradeTeaching["wh-questions"][2] = s(
+  "Khi từ hỏi là chủ ngữ",
+  "Nếu who chỉ người làm hành động, đặt động từ ngay sau who. Nếu who chỉ người nhận hành động, dùng do hoặc does như phần trên.",
+  ["Who + present verb …?", "Who + do/does + S + V?"],
+  ["Who teaches English?", "Who does Mai call after class?"],
+  "Who teaches English? hỏi người dạy. Who does Mai call? hỏi người Mai gọi.",
+);
+gradeTeaching["possessive-adjectives"][0] = s(
+  "Nói đồ vật của ai",
+  "Đặt từ chỉ sở hữu ngay trước tên đồ vật hoặc người.",
+  ["my / your / his / her / its / our / their + noun"],
+  [
+    "My book is on the desk.",
+    "Your bag is blue.",
+    "Their classroom is upstairs.",
+  ],
+  "Tra bảng đổi đại từ ở phần mở rộng.",
+);
+gradeTeaching["possessive-adjectives"][1].pattern = [
+  "he → his + noun",
+  "she → her + noun",
+];
+gradeTeaching["possessive-adjectives"][2] = s(
+  "Phân biệt its và it’s",
+  "Its đứng trước danh từ để chỉ sở hữu. It’s là cách nói gọn của It is trong ví dụ bên dưới.",
+  ["its + noun", "it’s = it is"],
+  ["Its name is Bim.", "It’s a dog."],
+  "Hãy thử đọc đầy đủ thành it is. It is name is Bim không đúng, vì vậy câu nói tên cần its.",
+);
+gradeTeaching["short-adjective-comparisons"][0].pattern = [
+  "S + be + adjective-er + than + …",
+];
+gradeTeaching["short-adjective-comparisons"][1].pattern = [
+  "S + be + the + adjective-est + …",
+];
+gradeTeaching["short-adjective-comparisons"].pop();
+gradeTeaching["used-to"][2].examples = [
+  "I used to walk to school.",
+  "I am used to walking to school.",
+  "I am getting used to walking to school.",
+];
+gradeTeaching["phrasal-verbs"][0].examples = [
+  "Look the word up in a dictionary.",
+  "She looks after her brother.",
+  "I get up at six.",
+  "We got off the bus at the station.",
+];
+gradeTeaching["phrasal-verbs"][1].examples = [
+  "Please take off your shoes.",
+  "She took up swimming.",
+  "Turn on the light, please.",
+  "Turn down the music, please.",
+];
+gradeTeaching["reported-speech"][2].examples.unshift(
+  "“I am busy now.” → She said she was busy then.",
+);
+gradeTeaching["long-adjective-comparisons"][1].examples = [
+  "This option is less expensive. The blue one is the least expensive.",
+  "This guide is much more useful.",
+  "That bus is far better. This route is a little easier.",
+];
+gradeTeaching["third-conditional"][2] = s(
+  "Đọc thực tế đằng sau câu giả định",
+  "Hỏi việc gì đã không xảy ra và kết quả thực tế là gì.",
+  [
+    "if + had + V3 → the imagined condition",
+    "would have + V3 → the imagined result",
+  ],
+  [
+    "If I had left earlier, … → I did not leave early enough.",
+    "… I would have caught the bus. → I missed the bus.",
+  ],
+  "Đọc cả hai vế trước khi suy ra thực tế.",
+);
+gradeTeaching["mixed-conditionals"].pop();
+gradeTeaching["double-comparatives"][1].examples = [
+  "The faster you walk, the sooner you arrive.",
+  "The more time we have, the more carefully we can read.",
+  "The more carefully you read, the fewer mistakes you make.",
+];
+gradeTeaching.instructions = [
+  s(
+    "Yêu cầu làm một việc",
+    "Bắt đầu bằng động từ chỉ hành động cần làm. Dùng please ở đầu câu để lời yêu cầu lịch sự hơn. Please cũng dùng được trong câu phủ định.",
+    ["V + …", "Please + V + …"],
+    ["Open your book.", "Please sit down."],
+    "V là động từ nguyên mẫu, như open và sit. Không cần viết you ở đầu câu.",
+  ),
+  s(
+    "Yêu cầu không làm một việc",
+    "Đặt don’t hoặc do not trước hành động cần tránh.",
+    ["Don’t + V", "Do not + V"],
+    ["Don’t run in the hallway.", "Do not touch the screen."],
+    "Don’t là dạng rút gọn của do not.",
+  ),
+  s(
+    "Rủ cùng làm với Let’s",
+    "Dùng Let’s + động từ nguyên mẫu để đề nghị mọi người cùng làm một việc.",
+    ["Let’s + V", "Let’s + not + V"],
+    ["Let’s check our answers together.", "Let’s not make a noise."],
+    "Lời rủ Let’s bao gồm cả người nói. Sau Let’s dùng động từ nguyên mẫu.",
+  ),
+];
 gradeTeaching["used-to"][0].remember =
   "Used to + V nói thói quen/trạng thái đã thay đổi. Be used to + noun/V-ing = đã quen; get used to + noun/V-ing = dần quen. Sau did/didn’t trong bài tập chuẩn, dùng use to: Did you use to walk to school?";
 

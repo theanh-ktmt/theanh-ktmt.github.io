@@ -1,6 +1,6 @@
 export const gradeIntros = {
   "a-and-an":
-    "Dùng a/an trước danh từ chỉ một người hoặc một vật đếm được: a book (một quyển sách), an apple (một quả táo). Chọn a hay an theo âm đầu của từ đứng ngay sau nó. Ví dụ: a book nhưng an apple; a university nhưng an hour.",
+    "Trong bài đầu tiên, bạn sẽ gọi tên một đồ vật bằng tiếng Anh, chẳng hạn a book (một quyển sách) hoặc an apple (một quả táo). Hãy nghe âm đầu để chọn a hay an.",
   "am-is-are":
     "Am, is và are là các dạng của động từ be. Chúng dùng để nói ai là gì, có đặc điểm gì hoặc đang ở đâu: I am a student (Tôi là học sinh), She is happy (Cô ấy vui), They are at home (Họ ở nhà). Dạng cần dùng phụ thuộc vào chủ ngữ.",
   "what-is-it":
@@ -8,7 +8,7 @@ export const gradeIntros = {
   "singular-and-plural-nouns":
     "Một quyển sách là one book; hai quyển sách là two books. Trong tiếng Anh, danh từ thường đổi dạng khi nói từ hai người hoặc vật trở lên. Phần lớn thêm -s hoặc -es, nhưng có từ đổi hẳn: one child → two children (một đứa trẻ → hai đứa trẻ).",
   "how-many-and-there-is":
-    "How many dùng để hỏi có bao nhiêu người hoặc vật: How many books are there? (Có bao nhiêu quyển sách?). Trả lời bằng There is nếu có một, There are nếu có từ hai trở lên: There is one book; There are three books.",
+    "Bạn đã biết cách nói one book và two books. Trong bài này, bạn sẽ hỏi có bao nhiêu vật bằng How many và trả lời bằng There is hoặc There are.",
   "in-on-under":
     "In là ở trong, on là ở trên và chạm vào bề mặt, under là ở dưới. Ví dụ: The ball is in the box (Quả bóng ở trong hộp). Đổi in thành on hoặc under thì vị trí của quả bóng cũng đổi theo.",
   "have-has-can":

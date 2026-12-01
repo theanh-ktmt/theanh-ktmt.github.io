@@ -51,9 +51,9 @@ export const topicReference = {
           "Lời kể quá khứ, lùi hiện tại đơn về quá khứ đơn.",
         ],
         [
-          "“I have finished.”",
-          "He said he had finished.",
-          "Hiện tại hoàn thành → quá khứ hoàn thành.",
+          "“I am studying.”",
+          "She said she was studying.",
+          "Hiện tại tiếp diễn → quá khứ tiếp diễn.",
         ],
         [
           "“I will call.”",
