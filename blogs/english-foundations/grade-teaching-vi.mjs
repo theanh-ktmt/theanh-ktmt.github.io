@@ -333,7 +333,7 @@ const copy = {
   "although-and-despite": [
     [
       "Tương phản với một mệnh đề",
-      "Sau although/though là mệnh đề có chủ ngữ và động từ.",
+      "Trong mẫu đầy đủ, sau although hoặc though là một mệnh đề có chủ ngữ và động từ.",
     ],
     [
       "Tương phản với danh từ hoặc V-ing",
@@ -653,7 +653,7 @@ Object.assign(gradeTeaching, {
       [
         "simple = fact/event",
         "continuous = activity in progress",
-        "perfect = before a reference point",
+        "perfect = looking back from a reference point",
       ],
       [
         "I work here.",
@@ -937,7 +937,7 @@ Object.assign(gradeTeaching, {
     ),
     s(
       "A number of và the number of",
-      "A number of nghĩa là nhiều, đi với động từ số nhiều. The number of nói một con số, đi với động từ số ít.",
+      "A number of nghĩa là một số hoặc nhiều tùy ngữ cảnh và đi với động từ số nhiều. The number of chỉ số lượng và đi với động từ số ít.",
       [
         "A number of + plural noun + plural verb",
         "The number of + plural noun + singular verb",
@@ -1040,7 +1040,7 @@ Object.assign(gradeTeaching, {
         "The bridge is said to be safe.",
         "He is believed to have left yesterday.",
       ],
-      "To have + V3 chỉ hành động xảy ra trước thời điểm được tường thuật; không dùng to + V cho mọi trường hợp.",
+      "Trong He is believed to have left yesterday, việc rời đi xảy ra trước thời điểm người ta đưa ra nhận định. To be trong ví dụ cây cầu diễn tả trạng thái ở cùng thời điểm với nhận định.",
     ),
   ],
   "double-comparatives": [
@@ -1255,21 +1255,24 @@ gradeTeaching["a-and-an"] = [
   s(
     "Dùng a trước âm phụ âm",
     "Dùng a để gọi tên một người hoặc một vật khi từ ngay sau a bắt đầu bằng âm phụ âm.",
-    ["a + singular noun"],
+    ["a + singular countable noun"],
     ["a book", "a bag"],
     "Danh từ số ít gọi tên một người hoặc một vật. A không đứng trước dạng số nhiều như books.",
   ),
   s(
     "Dùng an trước âm nguyên âm",
     "Dùng an khi âm đầu của từ kế tiếp là âm nguyên âm.",
-    ["an + singular noun"],
+    ["an + singular countable noun"],
     ["an apple", "an orange"],
     "Đọc từ lên trước khi chọn. Chữ cái đầu chỉ là gợi ý về cách phát âm.",
   ),
   s(
     "Khi có từ miêu tả",
     "Từ chỉ màu sắc hoặc đặc điểm có thể đứng giữa mạo từ và danh từ. Hãy nghe âm đầu của từ miêu tả đó.",
-    ["a + adjective + singular noun", "an + adjective + singular noun"],
+    [
+      "a + adjective + singular countable noun",
+      "an + adjective + singular countable noun",
+    ],
     ["a red bag", "an old book"],
     "Từ miêu tả còn gọi là tính từ. Trong an old book, hãy nghe old trước.",
   ),
@@ -1278,10 +1281,10 @@ gradeTeaching["a-and-an"] = [
 gradeTeaching["am-is-are"] = [
   s(
     "Giới thiệu hoặc miêu tả",
-    "Dùng be để nói ai là ai, có đặc điểm gì hoặc đang ở đâu. Từ chỉ người hoặc vật đứng đầu câu gọi là chủ ngữ.",
+    "Dùng be ở hiện tại để nói ai là ai, có đặc điểm gì hoặc đang ở đâu. Trong các câu kể bên dưới, I, it và you là chủ ngữ mà câu đang nói đến.",
     ["I + am", "he / she / it + is", "you / we / they + are"],
     ["I am a student.", "It is a blue bag.", "You are kind."],
-    "You luôn đi với are dù đang nói với một người hay nhiều người.",
+    "Ở hiện tại, you đi với are dù đang nói với một người hay nhiều người.",
   ),
   s(
     "Nói điều không đúng",

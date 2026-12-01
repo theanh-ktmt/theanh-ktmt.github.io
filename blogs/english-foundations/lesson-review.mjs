@@ -1,10 +1,82 @@
 // Vocabulary and supplementary notes follow the order of the curriculum.
+export const appendixTitles = {
+  "a-and-an": ["Chữ cái và âm đầu", "Khi có tính từ", "Cách đọc dễ nhầm"],
+  "am-is-are": ["Đại từ chỉ người và vật", "Dạng nói gọn"],
+  "what-is-it": ["Chỉ vật và hỏi tên vật", "Nhắc lại cách chọn mạo từ"],
+  "singular-and-plural-nouns": [
+    "Quy tắc thêm đuôi",
+    "Danh từ tận cùng -f hoặc -fe",
+    "Đếm từ số không",
+  ],
+  "how-many-and-there-is": [
+    "Trả lời ngắn với there",
+    "Khi nói về lượng thay vì số vật",
+  ],
+  "in-on-under": ["Mặt bàn và mặt tường", "Khi dùng the"],
+  "have-has-can": ["Chọn have hay has", "Dạng phủ định và câu hỏi với can"],
+  "possessive-adjectives": [
+    "Đổi đại từ theo người sở hữu",
+    "Its hay it’s?",
+    "Thay cả cụm bằng mine hoặc yours",
+  ],
+  "this-that-these-those": [
+    "Chọn theo khoảng cách và số lượng",
+    "Đại từ khi trả lời",
+  ],
+  "present-simple": ["Cách thêm -s và -es", "Dạng động từ sau does"],
+  "present-continuous": ["Cách thêm -ing", "Thói quen hay việc đang diễn ra?"],
+  instructions: ["Chỉ dẫn theo nhiều bước", "Dấu nháy trong Let’s"],
+  "in-on-at-time": ["Buổi trong ngày và buổi của một ngày cụ thể"],
+  "wh-questions": ["Chọn từ hỏi theo thông tin cần tìm"],
+  "likes-and-would-like": ["Dạng rút gọn và câu trả lời ngắn"],
+  "past-simple": ["Mẫu với be và cách viết đuôi -ed"],
+  "future-simple": ["Dạng rút gọn và câu trả lời ngắn"],
+  "frequency-adverbs": ["Cách nói số lần"],
+  "short-adjective-comparisons": ["Khi có thể bỏ than"],
+  "what-and-how-exclamations": ["Chọn theo phần muốn nhấn mạnh"],
+  "possessive-s": ["Dấu nháy với danh từ số ít và số nhiều"],
+  "some-any-many-much": ["Danh từ thay đổi tính đếm được theo nghĩa"],
+  "must-should-might": ["Phân biệt quy định, lời khuyên và khả năng"],
+  "first-conditional": ["Đổi unless thành if … not"],
+  "going-to": ["Ý định có sẵn và quyết định ngay lúc nói"],
+  "used-to": ["Use to sau did và didn’t"],
+  "as-as-and-the-same-as": ["Chọn mẫu theo từ đứng giữa"],
+  "although-and-despite": ["Mệnh đề đầy đủ và dạng rút gọn"],
+  "question-tags": ["Kiểm tra khẳng định hay phủ định"],
+  "past-continuous": ["Tìm hành động đang dở"],
+  "present-perfect": ["Mốc bắt đầu, thời lượng và mốc đã qua"],
+  "passive-voice": ["Khi có thể bỏ tác nhân"],
+  "reported-speech": ["Kiểm tra góc nhìn người kể"],
+  "gerunds-and-infinitives": ["Nhận ra to là giới từ"],
+  "past-perfect": ["Đặt hai sự việc trên trục thời gian"],
+  "second-conditional": ["Were trong lời khuyên và giả định"],
+  "wish-present": ["Nhận ra mốc hiện tại và quá khứ"],
+  "relative-clauses": ["Dấu phẩy và cách lược từ quan hệ"],
+  "phrasal-verbs": ["Vị trí của đại từ trong cụm động từ"],
+  "tenses-and-time-clauses": ["Chọn mốc trước khi chọn thì"],
+  "long-adjective-comparisons": ["Tăng hoặc giảm mức độ so sánh"],
+  "modal-passives": ["Giữ nghĩa của động từ khuyết thiếu"],
+  "reduced-relative-clauses": ["Kiểm tra quan hệ chủ động và bị động"],
+  "perfect-modals": ["Đã làm dù không cần hay chỉ không cần làm?"],
+  "perfect-gerunds": ["Khi V-ing đơn đã đủ nghĩa"],
+  "cleft-sentences": ["Tìm thành phần được nhấn mạnh"],
+  "participle-clauses": ["Kiểm tra chủ thể của hai hành động"],
+  "subject-verb-agreement": ["Tìm chủ ngữ chính"],
+  "third-conditional": ["Suy ra việc đã xảy ra trong thực tế"],
+  "mixed-conditionals": ["Đặt mốc thời gian cho từng vế"],
+  "special-passives": ["Tự làm và sắp xếp cho người khác làm"],
+  "double-comparatives": ["Hai thay đổi đi cùng nhau"],
+  inversion: ["Từ nối với hardly và no sooner"],
+  "advanced-reporting": ["Ghi nhớ cả cụm theo sau động từ"],
+  "linking-clauses": ["Phân biệt mục đích và kết quả"],
+};
+
 export const lessonReview = {
   "a-and-an": {
     appendix: [
       "Chữ cái và âm là hai thứ khác nhau. A, E, I, O, U thường được gọi là các chữ cái nguyên âm. Khi chọn mạo từ, hãy đọc từ lên: /b/ ở đầu book là âm phụ âm, còn âm /æ/ ở đầu apple là âm nguyên âm.",
-      "Nghe từ đứng ngay sau chỗ trống. Trong a red apple, từ tiếp theo là red, bắt đầu bằng /r/. Trong an old book, từ tiếp theo là old, bắt đầu bằng âm nguyên âm.",
-      "Có từ viết giống nhau ở đầu nhưng đọc khác nhau: university bắt đầu bằng âm /j/ như trong yes nên dùng a, còn umbrella bắt đầu bằng âm nguyên âm nên dùng an. Chữ h trong hour không được đọc, vì vậy dùng an hour.",
+      "Nghe từ đứng ngay sau chỗ trống. Trong `a red apple`, từ tiếp theo là red, bắt đầu bằng /r/. Trong `an old book`, từ tiếp theo là old, bắt đầu bằng âm nguyên âm.",
+      "Có từ viết giống nhau ở đầu nhưng đọc khác nhau: university bắt đầu bằng âm /j/ như trong yes nên dùng `a university`, còn umbrella bắt đầu bằng âm nguyên âm nên dùng `an umbrella`. Chữ h trong hour không được đọc, vì vậy dùng `an hour`.",
     ],
     vocabulary: [
       ["book (noun)", "quyển sách", "a book"],
@@ -50,6 +122,7 @@ export const lessonReview = {
     appendix: [
       "Bắt đầu với -s. Sau -s, -sh, -ch, -x, -z thường thêm -es (bus → buses, box → boxes). Nếu trước y là chữ phụ âm, đổi y thành -ies (city → cities). Nếu trước y là chữ nguyên âm, thêm -s (toy → toys).",
       "Các đuôi -f và -fe cần học theo từng từ. Leaf đổi thành leaves, nhưng roof thêm -s thành roofs.",
+      "Với số đếm, one đi với số ít. Zero và các số đếm từ hai trở lên đi với số nhiều: `zero books`, `one book`, `two books`.",
     ],
     vocabulary: [
       ["book → books (noun)", "quyển sách", "one book → two books"],
@@ -110,6 +183,7 @@ export const lessonReview = {
     appendix: [
       "Đổi theo người sở hữu: I → my, you → your, he → his, she → her, it → its, we → our, they → their.",
       "Its không có dấu nháy: its name. It’s có dấu nháy vì là cách viết gọn của it is trong câu It’s a dog.",
+      "Khi đã rõ đang nói về vật nào, có thể dùng mine, yours, his, hers, ours hoặc theirs thay cho cả cụm. `My book is blue` → `Mine is blue`. `Your bag is red` → `Yours is red`. Dùng my và your khi vẫn nêu tên đồ vật ngay sau đó.",
     ],
     vocabulary: [
       ["my (possessive adjective)", "của tôi", "My book is on the desk."],
@@ -595,9 +669,9 @@ const appendixNotes = {
   "wh-questions":
     "Thử trả lời bằng một từ: nơi chốn → where, lý do → why, người → who. So sánh Who lives here? với Where does Mai live? Trong câu đầu, who là người thực hiện hành động.",
   "likes-and-would-like":
-    "I’d like = I would like. Trong câu trả lời Yes, I’d love to, từ to giữ chỗ cho hành động đã có trong câu hỏi.",
+    "`I’d like` = `I would like`. Trong câu trả lời `Yes, I’d love to`, từ to giữ chỗ cho hành động đã có trong câu hỏi.",
   "past-simple":
-    "Với be ở quá khứ, dùng was hoặc were. Phủ định và câu hỏi của be dùng wasn’t/weren’t hoặc đảo was/were lên đầu. Động từ thường dùng did/didn’t rồi trở về dạng nguyên mẫu.",
+    "Với be ở quá khứ, dùng `was` hoặc `were`. Thêm not để phủ định hoặc đảo was/were lên đầu để hỏi. Động từ thường dùng `did` hoặc `didn’t` rồi trở về dạng nguyên mẫu. Khi viết quá khứ có quy tắc, thêm -ed (`walk → walked`), thêm -d sau e (`live → lived`), hoặc đổi phụ âm + y thành -ied (`study → studied`). Một số từ ngắn gấp đôi phụ âm cuối, như `stop → stopped`.",
   "future-simple":
     "’ll là dạng rút gọn của will và won’t là dạng rút gọn của will not. Trong câu trả lời ngắn viết Yes, I will.",
   "frequency-adverbs":
@@ -611,7 +685,7 @@ const appendixNotes = {
   "some-any-many-much":
     "Một từ có thể đếm được ở nghĩa này và không đếm được ở nghĩa khác. Ví dụ paper là chất liệu, còn a paper có thể là một bài báo. Hãy chọn lượng từ theo nghĩa đang dùng.",
   "must-should-might":
-    "Nếu câu nói về khả năng chưa chắc chắn, chọn might. Nếu đang khuyên, chọn should. Nếu là nội quy bắt buộc, chọn must. Mức chắc chắn phụ thuộc ngữ cảnh.",
+    "Nếu câu nói về khả năng chưa chắc chắn, chọn might. Nếu đang khuyên, chọn should. Nếu là nội quy bắt buộc, chọn must. Khi một việc không bắt buộc, có thể gặp needn’t + động từ nguyên mẫu với nghĩa như don’t have to: You needn’t bring food.",
   "first-conditional":
     "Unless thường thay được if … not: Unless we water the plants = If we don’t water the plants. Kiểm tra nghĩa của cả hai vế trước khi đổi.",
   "going-to":
@@ -621,7 +695,7 @@ const appendixNotes = {
   "as-as-and-the-same-as":
     "Đặt tên đặc điểm giữa hai chữ as trong as heavy as. Dùng the same colour as khi phần ở giữa là một danh từ như colour.",
   "although-and-despite":
-    "Muốn giữ nguyên một mệnh đề đầy đủ sau despite, có thể dùng despite the fact that. Tiếng Anh chuẩn không cần but ở đầu vế chính khi đã mở đầu vế phụ bằng although.",
+    "Muốn giữ một mệnh đề đầy đủ sau despite, dùng `despite the fact that`. Với although hoặc though, có thể rút gọn khi đã rõ chủ thể: `Although tired, she kept walking` có nghĩa là `Although she was tired, she kept walking`. Dạng rút gọn này thường gặp trong văn viết. Trong mẫu đầy đủ, dùng `Although it rained, we went out` hoặc `It rained, but we went out`.",
   "question-tags":
     "Trong câu học ở bài này, chọn trợ động từ từ vế trước rồi đổi khẳng định thành phủ định hoặc ngược lại. Nếu never đã mang nghĩa phủ định, đuôi thường là khẳng định.",
   "past-continuous":
@@ -635,7 +709,7 @@ const appendixNotes = {
   "gerunds-and-infinitives":
     "Tra cả mẫu sau động từ: avoid doing, decide to do. Trong look forward to, to là giới từ và có thể đi với danh từ hoặc V-ing.",
   "past-perfect":
-    "Trước hết xác định hai mốc quá khứ. Dùng had + V3 để đánh dấu việc đã xảy ra trước khi cần làm rõ thứ tự.",
+    "Trước hết xác định hai mốc quá khứ. Dùng `had + V3` để đánh dấu việc đã xảy ra trước khi cần làm rõ thứ tự. Áp dụng lại bài câu tường thuật: khi lùi thì, `I have finished` có thể thành `She said she had finished`. Việc hoàn tất xảy ra trước lúc cô ấy nói.",
   "second-conditional":
     "Trong lời khuyên If I were you, dùng were. Với giả định khác, có thể gặp was trong lời nói thân mật. Trong bài tập dùng mẫu If I were … khi đề yêu cầu dạng giả định chuẩn.",
   "wish-present":
@@ -643,7 +717,7 @@ const appendixNotes = {
   "relative-clauses":
     "Mệnh đề thêm thông tin có dấu phẩy và không dùng that. Trong mệnh đề xác định, có thể bỏ từ quan hệ nếu từ đó là tân ngữ: the book (that) I bought.",
   "phrasal-verbs":
-    "Học theo cặp nghĩa và vị trí: look up a word hoặc look a word up, nhưng look it up. Look after có trật tự khác: look after the child hoặc look after her.",
+    "Học theo cặp nghĩa và vị trí: `look up a word` hoặc `look a word up`, nhưng `look it up`. Look after có trật tự khác: `look after the child` hoặc `look after her`.",
   "tenses-and-time-clauses":
     "Vẽ hai mốc rồi đánh dấu hành động xảy ra trước, đang diễn ra tại mốc hay kéo dài đến mốc. Trong mệnh đề thời gian như when I arrive, có thể dùng hiện tại đơn để chỉ tương lai.",
   "long-adjective-comparisons":
@@ -665,7 +739,7 @@ const appendixNotes = {
   "third-conditional":
     "Đọc ngược để hiểu chuyện thực tế: If she had set an alarm, she wouldn’t have overslept gợi rằng cô ấy đã không đặt báo thức và đã ngủ quên.",
   "mixed-conditionals":
-    "Ghi thời điểm cạnh từng vế. Then → now: had + V3 → would + V. Now hoặc trạng thái kéo dài → then: V2 → would have + V3.",
+    "Ghi thời điểm cạnh từng vế. Điều kiện quá khứ → kết quả hiện tại: `had + V3 → would + V`. Điều kiện hiện tại hoặc trạng thái kéo dài → kết quả quá khứ: `V2 → would have + V3`.",
   "special-passives":
     "So sánh I repaired my bike (tôi tự sửa) và I had my bike repaired (tôi cho người khác sửa). Trong be said to have + V3, hành động được tường thuật xảy ra trước.",
   "double-comparatives":

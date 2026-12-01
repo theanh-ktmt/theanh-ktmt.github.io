@@ -2,7 +2,7 @@ import { mkdir, writeFile, readFile } from "node:fs/promises";
 import { curriculum, lessonUrl } from "./curriculum.mjs";
 import { gradeTeaching } from "./grade-teaching-vi.mjs";
 import { gradeIntros } from "./grade-intros.mjs";
-import { lessonReview } from "./lesson-review.mjs";
+import { appendixTitles, lessonReview } from "./lesson-review.mjs";
 import { topicReference } from "./topic-reference.mjs";
 import { buildPractice } from "./grade-practice.mjs";
 import { articles } from "./legacy-redirects.mjs";
@@ -71,6 +71,7 @@ for (const [i, lesson] of curriculum.entries()) {
       },
     ),
     'import EnglishTopicReference from "../../../../components/EnglishTopicReference.astro";',
+    'import EnglishLessonReference from "../../../../components/EnglishLessonReference.astro";',
     'import EnglishPractice from "../../../../components/EnglishPractice.astro";',
     'import EnglishLessonSection from "../../../../components/EnglishLessonSection.astro";',
     'import EnglishLessonVisual from "../../../../components/EnglishLessonVisual.astro";',
@@ -112,13 +113,18 @@ for (const [i, lesson] of curriculum.entries()) {
     );
   }
   const review = lessonReview[lesson.slug];
-  if (!review?.appendix?.length || !review?.vocabulary?.length) {
+  if (
+    !review?.appendix?.length ||
+    !review?.vocabulary?.length ||
+    appendixTitles[lesson.slug]?.length !== review.appendix.length
+  ) {
     throw Error("Missing lesson reference material: " + lesson.slug);
   }
   lines.push(
     "## Mở rộng và tra cứu",
     "",
-    ...review.appendix.flatMap((note) => [note, ""]),
+    `<EnglishLessonReference slug="${lesson.slug}" />`,
+    "",
   );
   if (lesson.slug === "past-simple")
     lines.push(

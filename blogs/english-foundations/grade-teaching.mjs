@@ -353,11 +353,11 @@ export const teaching = {
     s(
       "Find the usual position",
       "Put the adverb before a main verb, but after be. In a longer verb phrase, it often follows the first helper.",
-      ["usually walks", "is usually", "has never seen"],
+      ["often reads", "is often", "will always remember"],
       [
         "She often reads before bed.",
         "She is often tired.",
-        "I have never visited Japan.",
+        "I will always remember this day.",
       ],
     ),
     s(
@@ -581,7 +581,7 @@ export const teaching = {
       "The same kind or amount",
       "The same can stand alone or go before a noun. Use as for the comparison.",
       ["the same as", "the same + noun + as"],
-      ["We have the same teacher.", "My bag is the same colour as yours."],
+      ["My answer is the same as yours.", "My bag is the same colour as yours."],
       "Say as tall as, not as taller as. Say the same as, not the same than.",
     ),
   ],

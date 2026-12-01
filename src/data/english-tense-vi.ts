@@ -85,7 +85,7 @@ const copy: Record<
       ["Sau did dùng nguyên mẫu.", "Không viết Did you went?"],
       [
         "Khoảng sống ở đó đã kết thúc.",
-        "I have lived here for two years. → Khoảng này vẫn nối đến hiện tại.",
+        "I live there. → Người nói hiện vẫn sống ở đó.",
       ],
     ],
     remember:

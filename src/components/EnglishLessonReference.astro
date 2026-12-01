@@ -1,0 +1,66 @@
+---
+import {
+  appendixTitles,
+  lessonReview,
+} from "../../blogs/english-foundations/lesson-review.mjs";
+
+interface Props {
+  slug: keyof typeof appendixTitles;
+}
+const { slug } = Astro.props;
+const notes = lessonReview[slug].appendix;
+const titles = appendixTitles[slug];
+---
+
+<dl class="ef-reference-notes">
+  {notes.map((note, i) => (
+    <div class="ef-reference-note">
+      <dt>{titles[i]}</dt>
+      <dd>
+        {note.split("`").map((part, index) =>
+          index % 2 === 1 ? (
+            <span class="ef-reference-example" lang="en" set:text={part} />
+          ) : (
+            part
+          ),
+        )}
+      </dd>
+    </div>
+  ))}
+</dl>
+
+<style>
+  .ef-reference-notes {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.75rem;
+    margin-block: 1rem 1.5rem;
+  }
+
+  .ef-reference-note {
+    border: 1px solid var(--line);
+    border-inline-start: 2px solid var(--accent);
+    border-radius: 0.5rem;
+    background: var(--surface);
+    padding: 0.8rem 1rem;
+  }
+
+  dt {
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  dd {
+    margin: 0.25rem 0 0;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+  }
+
+  .ef-reference-example {
+    font-weight: 600;
+    background: color-mix(in srgb, var(--accent) 12%, transparent);
+    border-radius: 0.2em;
+    padding-inline: 0.08em;
+    box-decoration-break: clone;
+  }
+</style>
