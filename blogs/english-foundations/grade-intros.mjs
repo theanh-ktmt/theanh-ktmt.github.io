@@ -1,6 +1,6 @@
 export const gradeIntros = {
   "a-and-an":
-    "Dùng a/an trước danh từ chỉ một người hoặc một vật đếm được: a book (một quyển sách), an apple (một quả táo). Chọn a hay an theo âm đầu của từ đứng ngay sau nó. Ví dụ: a book nhưng an apple; a university nhưng an hour.",
+    "Trong bài đầu tiên, bạn sẽ gọi tên một đồ vật bằng tiếng Anh, chẳng hạn a book (một quyển sách) hoặc an apple (một quả táo). Hãy nghe âm đầu để chọn a hay an.",
   "am-is-are":
     "Am, is và are là các dạng của động từ be. Chúng dùng để nói ai là gì, có đặc điểm gì hoặc đang ở đâu: I am a student (Tôi là học sinh), She is happy (Cô ấy vui), They are at home (Họ ở nhà). Dạng cần dùng phụ thuộc vào chủ ngữ.",
   "what-is-it":

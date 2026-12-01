@@ -1250,6 +1250,30 @@ Object.assign(gradeTeaching, {
   ],
 });
 
+gradeTeaching["a-and-an"] = [
+  s(
+    "Dùng a trước âm phụ âm",
+    "Dùng a để gọi tên một người hoặc một vật khi từ ngay sau a bắt đầu bằng âm phụ âm.",
+    ["a + singular noun"],
+    ["a book", "a bag"],
+    "Danh từ số ít gọi tên một người hoặc một vật. A không đứng trước dạng số nhiều như books.",
+  ),
+  s(
+    "Dùng an trước âm nguyên âm",
+    "Dùng an khi âm đầu của từ kế tiếp là âm nguyên âm.",
+    ["an + singular noun"],
+    ["an apple", "an orange"],
+    "Đọc từ lên trước khi chọn. Chữ cái đầu chỉ là gợi ý về cách phát âm.",
+  ),
+  s(
+    "Khi có từ miêu tả",
+    "Từ chỉ màu sắc hoặc đặc điểm có thể đứng giữa mạo từ và danh từ. Hãy nghe âm đầu của từ miêu tả đó.",
+    ["a + adjective + singular noun", "an + adjective + singular noun"],
+    ["a red bag", "an old book"],
+    "Từ miêu tả còn gọi là tính từ. Trong an old book, hãy nghe old trước.",
+  ),
+];
+
 gradeTeaching.instructions[0].remember =
   "Mẹo: bắt đầu bằng hành động cần làm. Câu phủ định dùng Don’t + V nguyên mẫu: Don’t run. Please giúp lời yêu cầu lịch sự hơn nhưng ngữ điệu và ngữ cảnh vẫn quan trọng.";
 gradeTeaching["used-to"][0].remember =

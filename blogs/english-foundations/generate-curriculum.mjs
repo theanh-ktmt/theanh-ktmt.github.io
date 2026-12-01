@@ -2,6 +2,7 @@ import { mkdir, writeFile, readFile } from "node:fs/promises";
 import { curriculum, lessonUrl } from "./curriculum.mjs";
 import { gradeTeaching } from "./grade-teaching-vi.mjs";
 import { gradeIntros } from "./grade-intros.mjs";
+import { lessonReview } from "./lesson-review.mjs";
 import { topicReference } from "./topic-reference.mjs";
 import { buildPractice } from "./grade-practice.mjs";
 import { articles } from "./legacy-redirects.mjs";
@@ -127,7 +128,14 @@ for (const [i, lesson] of curriculum.entries()) {
       "Read giữ cách viết nhưng đổi cách đọc: /riːd/ ở hiện tại, /red/ ở quá khứ. Got/gotten là các biến thể V3 tùy cách dùng và vùng tiếng Anh.",
       "",
     );
-  if (topicReference[lesson.slug])
+  const review = lessonReview[lesson.slug];
+  if (review?.appendix)
+    lines.push(
+      "## Mở rộng và tra cứu",
+      "",
+      ...review.appendix.flatMap((note) => [note, ""]),
+    );
+  else if (topicReference[lesson.slug])
     lines.push(
       "## Bảng tra cứu & mẹo nhớ",
       "",
@@ -140,6 +148,17 @@ for (const [i, lesson] of curriculum.entries()) {
     "",
     `<EnglishPractice id="${lesson.slug}" lang="vi" questions={${JSON.stringify(practice)}} />`,
     "",
+  );
+  if (review?.vocabulary)
+    lines.push(
+      "## Từ vựng trong bài",
+      "",
+      "| Từ và từ loại | Nghĩa trong bài | Ví dụ |",
+      "| --- | --- | --- |",
+      ...review.vocabulary.map((row) => `| ${row.join(" | ")} |`),
+      "",
+    );
+  lines.push(
     "## Đọc thêm",
     "",
     sourceLinks,
@@ -162,7 +181,7 @@ for (const [i, lesson] of curriculum.entries()) {
     );
   if (lesson.slug === "a-and-an")
     lines.push(
-      "- [Cambridge: A/an and the — choosing by sound](https://dictionary.cambridge.org/grammar/british-grammar/a-an-the)",
+      "- [British Council: Articles a, an and the](https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the)",
       "",
     );
   if (lesson.slug === "inversion")

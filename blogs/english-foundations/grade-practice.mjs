@@ -3,14 +3,14 @@ import { questionText, gapVariants } from "./practice-text.mjs";
 // Original closed-answer exercises. Format: prompt | answer(s) | distractors | explanation.
 // ~ separates accepted alternatives or distractors. G:/M: force a question type.
 const sets = {
-  "a-and-an": `Use a or an: I have ___ book.|a|an~are|Book bắt đầu bằng âm phụ âm /b/, dùng a.
-Use a or an: It is ___ apple.|an|a~is|Apple bắt đầu bằng âm nguyên âm, dùng an.
-Use a or an: She is ___ engineer.|an|a~are|Engineer mở đầu bằng âm nguyên âm.
-Use a or an: We waited for ___ hour.|an|a~are|H trong hour không đọc; âm đầu là nguyên âm.
-Use a or an: It is ___ useful tool.|a|an~is|Useful mở đầu bằng âm /j/, một phụ âm.
-Use a or an: He studies at ___ university.|a|an~are|University bắt đầu bằng âm /j/, không chọn an theo chữ u.
-Use a or an: It is ___ umbrella.|an|a~is|Umbrella có âm nguyên âm ở đầu.
-Use a or an: She has ___ red bag.|a|an~are|Xét âm của từ ngay sau mạo từ: red bắt đầu bằng /r/.`,
+  "a-and-an": `Use a or an: ___ book|a|an|Book bắt đầu bằng âm phụ âm /b/, dùng a.
+Use a or an: ___ apple|an|a|Apple bắt đầu bằng âm nguyên âm, dùng an.
+Use a or an: ___ orange|an|a|Orange bắt đầu bằng âm nguyên âm.
+Use a or an: ___ hour|an|a|Chữ h trong hour không được đọc. Âm đầu là nguyên âm.
+Use a or an: ___ old book|an|a|Nghe từ old. Từ này bắt đầu bằng âm nguyên âm.
+Use a or an: ___ university|a|an|University bắt đầu bằng âm /j/ như trong yes.
+Use a or an: ___ umbrella|an|a|Umbrella bắt đầu bằng âm nguyên âm.
+Use a or an: ___ red bag|a|an|Nghe từ red. Từ này bắt đầu bằng âm /r/.`,
   "am-is-are": `Use be: I ___ a student.|am|is~are|I đi với am.
 G:Use am, is or are. Use be: You ___ ready.|are|is~am|You đi với are, kể cả khi chỉ một người.
 Use be: It ___ blue.|is|am~are|It là số ít, đi với is.
