@@ -97,13 +97,13 @@ My birthday is ___ July. (in/on/at)|in|on~at|Tháng dùng in.
 I read ___ the morning. (in/on/at)|in|on~at|Cụm quen thuộc là in the morning.
 We do not travel late ___ night. (in/on/at)|at|in~on|At night là cụm cần ghi nhớ.
 The meeting is ___ Friday morning. (in/on/at)|on|in~at|Có ngày cụ thể Friday thì dùng on.
-Choose the natural time phrase: I will call you ___.|next week|in next week~on next week|Trước next week thường không có giới từ.
-We moved here ___ 2020. (in/on/at)|in|on~at|Năm dùng in.`,
+Choose the natural time phrase: Our class is ___.|next week|in next week~on next week|Trước next week thường không có giới từ.
+Use in, on or at: Her birthday is ___ July.|in|on~at|Tháng dùng in.`,
   "wh-questions": `___ do you live? In Hanoi.|Where|Why~Who|Hỏi nơi ở dùng Where.
 What time ___ school start? (do)|does|do~is|School là số ít; câu hỏi với start cần does.
 Why ___ she upset? (be)|is|does~are|Upset là tính từ; dùng be, không thêm does.
-Who ___ the window yesterday? (open)|opened|did opened~opens|Who làm chủ ngữ nên không thêm did trong câu hỏi trung tính.
-Who did Lan ___? (call)|call|called~calls|Sau did, call trở về nguyên mẫu.
+Use the present simple of open: Who ___ the window every morning?|opens|do open~opens up it|Who làm chủ ngữ nên động từ đứng ngay sau who.
+Who does Lan ___ after class? (call)|call|called~calls|Sau does, call trở về nguyên mẫu.
 G:Use When or Where: ___ do they study? In the evening.|When|Where~Who|Câu trả lời cho biết thời gian nên hỏi When.
 What ___ she want? (do)|does|do~is|She cần does; want không thêm s.
 Where ___ your keys? (be)|are|is~do|Keys là số nhiều và hỏi vị trí bằng be.`,
@@ -134,8 +134,8 @@ G:She ___ not forget. (will)|will|does~is|Phủ định tương lai đơn dùng 
   "frequency-adverbs": `Choose the usual order.|She often walks to school.|She walks often to school always.~Often she does walks to school.|Often thường đứng trước động từ chính walks.
 Put usually in the gap: He is ___ on time.|usually|usual~usually to|Trạng từ tần suất thường đứng sau be.
 Choose the natural negative meaning.|I never drink coffee.|I don’t never drink coffee.~I never drinks coffee.|Never đã mang nghĩa phủ định, không thêm don’t.
-How ___ do you exercise? Three times a week.|often|many~much|How often hỏi tần suất.
-Choose the usual order with never.|I have never been there.|I never have been there always.~I have been never there always.|Never thường sau trợ động từ đầu tiên have.
+Ask about frequency: How ___ do you exercise? Three times a week.|often|many~much|How often hỏi tần suất.
+Choose the usual order with never.|She is never late.|She never is late always.~She is late never always.|Với be, trạng từ never thường đứng sau is.
 Use the frequency word meaning every time: She ___ checks her work.|always|never~rarely|Always nghĩa là lần nào cũng vậy.
 Which phrase means two times a week?|twice a week|once a week~every two weeks|Twice nghĩa là hai lần.
 Use the word meaning not at any time: He ___ smokes.|never|always~often|Never diễn đạt không bao giờ.`,
@@ -198,7 +198,7 @@ She is used to ___ alone. (travel)|travelling~traveling|travel~travelled|Sau be 
   "as-as-and-the-same-as": `My bag is as ___ as yours. (heavy)|heavy|heavier~heaviest|Giữa as…as dùng tính từ gốc.
 She runs as ___ as her brother. (fast)|fast|faster~fastest|Trạng từ giữa as…as cũng giữ dạng gốc.
 This road is not as wide ___ that one.|as|than~to|Mẫu là as…as, không dùng than.
-My bag is the same colour ___ yours.|as|than~with|The same…as là cặp cần nhớ.
+Complete the comparison with the same: My bag is the same colour ___ yours.|as|than~with|The same…as là cặp cần nhớ.
 Choose the correct phrase.|as tall as|as taller as~as tallest as|Không đưa so sánh hơn vào giữa as…as.
 Complete: We have the ___ teacher. (same)|same|same as~as same|The same đứng trước danh từ khi nói có cùng giáo viên.
 Box A is not as wide as Box B. Which is wider?|Box B|Box A~They are equal.|Not as wide as nghĩa A hẹp hơn B.
@@ -212,13 +212,13 @@ Despite the fact ___ it was late, we continued.|that|what~of|The fact that cho p
 Choose a noun phrase after because of.|the heavy rain|it rained heavily~it was rain|Because of cần danh từ/cụm danh từ, không phải mệnh đề trần.
 Though she ___ tired, she continued. (be: past)|was|were~is being|Sau though vẫn là mệnh đề có chủ ngữ và động từ chia thì.`,
   "question-tags": `She is ready, ___?|isn’t she|doesn’t she~is she not ready|Câu chính khẳng định có is, đuôi thường là isn’t she.
-They can’t swim, ___?|can they|can’t they~do they|Câu chính phủ định với can’t, đuôi khẳng định can they.
+Add a positive question tag: They can’t swim, ___?|can they|can’t they~do they|Câu chính phủ định với can’t, đuôi khẳng định can they.
 Lan likes tea, ___?|doesn’t she|isn’t she~don’t she|Likes dùng does ở câu hỏi đuôi; Lan thay bằng she.
-They left early, ___?|didn’t they|don’t they~weren’t they|Left là quá khứ đơn của động từ thường, dùng didn’t.
+Add a negative question tag: They left early, ___?|didn’t they|don’t they~weren’t they|Left là quá khứ đơn của động từ thường, dùng didn’t.
 I’m next, ___?|aren’t I|amn’t I~don’t I|Với I am, câu hỏi đuôi phủ định thường dùng aren’t I: I’m next, aren’t I?
-Let’s go, ___?|shall we|will they~do we|Lời rủ Let’s thường dùng shall we.
+Add the usual question tag for a suggestion with Let’s: Let’s go, ___?|shall we|will they~do we|Lời rủ Let’s thường dùng shall we.
 She never complains, ___?|does she|doesn’t she~is she|Never đã mang nghĩa phủ định nên đuôi khẳng định.
-You have finished, ___?|haven’t you|don’t you~aren’t you|Hiện tại hoàn thành có trợ động từ have, dùng haven’t you.`,
+Add the negative tag with will: You will come, ___?|won’t you|don’t you~aren’t you|Vế chính dùng will, nên đuôi phủ định là won’t you.`,
 };
 export const exerciseSets = sets;
 Object.assign(sets, {
@@ -315,7 +315,7 @@ Please don’t ___ your ticket. (forget)|forget|forgets~to forget|Sau don’t l�
 Which word usually introduces the last step?|Finally|First~Before first|Finally báo bước cuối trong một chuỗi.
 Then, ___ an answer. (choose)|choose|chooses~choosing|Mỗi bước chỉ dẫn có thể là câu mệnh lệnh.`,
   "what-and-how-exclamations": `___ a lovely day!|What|How~Which|What đứng trước cụm danh từ a lovely day.
-___ kind you are!|How|What~Which|How nhấn mạnh tính từ kind, sau đó giữ trật tự you are.
+Use What or How: ___ kind you are!|How|What~Which|How nhấn mạnh tính từ kind, sau đó giữ trật tự you are.
 What ___ interesting story! (a/an)|an|a~the a|Story số ít cần a/an; interesting mở đầu bằng âm nguyên âm.
 What beautiful ___! (flower: plural)|flowers|flower~a flower|What + tính từ + danh từ số nhiều không thêm a.
 Choose the correct exclamation.|How quickly she runs!|How quickly does she runs!~What quickly she runs!|How nhấn mạnh trạng từ, không đảo như câu hỏi.
@@ -331,11 +331,11 @@ She suggested ___ the bus. (take)|taking|to take~take|Suggest + V-ing; không d�
 They warned us ___ the wire.|not to touch|to not touching~not touch|Warn + người + not to-V để báo không nên làm.
 He insisted ___ paying. (on/of)|on|of~to|Insist on + V-ing.`,
   "linking-clauses": `We stayed inside ___ it rained.|because|because of~due to|Sau chỗ trống là mệnh đề it rained nên dùng because.
-We stayed inside because ___ the rain.|of|that~to|Because of đi với cụm danh từ the rain.
+Complete the cause phrase: We stayed inside because ___ the rain.|of|that~to|Because of đi với cụm danh từ the rain.
 ___ she was tired, she continued.|Although|Despite~In spite of|Có chủ ngữ và động từ sau chỗ trống nên dùng although.
 Despite ___ tired, she continued. (be)|being|was~to was|Sau despite có thể dùng V-ing.
 I left early ___ catch the bus.|to|for~so|To + V diễn đạt mục đích khi cùng người thực hiện.
-I spoke slowly so ___ everyone could follow.|that|to~as|So that + mệnh đề có thể nêu rõ người nhận kết quả mong muốn.
+Use the two-word connector for purpose: I spoke slowly so ___ everyone could follow.|that|to~as|So that + mệnh đề có thể nêu rõ người nhận kết quả mong muốn.
 It was ___ cold that we stayed inside.|so|such~so that|So + tính từ + that; such cần cụm danh từ.
 It was such ___ useful guide that I read it twice. (a/an)|a|an~the a|Useful có âm đầu /j/ nên dùng a trong such a useful guide.`,
 });
@@ -366,10 +366,10 @@ Choose the correct passive.|It was written by her.|It was wrote by she.~It writt
 The door ___ open yesterday. (leave: past passive)|was left|is leaving~was leave|Leave có V3 left; quá khứ bị động cần was left.`,
   "reported-speech": `Lan said, “I am tired.” Lan said that she ___ tired.|was|were~be|Kể lại từ mốc quá khứ thông thường: am → was, I → she.
 He ___ me that he was busy. (say/tell: past)|told|said~telled|Có người nghe me thì dùng told me.
-“I have finished.” She said she ___.|had finished|has finish~had finish|Hiện tại hoàn thành thường lùi thành quá khứ hoàn thành.
+Report with backshift: “I am ready.” She said she ___ ready.|was|is~were|Am trong lời của người nói lùi về was khi kể lại về she.
 “Are you ready?” He asked ___ I was ready. (if/that)|if|that~what|Câu hỏi Yes/No được tường thuật bằng if/whether.
 Choose the correct report of “Where do you live?”|She asked where I lived.|She asked where did I live.~She asked where I did lived.|Câu hỏi gián tiếp dùng trật tự câu kể, không giữ đảo did.
-“Please wait.” She asked me ___ wait.|to|for~that|Yêu cầu: ask + người + to-V.
+Report the request: “Please wait.” She asked me ___ wait.|to|for~that|Yêu cầu: ask + người + to-V.
 The fact remains true. Which report can keep the present?|She said that water boils at 100°C at standard pressure.|She said that water boil at 100°C.~She said that water boiling at 100°C.|Thông tin còn đúng có thể giữ hiện tại; không bắt buộc lùi mọi thì.
 Reporting on the following day: “I will come tomorrow.” She said she would come the ___ day.|next~following|last~same|Khi kể lại ở một ngày khác, tomorrow có thể đổi thành the next day hoặc the following day. Cả next và following đều đúng.`,
   "gerunds-and-infinitives": `I enjoy ___ in the evening. (read)|reading|to read~read|Enjoy đi với V-ing.

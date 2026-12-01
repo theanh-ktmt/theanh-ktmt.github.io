@@ -6,7 +6,7 @@ export function questionText(text) {
     match;
   while (
     (match =
-      /^((?:Use|Complete|Choose|Reporting|Ask)\b[^.!?:]*?)[.:]\s+([\s\S]+)$/.exec(
+      /^((?:Use|Complete|Choose|Reporting|Report|Ask|Put|Add)\b[^.!?:]*?)[.:]\s+([\s\S]+)$/.exec(
         prompt,
       ))
   ) {

@@ -72,6 +72,7 @@ const examples: Record<string, string[]> = {
     "Will she have been working for an hour by then?",
   ],
 };
+const formExamples = vi ? examples[id] : undefined;
 ---
 
 <section class="ef-tense-guide" id={`tense-${id}`} aria-label={guide.title}>
@@ -101,6 +102,7 @@ const examples: Record<string, string[]> = {
         <tr>
           <th scope="col">{vi ? "Dạng câu" : "Sentence"}</th>
           <th scope="col">{vi ? "Cấu trúc" : "Pattern"}</th>
+          {formExamples && <th scope="col">Ví dụ</th>}
         </tr>
       </thead>
       <tbody>
@@ -114,23 +116,16 @@ const examples: Record<string, string[]> = {
               }
             </th>
             <td>{form}</td>
+            {formExamples && (
+              <td lang="en">
+                {formExamples[i]} <SpeakButton text={formExamples[i]} />
+              </td>
+            )}
           </tr>
         ))}
       </tbody>
     </table>
   </div>
-  {vi && examples[id] && (
-    <div class="ef-form-examples">
-      <p>Ví dụ ba dạng câu:</p>
-      <ul>
-        {examples[id].map((example) => (
-          <li lang="en">
-            {example} <SpeakButton text={example} />
-          </li>
-        ))}
-      </ul>
-    </div>
-  )}
   <FormulaGlossary patterns={guide.forms} />
   <p class="ef-tense-time">
     <strong>{vi ? "Cụm thời gian thường gặp:" : "Common time phrases:"}</strong>{" "}

@@ -355,7 +355,7 @@ export const advancedPractice = (g) => ({
       "They put [off] the meeting until Friday.",
     ),
     g(
-      "Use the correct pronoun position.",
+      "Use turn down and replace the radio with a pronoun.",
       "Turn off tách được; đại từ it phải đứng giữa.",
       "it off|off it|off to it",
       "Please turn [it off] before leaving; the heater is still on.",

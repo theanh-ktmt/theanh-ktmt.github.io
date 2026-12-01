@@ -94,9 +94,10 @@ for (const [i, lesson] of curriculum.entries()) {
       '<EnglishTenseMap lang="vi" />',
       "",
     );
+  lines.push("## Mẫu câu và cách dùng", "");
   for (const unit of units)
     lines.push(
-      `## ${unit.title}`,
+      `### ${unit.title}`,
       "",
       `<EnglishLessonSection unit={${JSON.stringify(unit)}} />`,
       "",
@@ -104,43 +105,39 @@ for (const [i, lesson] of curriculum.entries()) {
   for (const id of lesson.tenses || []) {
     if (!vietnameseTenses[id]) throw Error("No tense " + id);
     lines.push(
-      `## ${vietnameseTenses[id].title}`,
+      `### ${vietnameseTenses[id].title}`,
       "",
       `<EnglishTense id="${id}" guide={vietnameseTenses[${JSON.stringify(id)}]} lang="vi" />`,
       "",
     );
   }
+  const review = lessonReview[lesson.slug];
+  if (!review?.appendix?.length || !review?.vocabulary?.length) {
+    throw Error("Missing lesson reference material: " + lesson.slug);
+  }
+  lines.push(
+    "## Mở rộng và tra cứu",
+    "",
+    ...review.appendix.flatMap((note) => [note, ""]),
+  );
   if (lesson.slug === "past-simple")
     lines.push(
-      "## Tra nhanh V2 và V3",
+      "### Tra nhanh V2",
       "",
       '<details id="irregular-verbs">',
       "<summary>36 động từ bất quy tắc thường gặp</summary>",
       "",
-      "| Base form | Past (V2) | Past participle (V3) | Nghĩa |",
-      "| --- | --- | --- | --- |",
-      ...irregular.map(
-        ([v, v2, v3, meaning]) => `| ${v} | ${v2} | ${v3} | ${meaning} |`,
-      ),
+      "| Base form | Past (V2) | Nghĩa |",
+      "| --- | --- | --- |",
+      ...irregular.map(([v, v2, , meaning]) => `| ${v} | ${v2} | ${meaning} |`),
       "",
       "</details>",
       "",
-      "Read giữ cách viết nhưng đổi cách đọc: /riːd/ ở hiện tại, /red/ ở quá khứ. Got/gotten là các biến thể V3 tùy cách dùng và vùng tiếng Anh.",
+      "Read giữ cách viết nhưng đổi cách đọc: /riːd/ ở hiện tại, /red/ ở quá khứ.",
       "",
-    );
-  const review = lessonReview[lesson.slug];
-  if (review?.appendix)
-    lines.push(
-      "## Mở rộng và tra cứu",
-      "",
-      ...(review?.appendix ?? []).flatMap((note) => [note, ""]),
     );
   if (lesson.slug !== "a-and-an" && topicReference[lesson.slug])
-    lines.push(
-      ...(review?.appendix ? [] : ["## Bảng tra cứu & mẹo nhớ", ""]),
-      `<EnglishTopicReference slug="${lesson.slug}" />`,
-      "",
-    );
+    lines.push(`<EnglishTopicReference slug="${lesson.slug}" />`, "");
   lines.push(
     "",
     "## Bài tập vận dụng",
@@ -157,12 +154,7 @@ for (const [i, lesson] of curriculum.entries()) {
       ...review.vocabulary.map((row) => `| ${row.join(" | ")} |`),
       "",
     );
-  lines.push(
-    "## Đọc thêm",
-    "",
-    sourceLinks,
-    "",
-  );
+  lines.push("## Đọc thêm", "", sourceLinks, "");
   if (["participle-clauses", "perfect-gerunds"].includes(lesson.slug))
     lines.push(
       "- [British Council: Participle clauses](https://learnenglish.britishcouncil.org/free-resources/grammar/c1/participle-clauses)",
@@ -185,6 +177,8 @@ for (const [i, lesson] of curriculum.entries()) {
     );
   if (lesson.slug === "inversion")
     lines.push(
+      "- [Cambridge: Inversion after negative adverbs](https://dictionary.cambridge.org/grammar/british-grammar/inversion)",
+      "- [Cambridge: No sooner](https://dictionary.cambridge.org/grammar/british-grammar/no-sooner)",
       "- [Oxford: Hardly, when and before](https://www.oxfordlearnersdictionaries.com/definition/english/hardly)",
       "",
     );
