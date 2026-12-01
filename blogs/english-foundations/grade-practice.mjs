@@ -27,21 +27,21 @@ What ___ this? It is a ruler.|is|are~am|This chỉ một vật nên dùng is.
 Complete with It or They: What is it? ___ is a ball.|It|They~We|Câu trả lời nói về một vật dùng it.
 Use a or an: It is ___ toy.|a|an~are|Toy bắt đầu bằng phụ âm /t/.
 Complete with is or are: ___ it a book?|Is|Are~Am|Đặt is trước it để tạo câu hỏi.`,
-  "singular-and-plural-nouns": `Use the plural of cat: There are two ___.|cats|cat~cates|Cat là danh từ số nhiều thường, thêm s.
-Use the plural of box: I have three ___.|boxes|boxs~box|Sau x thường thêm es.
-Use the plural of child: The ___ are outside.|children|childs~childes|Child có số nhiều bất quy tắc là children.
-Use the plural of foot: My ___ are cold.|feet|foots~feets|Foot đổi thành feet, không thêm s nữa.
-Use the plural of city: There are many ___.|cities|citys~cityes|Phụ âm + y đổi thành ies.
-Use the plural of toy: The children have many ___.|toys|toies~toyes|Trước y là nguyên âm, chỉ thêm s.
-Use the plural of person: Two ___ are waiting.|people|persons are~peoples|Trong ngữ cảnh đếm người thông thường, dùng people.
-Use be: The children ___ happy.|are|is~am|Children là số nhiều dù không có đuôi s.`,
+  "singular-and-plural-nouns": `Use the plural of cat: two ___|cats|cat~cates|Cat là danh từ số nhiều thường, thêm s.
+Use the plural of box: three ___|boxes|boxs~box|Sau x thường thêm es.
+Use the plural of child: two ___|children|childs~childes|Child có số nhiều bất quy tắc là children.
+Use the plural of foot: two ___|feet|foots~feets|Foot đổi thành feet, không thêm s.
+Use the plural of city: two ___|cities|citys~cityes|Phụ âm + y đổi thành ies.
+Use the plural of toy: four ___|toys|toies~toyes|Trước y là nguyên âm, chỉ thêm s.
+Choose the usual plural of person: two ___|people|person~peoples|Trong ngữ cảnh đếm người thông thường, dùng people.
+Use is or are: The children ___ happy.|are|is~am|Children là số nhiều dù không có đuôi s.`,
   "how-many-and-there-is": `How many ___ are there? (cat)|cats|cat~a cat|Sau How many cần danh từ số nhiều.
 Use be: There ___ one dog.|is|are~am|One dog là số ít.
 Use be: There ___ three books.|are|is~am|Three books là số nhiều.
 Use be: How many boxes ___ there?|are|is~am|Câu hỏi số nhiều dùng are there.
 Complete with is or are: ___ there a park nearby?|Is|Are~Am|A park là một nơi, hỏi Is there…?
-Use be: Are there any eggs? Yes, there ___.|are|is~am|Câu trả lời ngắn lặp there are.
-How ___ water is left? (many/much)|much|many~a few|Water không đếm được nên dùng much.
+Use is or are: Are there two eggs? Yes, there ___.|are|is~am|Câu trả lời ngắn lặp there are.
+Choose the correct question.|How many books are there?|How many book are there?~How many books is there?|How many cần danh từ số nhiều và are there.
 Use a singular or plural form of window: There is one ___.|window|windows~windowes|One đi với danh từ số ít.`,
   "in-on-under": `The ball is inside the box. It is ___ the box.|in|on~under|Inside tương ứng với in.
 The book rests on the table’s top. It is ___ the table.|on|in~under|Vật tiếp xúc mặt trên, dùng on.
@@ -50,13 +50,13 @@ Use be: Where ___ the pen?|is|are~am|The pen là một vật.
 Use be: Where ___ the books?|are|is~am|The books là số nhiều.
 Complete with it or they: Where are my keys? ___ are in the bag.|They|It~He|Keys là nhiều vật nên dùng they.
 Choose the complete phrase: The cat is ___.|under the table|under table~under a tables|Một chiếc bàn cụ thể cần the; không dùng a với số nhiều.
-Use be: My ruler ___ in my bag.|is|are~am|Chủ ngữ ruler là số ít.`,
+Use be: The ruler ___ in the bag.|is|are~am|Chủ ngữ ruler là số ít.`,
   "have-has-can": `Use have or has: She ___ a new bike.|has|have~having|She đi với has.
 Use have or has: They ___ two dogs.|have|has~having|They đi với have.
-Use have or has: Does he ___ a pet?|have|has~having|Does đã chia ngôi; sau đó dùng have.
-G:Use can or can’t: She has learned to swim. She ___ swim now.|can|cans~to can|Cô ấy đã học bơi và giờ có khả năng bơi, nên dùng can.
+Use have or has: He ___ a pet.|has|have~having|He đi với has.
+G:Use can or can’t to show an ability: She ___ swim.|can|cans~to can|Can nói về khả năng làm được một việc.
 Choose the base verb: She can ___ well. (sing)|sing|sings~to sing|Sau can dùng nguyên mẫu không to.
-G:Ask about ability with can or do: ___ you swim?|Can|Do can~Are|Cần hỏi khả năng biết bơi nên dùng Can you swim? Do you swim? cũng đúng ngữ pháp nhưng thường hỏi có đi bơi hay không.
+G:Ask about ability with can: ___ you swim?|Can|Do can~Are|Đưa Can lên trước chủ ngữ để hỏi khả năng.
 Use have or has: I ___ a red bag.|have|has~having|I đi với have.
 Use can or can’t: Can he drive? No, he ___.|can’t~can't~cannot|can~doesn’t|Trả lời phủ định cho câu hỏi can bằng can’t.`,
   "possessive-adjectives": `Use a possessive adjective: I have a book. This is ___ book.|my|mine~me|Trước danh từ book dùng my; mine đứng độc lập.

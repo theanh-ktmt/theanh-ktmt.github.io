@@ -1322,8 +1322,71 @@ gradeTeaching["what-is-it"] = [
   ),
 ];
 
-gradeTeaching.instructions[0].remember =
-  "Mẹo: bắt đầu bằng hành động cần làm. Câu phủ định dùng Don’t + V nguyên mẫu: Don’t run. Please giúp lời yêu cầu lịch sự hơn nhưng ngữ điệu và ngữ cảnh vẫn quan trọng.";
+gradeTeaching["singular-and-plural-nouns"] = [
+  s("Thêm -s hoặc -es", "Dùng số nhiều với hai người hoặc vật trở lên. Phần lớn từ thêm -s. Tra các đuôi cần -es bên dưới.", ["noun + -s", "noun + -es"], ["one book → two books", "one box → two boxes"], "Đếm bằng one, two hoặc three để biết mình cần dạng nào."),
+  s("Từ kết thúc bằng y", "Xem chữ cái ngay trước y để chọn cách viết.", ["consonant + y → -ies", "vowel letter + y → -ys"], ["one city → two cities", "one toy → two toys"], "Phần này xét chữ viết. Bài a/an xét âm khi đọc."),
+  s("Số nhiều bất quy tắc", "Một số danh từ đổi dạng riêng hoặc giữ nguyên.", ["child → children", "sheep → sheep"], ["one child → two children", "one sheep → two sheep"], "Khi làm chủ ngữ, children vẫn đi với are. Tra thêm các cặp trong bảng bên dưới."),
+];
+gradeTeaching["how-many-and-there-is"][0].remember =
+  "Dùng danh từ số nhiều, kể cả khi người trả lời có thể nói one.";
+gradeTeaching["how-many-and-there-is"][1].examples = [
+  "There is a cat.",
+  "There are three cats.",
+];
+gradeTeaching["how-many-and-there-is"][2].remember =
+  "Chọn Is there cho một vật và Are there cho nhiều vật.";
+gradeTeaching["in-on-under"][2] = s(
+  "Chỉ vật cụ thể bằng the",
+  "Dùng the trước tên vật mà người nghe có thể nhận ra, ví dụ cái bàn hai người đang nhìn.",
+  ["in / on / under + the + noun"],
+  ["The cat is under the chair."],
+  "Trong câu này, the chair chỉ một cái ghế cụ thể.",
+);
+gradeTeaching["have-has-can"][2] = s(
+  "Hỏi ai đó có thể làm gì",
+  "Đưa can lên trước chủ ngữ để hỏi khả năng.",
+  ["Can + S + V?", "Yes, S + can.", "No, S + can’t."],
+  ["Can you dance?", "Yes, I can.", "No, I can’t."],
+  "V là động từ nguyên mẫu. Khi trả lời về mình, đổi you thành I.",
+);
+gradeTeaching["possessive-adjectives"][0] = s(
+  "Nói đồ vật của ai",
+  "Đặt từ chỉ sở hữu ngay trước tên đồ vật hoặc người.",
+  ["my / your / his / her / its / our / their + noun"],
+  ["My book is on the desk.", "Your bag is blue.", "Their classroom is upstairs."],
+  "Tra bảng đổi đại từ ở phần mở rộng.",
+);
+gradeTeaching["possessive-adjectives"][1].pattern = ["he → his + noun", "she → her + noun"];
+gradeTeaching["possessive-adjectives"][2] = s(
+  "Phân biệt its và it’s",
+  "Its đứng trước danh từ để chỉ sở hữu. It’s là cách nói gọn của It is trong ví dụ bên dưới.",
+  ["its + noun", "it’s = it is"],
+  ["Its name is Bim.", "It’s a dog."],
+  "Hãy thử đọc đầy đủ thành it is. It is name is Bim không đúng, vì vậy câu nói tên cần its.",
+);
+gradeTeaching.instructions = [
+  s(
+    "Yêu cầu làm một việc",
+    "Bắt đầu bằng động từ chỉ hành động cần làm. Dùng please ở đầu câu để lời yêu cầu lịch sự hơn. Please cũng dùng được trong câu phủ định.",
+    ["V + …", "Please + V + …"],
+    ["Open your book.", "Please sit down."],
+    "V là động từ nguyên mẫu, như open và sit. Không cần viết you ở đầu câu.",
+  ),
+  s(
+    "Yêu cầu không làm một việc",
+    "Đặt don’t hoặc do not trước hành động cần tránh.",
+    ["Don’t + V", "Do not + V"],
+    ["Don’t run in the hallway.", "Do not touch the screen."],
+    "Don’t là dạng rút gọn của do not.",
+  ),
+  s(
+    "Rủ cùng làm với Let’s",
+    "Dùng Let’s + động từ nguyên mẫu để đề nghị mọi người cùng làm một việc.",
+    ["Let’s + V", "Let’s + not + V"],
+    ["Let’s check our answers together.", "Let’s not make a noise."],
+    "Lời rủ Let’s bao gồm cả người nói. Sau Let’s dùng động từ nguyên mẫu.",
+  ),
+];
 gradeTeaching["used-to"][0].remember =
   "Used to + V nói thói quen/trạng thái đã thay đổi. Be used to + noun/V-ing = đã quen; get used to + noun/V-ing = dần quen. Sau did/didn’t trong bài tập chuẩn, dùng use to: Did you use to walk to school?";
 

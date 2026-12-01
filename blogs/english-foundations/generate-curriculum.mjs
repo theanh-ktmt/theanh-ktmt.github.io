@@ -133,12 +133,11 @@ for (const [i, lesson] of curriculum.entries()) {
     lines.push(
       "## Mở rộng và tra cứu",
       "",
-      ...review.appendix.flatMap((note) => [note, ""]),
+      ...(review?.appendix ?? []).flatMap((note) => [note, ""]),
     );
-  else if (topicReference[lesson.slug])
+  if (lesson.slug !== "a-and-an" && topicReference[lesson.slug])
     lines.push(
-      "## Bảng tra cứu & mẹo nhớ",
-      "",
+      ...(review?.appendix ? [] : ["## Bảng tra cứu & mẹo nhớ", ""]),
       `<EnglishTopicReference slug="${lesson.slug}" />`,
       "",
     );
