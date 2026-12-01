@@ -54,7 +54,7 @@ Use be: The ruler ___ in the bag.|is|are~am|Chủ ngữ ruler là số ít.`,
   "have-has-can": `Use have or has: She ___ a new bike.|has|have~having|She đi với has.
 Use have or has: They ___ two dogs.|have|has~having|They đi với have.
 Use have or has: He ___ a pet.|has|have~having|He đi với has.
-G:Use can or can’t to show an ability: She ___ swim.|can|cans~to can|Can nói về khả năng làm được một việc.
+G:Use can or can’t: She knows how to swim. She ___ swim.|can|can’t~to can|Cô ấy biết bơi, vì vậy dùng can.
 Choose the base verb: She can ___ well. (sing)|sing|sings~to sing|Sau can dùng nguyên mẫu không to.
 G:Ask about ability with can: ___ you swim?|Can|Do can~Are|Đưa Can lên trước chủ ngữ để hỏi khả năng.
 Use have or has: I ___ a red bag.|have|has~having|I đi với have.
@@ -109,16 +109,16 @@ What ___ she want? (do)|does|do~is|She cần does; want không thêm s.
 Where ___ your keys? (be)|are|is~do|Keys là số nhiều và hỏi vị trí bằng be.`,
   "likes-and-would-like": `Use the -ing form of read: I like ___ comics.|reading|read~to read|Bài này yêu cầu V-ing: reading. Like + to read cũng có thể đúng, nhưng không phải dạng đang được hỏi.
 She would like ___ Hue. (visit)|to visit|visiting~visit|Would like đi với to-V khi nói muốn làm gì.
-Would you like ___ tea? (some/any)|some|many~a|Lời mời dùng some rất tự nhiên; tea là lượng không đếm.
+Choose the usual word in an offer: Would you like ___ tea?|some|many~a|Lời mời thông thường ưu tiên some; tea là không đếm được trong nghĩa này.
 He loves ___ badminton. (use the -ing form of play)|playing|play~to playing|Yêu cầu dạng ing nên dùng playing.
 Choose the polite invitation.|Would you like to join us?|Would you like joining to us?~Would you likes to join us?|Would you like to + V là mẫu mời lịch sự.
 I would ___ some water. (like)|like|likes~liking|Sau would dùng like nguyên mẫu.
 Use the -ing form of swim: We like ___.|swimming|swiming~swim|Swim gấp đôi m trước ing.
 Complete the invitation: Would you like ___ come? (to/for)|to|for~at|Mẫu là would like to come.`,
   "past-simple": `We ___ the museum yesterday. (visit)|visited|visit~have visit|Yesterday là mốc quá khứ đã kết thúc.
-G:Use the past simple. Did you ___ there? (go)|go|went~gone|Sau did dùng go nguyên mẫu.
+G:Use the base form of go after did: Did you ___ there?|go|went~gone|Sau did dùng go nguyên mẫu.
 They ___ home late last night. (come)|came|come~coming|V2 của come là came.
-G:Use the past simple. She did not ___ the answer. (know)|know|knew~known|Sau did not dùng nguyên mẫu.
+G:Use the base form of know after did not: She did not ___ the answer.|know|knew~known|Sau did not dùng nguyên mẫu.
 I ___ tired yesterday. (be)|was|were~am|I ở quá khứ dùng was.
 G:Use the past simple. ___ they at school yesterday? (be)|Were|Was~Did|They dùng were; be không cần did.
 He ___ a new bag last week. (buy)|bought|buyed~buy|Buy có V2 bất quy tắc bought.
@@ -176,7 +176,7 @@ If she practises, she ___ improve. (will/would have)|will|would have~is|Kết qu
 If you finish early, you ___ leave. (permission)|can|must to~will to|Can cho phép thay vì khẳng định một kết quả chắc chắn.
 If you need help, ___ me. (ask)|ask|asking~to ask|Kết quả có thể là một câu mệnh lệnh.
 Choose the equivalent sentence: If it rains, we will stay home.|We will stay home if it rains.|We stay home if it will rain.~We would stay if it has rain.|Đổi thứ tự hai vế vẫn giữ thì và quan hệ ý nghĩa.
-She will call when she ___ home. (get)|gets|will get~getting|Mệnh đề thời gian tương lai thường dùng hiện tại.
+Use the present simple of get in the if-clause: If she ___ home early, she will call.|gets|will get~getting|Trong mẫu điều kiện loại 1, vế if dùng hiện tại đơn.
 Which is the usual first-conditional pattern?|If + present, will + V|If + will, will + V~If + past perfect, will have V3|Loại 1 thường nêu khả năng thực tế ở tương lai.
 If he ___ time, he will help. (have)|has|have~will has|He đi với has trong vế if hiện tại đơn.`,
   "going-to": `She ___ going to visit her aunt. (be)|is|are~am|She cần is trước going to.
@@ -258,7 +258,7 @@ ___ by the news, he said nothing. (surprise: passive)|Surprised|Surprising~Surpr
 The students in this room ___ ready. (be)|are|is~am|Danh từ chính students là số nhiều.
 Each of the students ___ a book. (have)|has|have~having|Each là chủ thể số ít trong mẫu chuẩn.
 The number of students ___ increasing. (be)|is|are~am|The number of nói một con số, dùng số ít.
-A number of students ___ absent. (be)|are|is~am|A number of nghĩa nhiều, đi với động từ số nhiều.
+A number of students ___ absent. (be)|are|is~am|A number of nghĩa là một số hoặc nhiều, và đi với động từ số nhiều.
 Neither the teacher nor the students ___ late. (be)|are|is~am|Theo quy tắc gần nhất đang luyện, students ở gần động từ nên dùng are.
 Either the students or the teacher ___ coming. (be)|is|are~am|Teacher ở gần động từ và là số ít nên dùng is.
 Ten minutes ___ enough. (be: one amount of time)|is|are~am|Cả khoảng mười phút được xem là một lượng thời gian.
@@ -371,7 +371,7 @@ Report with backshift: “I am ready.” She said she ___ ready.|was|is~were|Am 
 Choose the correct report of “Where do you live?”|She asked where I lived.|She asked where did I live.~She asked where I did lived.|Câu hỏi gián tiếp dùng trật tự câu kể, không giữ đảo did.
 Report the request: “Please wait.” She asked me ___ wait.|to|for~that|Yêu cầu: ask + người + to-V.
 The fact remains true. Which report can keep the present?|She said that water boils at 100°C at standard pressure.|She said that water boil at 100°C.~She said that water boiling at 100°C.|Thông tin còn đúng có thể giữ hiện tại; không bắt buộc lùi mọi thì.
-Reporting on the following day: “I will come tomorrow.” She said she would come the ___ day.|next~following|last~same|Khi kể lại ở một ngày khác, tomorrow có thể đổi thành the next day hoặc the following day. Cả next và following đều đúng.`,
+Report Monday’s words on Wednesday: “I will come tomorrow.” She said she would come the ___ day.|next~following|last~same|The next day và the following day đều chỉ thứ Ba, tính từ lúc cô ấy nói vào thứ Hai.`,
   "gerunds-and-infinitives": `I enjoy ___ in the evening. (read)|reading|to read~read|Enjoy đi với V-ing.
 She decided ___ early. (leave)|to leave|leaving~leave|Decide đi với to-V.
 Would you mind ___ here? (wait)|waiting|to wait~wait|Mind + V-ing.

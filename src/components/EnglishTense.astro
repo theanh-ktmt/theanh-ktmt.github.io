@@ -10,7 +10,7 @@ interface Props {
 }
 const { id, guide, lang = "en" } = Astro.props;
 const vi = lang === "vi";
-const examples: Record<string, string[]> = {
+const examples: Record<string, (string | string[])[]> = {
   "present-simple": [
     "She works here.",
     "She does not work here.",
@@ -32,9 +32,9 @@ const examples: Record<string, string[]> = {
     "Has she been working for an hour?",
   ],
   "past-simple": [
-    "She worked yesterday.",
-    "She did not work yesterday.",
-    "Did she work yesterday?",
+    ["She worked yesterday.", "She was at home."],
+    ["She did not work yesterday.", "She was not at home."],
+    ["Did she work yesterday?", "Was she at home?"],
   ],
   "past-continuous": [
     "She was working at eight.",
@@ -118,7 +118,11 @@ const formExamples = vi ? examples[id] : undefined;
             <td>{form}</td>
             {formExamples && (
               <td lang="en">
-                {formExamples[i]} <SpeakButton text={formExamples[i]} />
+                {[formExamples[i]].flat().map((example) => (
+                  <div>
+                    {example} <SpeakButton text={example} />
+                  </div>
+                ))}
               </td>
             )}
           </tr>

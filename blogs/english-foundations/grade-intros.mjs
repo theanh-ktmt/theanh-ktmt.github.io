@@ -26,7 +26,7 @@ export const gradeIntros = {
   "wh-questions":
     "Dùng từ hỏi để nói rõ mình cần biết điều gì: who hỏi ai, where hỏi ở đâu, when hỏi khi nào, why hỏi vì sao. Ví dụ: Where do you live? (Bạn sống ở đâu?). Cách sắp xếp câu còn phụ thuộc vào động từ và phần thông tin đang được hỏi.",
   "likes-and-would-like":
-    "Like dùng để nói sở thích; would like dùng để nói mong muốn hoặc đưa ra lời mời lịch sự. So sánh I like swimming (Tôi thích bơi) với I would like to swim (Tôi muốn đi bơi). Sau would like, dùng to + động từ.",
+    "Like dùng để nói sở thích. Would like diễn đạt mong muốn hoặc lời mời lịch sự. Sau would like, dùng danh từ khi muốn một thứ (I’d like a cup of tea) hoặc to + động từ khi muốn làm một việc (I’d like to swim).",
   "past-simple":
     "Dùng quá khứ đơn để kể việc đã xảy ra và kết thúc: I visited my grandmother yesterday (Hôm qua tôi đến thăm bà). Động từ có thể thêm -ed hoặc đổi dạng, như go → went. Sau did/did not, dùng động từ nguyên mẫu: Did you go?, không phải Did you went?",
   "future-simple":
@@ -50,7 +50,7 @@ export const gradeIntros = {
   "as-as-and-the-same-as":
     "As + tính từ + as diễn đạt bằng nhau về một đặc điểm: This bag is as heavy as mine (Chiếc túi này nặng bằng túi của tôi). The same…as nói hai thứ giống nhau hoặc có chung một thứ: We have the same teacher (Chúng tôi học cùng một giáo viên).",
   "although-and-despite":
-    "Although và despite đều diễn đạt ý “mặc dù” nhưng phần theo sau khác nhau. Although đi với một câu có chủ ngữ và động từ: although it rained (mặc dù trời mưa). Despite đi với danh từ hoặc V-ing: despite the rain (mặc dù có mưa).",
+    "Although và despite đều có nghĩa gần với “mặc dù”. Trong hai mẫu chính của bài, although nối với một mệnh đề như although it rained, còn despite đứng trước danh từ hoặc V-ing như despite the rain.",
   "question-tags":
     "Câu hỏi đuôi là phần hỏi ngắn ở cuối câu để xác nhận thông tin: You are tired, aren’t you? (Bạn mệt rồi, phải không?). Thông thường, câu trước khẳng định thì đuôi phủ định và ngược lại. Trợ động từ và đại từ ở đuôi phải phù hợp với câu trước.",
   "past-continuous":

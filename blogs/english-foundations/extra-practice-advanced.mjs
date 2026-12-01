@@ -293,6 +293,7 @@ export const advancedPractice = (g) => ({
       "had not missed|do not miss|will not miss",
       "If only we [had not missed] the final train yesterday.",
       "I wish I [had not missed] your call last night.",
+      ["hadn't missed"],
     ),
   ],
   "relative-clauses": [
@@ -356,10 +357,10 @@ export const advancedPractice = (g) => ({
     ),
     g(
       "Use turn down and replace the radio with a pronoun.",
-      "Turn off tách được; đại từ it phải đứng giữa.",
-      "it off|off it|off to it",
-      "Please turn [it off] before leaving; the heater is still on.",
-      "The radio is too loud. Could you turn [it off]?",
+      "Turn down ở đây là vặn nhỏ. Khi thay the radio bằng it, đặt it giữa turn và down.",
+      "it down|down it|it off",
+      "The radio is too loud. Please turn [it down] a little.",
+      "The radio is too loud. Could you turn [it down]?",
     ),
     g(
       "Complete the phrase meaning stop trying or quit.",
@@ -531,6 +532,7 @@ export const advancedPractice = (g) => ({
       "can’t have|must have|should have",
       "He [can’t have] stolen the bag; he was abroad at the time.",
       "She [can’t have] driven here; she has never learned to drive.",
+      ["cannot have", "couldn't have", "could not have"],
     ),
     g(
       "Choose the form expressing regret or criticism.",

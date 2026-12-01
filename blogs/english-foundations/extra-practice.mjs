@@ -1,11 +1,12 @@
 import { advancedPractice } from "./extra-practice-advanced.mjs";
 import { gapVariants } from "./practice-text.mjs";
 // Each drill supplies its own contrast, rationale and two independently worded contexts.
-const g = (hint, why, options, a, b) => ({
+const g = (hint, why, options, a, b, accepted = []) => ({
   hint,
   why,
   options: options.split("|"),
   sentences: [a, b],
+  accepted,
 });
 export const extraPractice = {
   "a-and-an": [
@@ -458,14 +459,14 @@ export const extraPractice = {
       "In dùng trước tháng và năm.",
       "in|on|at",
       "Our course starts [in] September.",
-      "The bridge opened [in] 2019.",
+      "The class starts [in] September.",
     ),
     g(
       "Use in, on or at.",
       "On dùng trước thứ hoặc ngày cụ thể.",
       "on|in|at",
       "The appointment is [on] Thursday.",
-      "We met [on] 12 March.",
+      "My birthday is [on] 12 March.",
     ),
     g(
       "Use in, on or at.",
@@ -542,8 +543,8 @@ export const extraPractice = {
       "She would like [to visit] the art museum.",
     ),
     g(
-      "Complete with some or any.",
-      "Lời mời dùng some khi đề nghị một thứ cụ thể.",
+      "Choose the usual quantifier for offering food or drink.",
+      "Trong lời mời thông thường, some là lựa chọn tự nhiên. Any có thể dùng nếu người nói hỏi người nghe có muốn chút nào không.",
       "some|any|many",
       "Would you like [some] coffee?",
       "Would you like [some] soup?",
@@ -650,10 +651,10 @@ export const extraPractice = {
       "Never là không bao giờ; không cần thêm not trong cùng mẫu câu.",
       "never|always|often",
       "I [never] drink coffee because I dislike it completely.",
-      "He [never] eats meat; he has been vegetarian all his life.",
+      "He [never] eats meat; he is a vegetarian.",
     ),
     g(
-      "Choose the correct form of be.",
+      "Use the present simple of be and the adverb often.",
       "Trạng từ tần suất đứng sau be: is often.",
       "is often|often is being|often are",
       "Our teacher [is often] busy at lunchtime.",
@@ -815,8 +816,8 @@ export const extraPractice = {
       "There are [a few] clean cups on the shelf.",
     ),
     g(
-      "Complete with some or any.",
-      "Lời mời/đề nghị thường dùng some dù là câu hỏi.",
+      "Choose the quantifier normally preferred in an offer or request.",
+      "Lời mời hoặc lời xin thường dùng some dù là câu hỏi.",
       "some|any|many",
       "Could I have [some] water, please?",
       "Would you like [some] bread with your soup?",
@@ -829,6 +830,7 @@ export const extraPractice = {
       "mustn’t|don’t have to|might",
       "You [mustn’t] smoke here; it is prohibited.",
       "Visitors [mustn’t] touch the paintings; it is forbidden.",
+      ["must not"],
     ),
     g(
       "Choose the form that means not necessary.",
@@ -836,6 +838,7 @@ export const extraPractice = {
       "don’t have to|mustn’t|must",
       "You [don’t have to] pay; admission is free.",
       "We [don’t have to] bring food; lunch is provided.",
+      ["do not have to", "need not", "needn't"],
     ),
     g(
       "Use the base form of check after should.",
@@ -1030,7 +1033,7 @@ export const extraPractice = {
       "He smiled in spite [of] the bad news.",
     ),
     g(
-      "Use the -ing form after despite.",
+      "Use the -ing form of feel after despite.",
       "Sau despite có thể dùng V-ing khi phù hợp chủ ngữ/ngữ cảnh.",
       "feeling|felt|feel",
       "Despite [feeling] nervous, she gave a clear talk.",
@@ -1122,6 +1125,7 @@ export function buildExtraPractice(lesson) {
         accepted: gap
           ? gapVariants([
               ...accepted,
+              ...group.accepted,
               ...(lesson.slug === "reported-speech" && gIndex === 3
                 ? ["whether"]
                 : []),

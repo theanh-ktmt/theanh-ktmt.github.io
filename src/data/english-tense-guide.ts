@@ -187,8 +187,8 @@ export const tenseGuides: Record<string, TenseGuide> = {
       ],
       [
         "I lived there for two years.",
-        "A finished period.",
-        "I have lived here for two years. → The period continues now.",
+        "The time living there belongs to the past.",
+        "I live there. → The speaker lives there now.",
       ],
     ],
     remember:
